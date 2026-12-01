@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "de",
   "items": [
@@ -232,7 +232,7 @@
       "id": "de05179cea105e49fcbb",
       "name": "linux-modules-nvidia-610-generic-hwe-24.04",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-610 for the generic flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-610 for the generic flavour (dummy transitional package)",
@@ -539,6 +539,34 @@
       }
     },
     {
+      "id": "de0b22312db65b2982b3",
+      "name": "linux-modules-nvidia-595-6.8.0-151-generic",
+      "version": "6.8.0",
+      "release": "151.151",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-151",
+      "description": "Linux kernel nvidia modules for version 6.8.0-151",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 35840,
+      "dependencies": {
+        "requires": [
+          "debconf (>= 0.5) | debconf-2.0",
+          "linux-image-6.8.0-151-generic | linux-image-unsigned-6.8.0-151-generic",
+          "linux-objects-nvidia-595-6.8.0-151-generic (= 6.8.0-151.151)",
+          "linux-signatures-nvidia-6.8.0-151-generic (= 6.8.0-151.151)",
+          "nvidia-kernel-common-595 (>= 595.99.02)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "de0b3eeab5e708b6718a",
       "name": "linux-objects-nvidia-570-server-6.8.0-1052-aws",
       "version": "6.8.0",
@@ -559,6 +587,51 @@
         "suggests": [],
         "provides": [],
         "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "de0bfc891393def98c41",
+      "name": "linux-image-unsigned-6.8.0-1068-gke",
+      "version": "6.8.0",
+      "release": "1068.77",
+      "architecture": "amd64",
+      "summary": "Linux kernel image for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Linux kernel image for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-gke",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 16243712,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-6.8.0-1068-gke"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo"
+        ],
+        "suggests": [
+          "fdutils",
+          "initramfs-tools | linux-initramfs-tool",
+          "linux-gke-doc-6.8.0 | linux-gke-source-6.8.0",
+          "linux-gke-tools",
+          "linux-headers-6.8.0-1068-gke"
+        ],
+        "provides": [
+          "fuse-module",
+          "linux-image",
+          "spl-dkms",
+          "spl-modules",
+          "v4l2loopback-dkms",
+          "v4l2loopback-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-6.8.0-1068-gke"
+        ],
         "replaces": []
       }
     },
@@ -1562,6 +1635,46 @@
       }
     },
     {
+      "id": "de2844489f8a5c29203c",
+      "name": "linux-nvidia-lowlatency-tools-6.8.0-1067",
+      "version": "6.8.0",
+      "release": "1067.70.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel version specific tools for version 6.8.0-1067",
+      "description": "Linux kernel version specific tools for version 6.8.0-1067",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-nvidia-lowlatency",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 18777088,
+      "dependencies": {
+        "requires": [
+          "libc6 (>= 2.38)",
+          "libcap2 (>= 1:2.10)",
+          "libdw1t64 (>= 0.161)",
+          "libelf1t64 (>= 0.144)",
+          "liblzma5 (>= 5.1.1alpha+20120614)",
+          "libnuma1 (>= 2.0.11)",
+          "libpci3 (>= 1:3.8.0)",
+          "libpython3.12t64 (>= 3.12.1)",
+          "libslang2 (>= 2.2.4)",
+          "libssl3t64 (>= 3.0.0)",
+          "libstdc++6 (>= 4.1.1)",
+          "libtraceevent1 (>= 1:1.3.0)",
+          "libudev1 (>= 183)",
+          "libunwind8",
+          "libzstd1 (>= 1.5.5)",
+          "linux-tools-common",
+          "zlib1g (>= 1:1.2.3.3)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "de285c7d272ffb293f24",
       "name": "libscalar-string-perl",
       "version": "0.003",
@@ -1968,7 +2081,7 @@
       "id": "de2fee0a81fe35d349d6",
       "name": "linux-modules-nvidia-590-server-open-oracle-7.0",
       "version": "7.0.0",
-      "release": "1013.13~24.04.1+1",
+      "release": "1017.21~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-server-open for the oracle flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-server-open for the oracle flavour (dummy transitional package)",
@@ -4425,7 +4538,7 @@
       "id": "de6deb238bc850d964d3",
       "name": "linux-modules-nvidia-595-server-generic",
       "version": "6.8.0",
-      "release": "147.147+1",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-server for the generic flavour",
       "description": "Extra drivers for nvidia-595-server for the generic flavour",
@@ -4436,7 +4549,7 @@
       "installedSize": 26624,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-server-6.8.0-147-generic (= 6.8.0-147.147+1)",
+          "linux-modules-nvidia-595-server-6.8.0-151-generic (= 6.8.0-151.151)",
           "nvidia-kernel-common-595-server (>= 595.91.07)"
         ],
         "recommends": [],
@@ -4453,7 +4566,7 @@
       "id": "de6f190a83e14831c593",
       "name": "linux-modules-nvidia-550-open-nvidia-7.0",
       "version": "7.0.0",
-      "release": "1024.25~24.04.1",
+      "release": "1025.26~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-550-open for the nvidia flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-550-open for the nvidia flavour (dummy transitional package)",
@@ -4618,6 +4731,30 @@
       }
     },
     {
+      "id": "de7551b6131265e2f97a",
+      "name": "linux-oracle-7.0-headers-7.0.0-1016",
+      "version": "7.0.0",
+      "release": "1016.18~24.04.1",
+      "architecture": "all",
+      "summary": "Header files related to Oracle Linux kernel version 7.0.0",
+      "description": "Header files related to Oracle Linux kernel version 7.0.0",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-oracle-7.0",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 97414144,
+      "dependencies": {
+        "requires": [
+          "coreutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "de77cb9fd6c06af53fa7",
       "name": "libcompojure-clojure",
       "version": "1.6.0",
@@ -4702,23 +4839,25 @@
     {
       "id": "de799bee73d09ca7a7c4",
       "name": "linux-modules-nvidia-610-oem-24.04",
-      "version": "6.17.0",
-      "release": "1033.33+3",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "Extra drivers for nvidia-610 for the oem flavour (dummy transitional package)",
-      "description": "Extra drivers for nvidia-610 for the oem flavour (dummy transitional package)",
+      "summary": "Extra drivers for nvidia-610-oem-24.04 (dummy transitional package)",
+      "description": "Extra drivers for nvidia-610-oem-24.04 (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-restricted-modules-oem-6.17",
+      "sourcePackage": "linux-restricted-modules-hwe-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 20480,
+      "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-open-oem-24.04"
+          "linux-modules-nvidia-610-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [],
+        "provides": [
+          "nvidia-prebuilt-kernel"
+        ],
         "conflicts": [],
         "replaces": []
       }
@@ -5140,7 +5279,7 @@
       "id": "de86c355a35748e3c5ce",
       "name": "binutils-arm-linux-gnueabihf-dbg",
       "version": "2.42",
-      "release": "4ubuntu2.10",
+      "release": "4ubuntu2.11",
       "architecture": "amd64",
       "summary": "GNU binary utilities, for arm-linux-gnueabihf target (debug symbols)",
       "description": "GNU binary utilities, for arm-linux-gnueabihf target (debug symbols)",
@@ -5149,10 +5288,10 @@
       "sourcePackage": "binutils",
       "category": "debug",
       "repository": "official",
-      "installedSize": 64630784,
+      "installedSize": 64634880,
       "dependencies": {
         "requires": [
-          "binutils-arm-linux-gnueabihf (= 2.42-4ubuntu2.10)"
+          "binutils-arm-linux-gnueabihf (= 2.42-4ubuntu2.11)"
         ],
         "recommends": [],
         "suggests": [],
@@ -5435,7 +5574,7 @@
       "id": "de92617318822b679847",
       "name": "linux-modules-iwlwifi-generic",
       "version": "6.8.0",
-      "release": "147.147",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Extra drivers for iwlwifi for the generic flavour",
       "description": "Extra drivers for iwlwifi for the generic flavour",
@@ -5446,7 +5585,7 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-iwlwifi-6.8.0-147-generic"
+          "linux-modules-iwlwifi-6.8.0-151-generic"
         ],
         "recommends": [],
         "suggests": [],
@@ -6087,7 +6226,7 @@
       "id": "dea02278bf32a84cce14",
       "name": "linux-modules-nvidia-610-open-lowlatency-6.8",
       "version": "6.8.0",
-      "release": "147.147.1+2",
+      "release": "149.149.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-610-open for the lowlatency flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-610-open for the lowlatency flavour (dummy transitional package)",
@@ -6543,6 +6682,32 @@
       }
     },
     {
+      "id": "deacdea0ab7b2cfc0a20",
+      "name": "linux-modules-nvidia-595-server-open-6.8.0-1011-vmware",
+      "version": "6.8.0",
+      "release": "1011.11",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1011",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1011",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-vmware",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26352640,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1011-vmware | linux-image-unsigned-6.8.0-1011-vmware",
+          "nvidia-kernel-common-595-server (<= 595.91.07-1)",
+          "nvidia-kernel-common-595-server (>= 595.91.07)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "deacfefe2b290f239e20",
       "name": "libofx-doc",
       "epoch": "1",
@@ -6685,7 +6850,7 @@
       "id": "deaef5d198b510588666",
       "name": "linux-modules-nvidia-575-server-open-aws-edge",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-server-open for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-server-open for the aws flavour (dummy transitional package)",
@@ -7465,7 +7630,7 @@
       "id": "debf49d6b7331cdfed48",
       "name": "libheif-plugin-aomenc",
       "version": "1.17.6",
-      "release": "1ubuntu4.9",
+      "release": "1ubuntu4.10",
       "architecture": "amd64",
       "summary": "ISO/IEC 23008-12:2017 HEIF file format decoder - aomenc plugin",
       "description": "ISO/IEC 23008-12:2017 HEIF file format decoder - aomenc plugin",
@@ -7480,7 +7645,7 @@
           "libaom3 (>= 3.2.0)",
           "libc6 (>= 2.14)",
           "libgcc-s1 (>= 3.3.1)",
-          "libheif1 (= 1.17.6-1ubuntu4.9)",
+          "libheif1 (= 1.17.6-1ubuntu4.10)",
           "libstdc++6 (>= 5.2)"
         ],
         "recommends": [],
@@ -7542,7 +7707,7 @@
       "id": "dec05f07179475876f8c",
       "name": "linux-modules-nvidia-570-server-oracle-7.0",
       "version": "7.0.0",
-      "release": "1013.13~24.04.1+1",
+      "release": "1017.21~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-server for the oracle flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-server for the oracle flavour (dummy transitional package)",
@@ -7874,7 +8039,7 @@
       "id": "dec619389323ee3b38a3",
       "name": "linux-modules-nvidia-550-generic-6.8",
       "version": "6.8.0",
-      "release": "147.147+1",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-550 for the generic flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-550 for the generic flavour (dummy transitional package)",
@@ -8654,6 +8819,32 @@
       }
     },
     {
+      "id": "dedc378cb141b50b58e4",
+      "name": "linux-modules-nvidia-580-open-6.8.0-1073-gcp",
+      "version": "6.8.0",
+      "release": "1073.81",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1073",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1073",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-gcp",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26263552,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1073-gcp | linux-image-unsigned-6.8.0-1073-gcp",
+          "nvidia-kernel-common-580 (<= 580.178.04-1)",
+          "nvidia-kernel-common-580 (>= 580.178.04)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "dedd15558d10099a7dba",
       "name": "ruby-jekyll-watch",
       "version": "2.2.1",
@@ -9394,7 +9585,7 @@
       "id": "def4ad6334f03ec2f548",
       "name": "fetchmail",
       "version": "6.4.38",
-      "release": "1ubuntu4.1",
+      "release": "1ubuntu4.2",
       "architecture": "amd64",
       "summary": "SSL enabled POP3, APOP, IMAP mail gatherer/forwarder",
       "description": "SSL enabled POP3, APOP, IMAP mail gatherer/forwarder",

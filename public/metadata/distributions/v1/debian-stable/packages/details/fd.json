@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "fd",
   "items": [
@@ -141,7 +141,7 @@
       "name": "ruby-activemodel",
       "epoch": "2",
       "version": "7.2.2.2+dfsg",
-      "release": "2~deb13u2",
+      "release": "2~deb13u3",
       "architecture": "all",
       "summary": "toolkit for building modeling frameworks (part of Rails)",
       "description": "toolkit for building modeling frameworks (part of Rails)",
@@ -153,7 +153,7 @@
       "installedSize": 379904,
       "dependencies": {
         "requires": [
-          "ruby-activesupport (= 2:7.2.2.2+dfsg-2~deb13u2)",
+          "ruby-activesupport (= 2:7.2.2.2+dfsg-2~deb13u3)",
           "ruby:any (>= 1:2.5.0)"
         ],
         "recommends": [],
@@ -4693,7 +4693,7 @@
       "id": "fdb69da5ccf64368f79c",
       "name": "liblightdm-gobject-dev",
       "version": "1.32.0",
-      "release": "6+b2",
+      "release": "6+deb13u1",
       "architecture": "amd64",
       "summary": "simple display manager (GObject development files)",
       "description": "simple display manager (GObject development files)",
@@ -4702,12 +4702,12 @@
       "sourcePackage": "lightdm",
       "category": "libdevel",
       "repository": "official",
-      "installedSize": 790528,
+      "installedSize": 789504,
       "dependencies": {
         "requires": [
-          "gir1.2-lightdm-1 (= 1.32.0-6+b2)",
+          "gir1.2-lightdm-1 (= 1.32.0-6+deb13u1)",
           "libglib2.0-dev",
-          "liblightdm-gobject-1-0 (= 1.32.0-6+b2)",
+          "liblightdm-gobject-1-0 (= 1.32.0-6+deb13u1)",
           "libx11-dev",
           "libxklavier-dev"
         ],
@@ -5157,8 +5157,8 @@
       "id": "fdc6fd9ac4eac540a003",
       "name": "libreoffice-l10n-ml",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "all",
       "summary": "office productivity suite -- Malayalam language package",
       "description": "office productivity suite -- Malayalam language package",
@@ -5167,14 +5167,15 @@
       "sourcePackage": "libreoffice",
       "category": "localization",
       "repository": "official",
-      "installedSize": 2641920,
+      "installedSize": 2575360,
       "dependencies": {
         "requires": [
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
           "locales | locales-all"
         ],
         "recommends": [
           "fonts-mlym",
-          "libreoffice-core (>> 4:25.2.3)"
+          "libreoffice-core (>> 4:26.8.3.1)"
         ],
         "suggests": [
           "hunspell-dictionary-ml | myspell-dictionary-ml | libreoffice-spellcheck-ml",
@@ -5184,7 +5185,7 @@
           "mythes-ml"
         ],
         "provides": [
-          "libreoffice-l10n (= 25.2)"
+          "libreoffice-l10n (= 26.8)"
         ],
         "conflicts": [],
         "replaces": []
@@ -5732,7 +5733,7 @@
       "id": "fdd6d02fb9a30267bcdc",
       "name": "libhtml-formhandler-perl",
       "version": "0.40068",
-      "release": "2",
+      "release": "3~deb13u1",
       "architecture": "all",
       "summary": "form handler written in Moose",
       "description": "form handler written in Moose",
@@ -5740,7 +5741,7 @@
       "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
       "category": "perl",
       "repository": "official",
-      "installedSize": 1311744,
+      "installedSize": 1301504,
       "dependencies": {
         "requires": [
           "libaliased-perl",
@@ -5859,7 +5860,7 @@
     {
       "id": "fddb115b5a29f407fb79",
       "name": "php-symfony-twilio-notifier",
-      "version": "6.4.41+dfsg",
+      "version": "6.4.51+dfsg",
       "release": "0+deb13u1",
       "architecture": "all",
       "summary": "Symfony Twilio Notifier Bridge",
@@ -5869,7 +5870,7 @@
       "sourcePackage": "symfony",
       "category": "php",
       "repository": "official",
-      "installedSize": 74752,
+      "installedSize": 75776,
       "dependencies": {
         "requires": [
           "php-common",
@@ -6650,6 +6651,43 @@
       }
     },
     {
+      "id": "fdf59d7205e0f50f15d4",
+      "name": "linux-image-6.12.115+deb13-cloud-amd64-unsigned",
+      "version": "6.12.115",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Linux 6.12 for x86-64 cloud",
+      "description": "Linux 6.12 for x86-64 cloud",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 35717120,
+      "dependencies": {
+        "requires": [
+          "initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool",
+          "kmod"
+        ],
+        "recommends": [
+          "apparmor"
+        ],
+        "suggests": [
+          "debian-kernel-handbook",
+          "firmware-linux-free",
+          "grub-pc | grub-efi-amd64 | extlinux",
+          "linux-doc-6.12"
+        ],
+        "provides": [],
+        "conflicts": [
+          "linux-image-6.12.115+deb13-cloud-amd64"
+        ],
+        "replaces": [
+          "linux-image-6.12.115+deb13-cloud-amd64"
+        ]
+      }
+    },
+    {
       "id": "fdf6ae9e922df9c33dda",
       "name": "task-polish",
       "version": "3.81",
@@ -6735,7 +6773,7 @@
     {
       "id": "fdf87f282a6947244714",
       "name": "firefox-esr-l10n-ff",
-      "version": "153.6.0esr",
+      "version": "153.8.0esr",
       "release": "1~deb13u1",
       "architecture": "all",
       "summary": "Fulah language package for Firefox ESR",
@@ -6744,11 +6782,11 @@
       "sourcePackage": "firefox-esr",
       "category": "localization",
       "repository": "official",
-      "installedSize": 440320,
+      "installedSize": 441344,
       "dependencies": {
         "requires": [
-          "firefox-esr (<< 153.6.0esr-1~deb13u1.1~)",
-          "firefox-esr (>= 153.6.0esr-1~deb13u1)"
+          "firefox-esr (<< 153.8.0esr-1~deb13u1.1~)",
+          "firefox-esr (>= 153.8.0esr-1~deb13u1)"
         ],
         "recommends": [],
         "suggests": [],

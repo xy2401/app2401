@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "cb",
   "items": [
@@ -97,7 +97,7 @@
       "id": "cb0496d2405b0ad190ab",
       "name": "linux-modules-nvidia-590-server-open-azure-7.0",
       "version": "7.0.0",
-      "release": "1017.17~24.04.1+1",
+      "release": "1020.21~24.04.2",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-server-open for the azure flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-server-open for the azure flavour (dummy transitional package)",
@@ -943,22 +943,47 @@
       "id": "cb141e231a17560f2a40",
       "name": "nvidia-driver-470-server",
       "version": "470.256.02",
-      "release": "0ubuntu0.24.04.5",
+      "release": "0ubuntu0.24.04.6",
       "architecture": "amd64",
-      "summary": "NVIDIA driver metapackage",
-      "description": "NVIDIA driver metapackage",
+      "summary": "NVIDIA Server Driver metapackage",
+      "description": "NVIDIA Server Driver metapackage",
       "homepage": "http://www.nvidia.com",
       "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
       "sourcePackage": "nvidia-graphics-drivers-470-server",
       "category": "restricted/libs",
       "repository": "official",
-      "installedSize": 19456,
+      "installedSize": 1573888,
       "dependencies": {
         "requires": [
-          "nvidia-driver-535"
+          "libnvidia-cfg1-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-compute-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-decode-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-encode-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-extra-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-fbc1-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-gl-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-ifr1-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "nvidia-compute-utils-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "nvidia-dkms-470-server (<= 470.256.02-1)",
+          "nvidia-dkms-470-server (>= 470.256.02)",
+          "nvidia-kernel-common-470-server (<= 470.256.02-1)",
+          "nvidia-kernel-common-470-server (>= 470.256.02)",
+          "nvidia-kernel-source-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "nvidia-utils-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "xserver-xorg-video-nvidia-470-server (= 470.256.02-0ubuntu0.24.04.6)"
         ],
-        "recommends": [],
-        "suggests": [],
+        "recommends": [
+          "libnvidia-compute-470-server:i386 (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-decode-470-server:i386 (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-encode-470-server:i386 (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-fbc1-470-server:i386 (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-gl-470-server:i386 (= 470.256.02-0ubuntu0.24.04.6)",
+          "libnvidia-ifr1-470-server:i386 (= 470.256.02-0ubuntu0.24.04.6)"
+        ],
+        "suggests": [
+          "nvidia-prime (>= 0.8)",
+          "nvidia-settings"
+        ],
         "provides": [],
         "conflicts": [],
         "replaces": []
@@ -1053,8 +1078,8 @@
     {
       "id": "cb16695dab94a94e72c7",
       "name": "openjdk-25-dbg",
-      "version": "25.0.4.1+1",
-      "release": "1~24.04.4",
+      "version": "25.0.5.1+2",
+      "release": "1~24.04.1",
       "architecture": "amd64",
       "summary": "Java runtime based on OpenJDK (debugging symbols)",
       "description": "Java runtime based on OpenJDK (debugging symbols)",
@@ -1063,16 +1088,16 @@
       "sourcePackage": "openjdk-25",
       "category": "universe/debug",
       "repository": "official",
-      "installedSize": 389711872,
+      "installedSize": 390279168,
       "dependencies": {
         "requires": [
-          "openjdk-25-jre-headless (= 25.0.4.1+1-1~24.04.4)"
+          "openjdk-25-jre-headless (= 25.0.5.1+2-1~24.04.1)"
         ],
         "recommends": [
-          "openjdk-25-jre (= 25.0.4.1+1-1~24.04.4)"
+          "openjdk-25-jre (= 25.0.5.1+2-1~24.04.1)"
         ],
         "suggests": [
-          "openjdk-25-jdk (= 25.0.4.1+1-1~24.04.4)"
+          "openjdk-25-jdk (= 25.0.5.1+2-1~24.04.1)"
         ],
         "provides": [],
         "conflicts": [],
@@ -1484,7 +1509,7 @@
       "id": "cb1eac3d23cd6614bc82",
       "name": "linux-modules-nvidia-595-open-azure-fde-edge",
       "version": "7.0.0",
-      "release": "1016.16~24.04.1+1",
+      "release": "1020.20~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-open for the azure-fde-edge flavour",
       "description": "Extra drivers for nvidia-595-open for the azure-fde-edge flavour",
@@ -1495,7 +1520,7 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-open-7.0.0-1016-azure-fde (= 7.0.0-1016.16~24.04.1+1)",
+          "linux-modules-nvidia-595-open-7.0.0-1020-azure-fde (= 7.0.0-1020.20~24.04.1)",
           "nvidia-kernel-common-595 (>= 595.99.02)"
         ],
         "recommends": [],
@@ -1512,7 +1537,7 @@
       "id": "cb1ebcad66393328f549",
       "name": "linux-modules-nvidia-535-nvidia-lowlatency-6.8",
       "version": "6.8.0",
-      "release": "1064.67.1+1",
+      "release": "1068.71.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535 for the nvidia-lowlatency flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535 for the nvidia-lowlatency flavour (dummy transitional package)",
@@ -1674,7 +1699,7 @@
       "id": "cb240eb4d61027c42b8c",
       "name": "linux-headers-intel-iotg",
       "version": "6.8.0",
-      "release": "147.147",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Intel-Iotg Linux kernel headers (transitional package)",
       "description": "Intel-Iotg Linux kernel headers (transitional package)",
@@ -1778,7 +1803,7 @@
       "id": "cb29791ac4f96f20040e",
       "name": "linux-modules-nvidia-535-server-azure",
       "version": "7.0.0",
-      "release": "1017.17~24.04.1+1",
+      "release": "1020.21~24.04.2",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-server for the azure flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-server for the azure flavour (dummy transitional package)",
@@ -2232,7 +2257,7 @@
       "id": "cb31b7a82ec6977011e3",
       "name": "network-manager-config-connectivity-debian",
       "version": "1.46.0",
-      "release": "1ubuntu2.8",
+      "release": "1ubuntu2.9",
       "architecture": "all",
       "summary": "NetworkManager configuration to enable connectivity checking",
       "description": "NetworkManager configuration to enable connectivity checking",
@@ -2244,7 +2269,7 @@
       "installedSize": 28672,
       "dependencies": {
         "requires": [
-          "network-manager (>= 1.46.0-1ubuntu2.8)"
+          "network-manager (>= 1.46.0-1ubuntu2.9)"
         ],
         "recommends": [],
         "suggests": [],
@@ -3098,6 +3123,30 @@
         "recommends": [
           "emacs (>= 47.0)"
         ],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "cb463c559a73331f2ce0",
+      "name": "linux-tools-6.8.0-1054-gkeop",
+      "version": "6.8.0",
+      "release": "1054.58",
+      "architecture": "amd64",
+      "summary": "Linux kernel version specific tools for version 6.8.0-1054",
+      "description": "Linux kernel version specific tools for version 6.8.0-1054",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-gkeop",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 1208320,
+      "dependencies": {
+        "requires": [
+          "linux-gkeop-tools-6.8.0-1054"
+        ],
+        "recommends": [],
         "suggests": [],
         "provides": [],
         "conflicts": [],
@@ -4236,6 +4285,30 @@
       }
     },
     {
+      "id": "cb5d81cae6f61d60ceb7",
+      "name": "linux-objects-nvidia-580-6.8.0-1069-aws",
+      "version": "6.8.0",
+      "release": "1069.74",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1069 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1069 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-aws",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 197442560,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "cb5e1cc177987dd5f737",
       "name": "python3-libqcow",
       "version": "20201213",
@@ -5186,7 +5259,7 @@
       "id": "cb77316242a5cc1a050a",
       "name": "linux-modules-nvidia-590-open-nvidia-hwe-24.04",
       "version": "7.0.0",
-      "release": "1024.25~24.04.1",
+      "release": "1025.26~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-open for the nvidia flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-open for the nvidia flavour (dummy transitional package)",
@@ -6048,6 +6121,34 @@
       }
     },
     {
+      "id": "cb8eb6d18e46b753434f",
+      "name": "linux-modules-nvidia-595-6.8.0-1074-azure",
+      "version": "6.8.0",
+      "release": "1074.83",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1074",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1074",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-azure",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 30720,
+      "dependencies": {
+        "requires": [
+          "debconf (>= 0.5) | debconf-2.0",
+          "linux-image-6.8.0-1074-azure | linux-image-unsigned-6.8.0-1074-azure",
+          "linux-objects-nvidia-595-6.8.0-1074-azure (= 6.8.0-1074.83)",
+          "linux-signatures-nvidia-6.8.0-1074-azure (= 6.8.0-1074.83)",
+          "nvidia-kernel-common-595 (>= 595.99.02)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "cb917a07da3602849f34",
       "name": "r-cran-phylobase",
       "version": "0.8.12",
@@ -6232,6 +6333,38 @@
           "libghc-byteorder-prof"
         ],
         "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "cb92e783bd8c43d5fb76",
+      "name": "linux-headers-6.8.0-149-generic",
+      "version": "6.8.0",
+      "release": "149.149",
+      "architecture": "amd64",
+      "summary": "Linux kernel headers for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Linux kernel headers for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 29656064,
+      "dependencies": {
+        "requires": [
+          "libc6 (>= 2.38)",
+          "libelf1t64 (>= 0.144)",
+          "libgcc-s1 (>= 4.2)",
+          "libssl3t64 (>= 3.0.0)",
+          "linux-headers-6.8.0-149",
+          "zlib1g (>= 1:1.2.3.3)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "linux-headers",
+          "linux-headers-3.0"
+        ],
         "conflicts": [],
         "replaces": []
       }
@@ -8450,7 +8583,7 @@
       "id": "cbbdf7e05e6732f56179",
       "name": "libboost-regex1.83-dev",
       "version": "1.83.0",
-      "release": "2.1ubuntu3.2",
+      "release": "2.1ubuntu3.3",
       "architecture": "amd64",
       "summary": "regular expression library for C++",
       "description": "regular expression library for C++",
@@ -8462,8 +8595,8 @@
       "installedSize": 2942976,
       "dependencies": {
         "requires": [
-          "libboost-regex1.83.0 (= 1.83.0-2.1ubuntu3.2)",
-          "libboost1.83-dev (= 1.83.0-2.1ubuntu3.2)",
+          "libboost-regex1.83.0 (= 1.83.0-2.1ubuntu3.3)",
+          "libboost1.83-dev (= 1.83.0-2.1ubuntu3.3)",
           "libicu-dev"
         ],
         "recommends": [],
@@ -8604,17 +8737,17 @@
       "id": "cbc1407f5065904af07b",
       "name": "linux-main-modules-hwe-7.0",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Build interlock package. You do not want to install this package.",
       "description": "Build interlock package. You do not want to install this package.",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
       "category": "devel",
       "repository": "official",
-      "installedSize": 5419008,
+      "installedSize": 5415936,
       "dependencies": {
         "requires": [
-          "linux-headers-7.0.0-42-generic (>= 7.0.0-42.42~24.04.1)"
+          "linux-headers-7.0.0-44-generic (>= 7.0.0-44.44~24.04.1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -9221,14 +9354,14 @@
       "id": "cbce80e8297eb3e149a4",
       "name": "linux-firmware-amd-graphics",
       "version": "20240318.git3b128b60",
-      "release": "0ubuntu3.3",
+      "release": "0ubuntu3.5",
       "architecture": "all",
       "summary": "Firmware for AMD/ATI graphics",
       "description": "Firmware for AMD/ATI graphics",
       "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
       "category": "misc",
       "repository": "official",
-      "installedSize": 29936640,
+      "installedSize": 29938688,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -9380,7 +9513,7 @@
       "id": "cbd3b2abe9374d2540e4",
       "name": "linux-modules-nvidia-575-server-open-oracle",
       "version": "7.0.0",
-      "release": "1013.13~24.04.1+1",
+      "release": "1017.21~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-server-open for the oracle flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-server-open for the oracle flavour (dummy transitional package)",
@@ -10390,7 +10523,7 @@
       "id": "cbf2f7a1b8703919ebcc",
       "name": "xserver-xorg-video-nvidia-460-server",
       "version": "470.256.02",
-      "release": "0ubuntu0.24.04.5",
+      "release": "0ubuntu0.24.04.6",
       "architecture": "amd64",
       "summary": "Transitional package for xserver-xorg-video-nvidia-470-server",
       "description": "Transitional package for xserver-xorg-video-nvidia-470-server",
@@ -10478,6 +10611,30 @@
           "libglib3.0-cil (>= 2.99.3)",
           "libmono-corlib4.5-cil (>= 5.18.0.240)",
           "libmono-system4.0-cil (>= 5.18.0.240)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "cbf552f4ae575f953c09",
+      "name": "linux-vmware-headers-6.8.0-1010",
+      "version": "6.8.0",
+      "release": "1010.10",
+      "architecture": "all",
+      "summary": "Header files related to Linux kernel version 6.8.0",
+      "description": "Header files related to Linux kernel version 6.8.0",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-vmware",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 86489088,
+      "dependencies": {
+        "requires": [
+          "coreutils"
         ],
         "recommends": [],
         "suggests": [],

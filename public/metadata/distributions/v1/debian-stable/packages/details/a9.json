@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "a9",
   "items": [
@@ -413,7 +413,7 @@
     {
       "id": "a90bafe3e368ea6e28a8",
       "name": "php-symfony-vonage-notifier",
-      "version": "6.4.41+dfsg",
+      "version": "6.4.51+dfsg",
       "release": "0+deb13u1",
       "architecture": "all",
       "summary": "Symfony Vonage Notifier Bridge",
@@ -423,7 +423,7 @@
       "sourcePackage": "symfony",
       "category": "php",
       "repository": "official",
-      "installedSize": 72704,
+      "installedSize": 73728,
       "dependencies": {
         "requires": [
           "php-common",
@@ -2265,7 +2265,7 @@
       "name": "libmagickcore-7-headers",
       "epoch": "8",
       "version": "7.1.1.43+dfsg1",
-      "release": "1+deb13u13",
+      "release": "1+deb13u14",
       "architecture": "all",
       "summary": "low-level image manipulation library - header files",
       "description": "low-level image manipulation library - header files",
@@ -2277,7 +2277,7 @@
       "installedSize": 435200,
       "dependencies": {
         "requires": [
-          "imagemagick-7-common (= 8:7.1.1.43+dfsg1-1+deb13u13)"
+          "imagemagick-7-common (= 8:7.1.1.43+dfsg1-1+deb13u14)"
         ],
         "recommends": [],
         "suggests": [],
@@ -2565,6 +2565,43 @@
         "provides": [],
         "conflicts": [],
         "replaces": []
+      }
+    },
+    {
+      "id": "a9458704352ef0491982",
+      "name": "linux-image-6.12.117+deb13-rt-amd64-unsigned",
+      "version": "6.12.117",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Linux 6.12 for 64-bit PCs, PREEMPT_RT",
+      "description": "Linux 6.12 for 64-bit PCs, PREEMPT_RT",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 111560704,
+      "dependencies": {
+        "requires": [
+          "initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool",
+          "kmod"
+        ],
+        "recommends": [
+          "apparmor"
+        ],
+        "suggests": [
+          "debian-kernel-handbook",
+          "firmware-linux-free",
+          "grub-pc | grub-efi-amd64 | extlinux",
+          "linux-doc-6.12"
+        ],
+        "provides": [],
+        "conflicts": [
+          "linux-image-6.12.117+deb13-rt-amd64"
+        ],
+        "replaces": [
+          "linux-image-6.12.117+deb13-rt-amd64"
+        ]
       }
     },
     {
@@ -3451,7 +3488,7 @@
       "id": "a96c116096d2b041461f",
       "name": "libgd-dev",
       "version": "2.3.3",
-      "release": "14~deb13u1",
+      "release": "14~deb13u3",
       "architecture": "amd64",
       "summary": "GD Graphics Library (development version)",
       "description": "GD Graphics Library (development version)",
@@ -3466,7 +3503,7 @@
           "libavif-dev | base-files (<< 11.1~)",
           "libfontconfig-dev",
           "libfreetype6-dev",
-          "libgd3 (= 2.3.3-14~deb13u1)",
+          "libgd3 (= 2.3.3-14~deb13u3)",
           "libheif-dev | base-files (<< 11.1~)",
           "libimagequant-dev",
           "libjpeg-dev",
@@ -5736,7 +5773,7 @@
       "name": "kwin-common",
       "epoch": "4",
       "version": "6.3.6",
-      "release": "1",
+      "release": "1+deb13u1",
       "architecture": "amd64",
       "summary": "KDE window manager, common files",
       "description": "KDE window manager, common files",
@@ -5749,7 +5786,7 @@
       "dependencies": {
         "requires": [
           "kglobalacceld",
-          "kwin-data (= 4:6.3.6-1)",
+          "kwin-data (= 4:6.3.6-1+deb13u1)",
           "libc6 (>= 2.38)",
           "libeis1 (>= 1.0.0)",
           "libepoxy0 (>= 1.0)",
@@ -5797,7 +5834,8 @@
           "qml6-module-qtquick",
           "qml6-module-qtquick-window",
           "qt6-base-private-abi (= 6.8.2)",
-          "qt6-declarative-private-abi (= 6.8.2)"
+          "qt6-declarative-private-abi (= 6.8.2)",
+          "qt6-waylandclient-private-abi (= 6.8.2)"
         ],
         "recommends": [
           "plasma-desktop (>= 4:6.2.90~)"
@@ -7850,8 +7888,8 @@
       "id": "a9fb476064df62186de6",
       "name": "libreoffice-l10n-tg",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "all",
       "summary": "office productivity suite -- Tajik language package",
       "description": "office productivity suite -- Tajik language package",
@@ -7860,13 +7898,14 @@
       "sourcePackage": "libreoffice",
       "category": "localization",
       "repository": "official",
-      "installedSize": 1907712,
+      "installedSize": 1857536,
       "dependencies": {
         "requires": [
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
           "locales | locales-all"
         ],
         "recommends": [
-          "libreoffice-core (>> 4:25.2.3)"
+          "libreoffice-core (>> 4:26.8.3.1)"
         ],
         "suggests": [
           "hunspell-dictionary-tg | myspell-dictionary-tg | libreoffice-spellcheck-tg",
@@ -7876,7 +7915,7 @@
           "mythes-tg"
         ],
         "provides": [
-          "libreoffice-l10n (= 25.2)"
+          "libreoffice-l10n (= 26.8)"
         ],
         "conflicts": [],
         "replaces": []

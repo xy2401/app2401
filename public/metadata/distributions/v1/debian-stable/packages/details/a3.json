@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "a3",
   "items": [
@@ -773,7 +773,7 @@
       "id": "a3134154eb5cf32e7e5c",
       "name": "nut-monitor",
       "version": "2.8.1",
-      "release": "5",
+      "release": "5+deb13u1",
       "architecture": "all",
       "summary": "network UPS tools - GUI application to monitor UPS status",
       "description": "network UPS tools - GUI application to monitor UPS status",
@@ -1567,7 +1567,7 @@
     {
       "id": "a32a32adbced8e515fe9",
       "name": "pdns-backend-geoip",
-      "version": "4.9.18",
+      "version": "4.9.20",
       "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "GeoIP backend for PowerDNS",
@@ -1586,7 +1586,7 @@
           "libmaxminddb0 (>= 1.0.2)",
           "libstdc++6 (>= 13.1)",
           "libyaml-cpp0.8 (>= 0.8.0+dfsg-7)",
-          "pdns-server (= 4.9.18-0+deb13u1)"
+          "pdns-server (= 4.9.20-0+deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -1685,6 +1685,43 @@
         ],
         "replaces": [
           "gcc-mingw-w64-bootstrap"
+        ]
+      }
+    },
+    {
+      "id": "a32c1944ca3feaacbc8b",
+      "name": "linux-image-6.12.118+deb13-cloud-amd64-unsigned",
+      "version": "6.12.118",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Linux 6.12 for x86-64 cloud",
+      "description": "Linux 6.12 for x86-64 cloud",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 35801088,
+      "dependencies": {
+        "requires": [
+          "initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool",
+          "kmod"
+        ],
+        "recommends": [
+          "apparmor"
+        ],
+        "suggests": [
+          "debian-kernel-handbook",
+          "firmware-linux-free",
+          "grub-pc | grub-efi-amd64 | extlinux",
+          "linux-doc-6.12"
+        ],
+        "provides": [],
+        "conflicts": [
+          "linux-image-6.12.118+deb13-cloud-amd64"
+        ],
+        "replaces": [
+          "linux-image-6.12.118+deb13-cloud-amd64"
         ]
       }
     },
@@ -3378,7 +3415,7 @@
     {
       "id": "a35fac966a0b8c0f9f2c",
       "name": "php-symfony-infobip-notifier",
-      "version": "6.4.41+dfsg",
+      "version": "6.4.51+dfsg",
       "release": "0+deb13u1",
       "architecture": "all",
       "summary": "Symfony Infobip Notifier Bridge",
@@ -3388,7 +3425,7 @@
       "sourcePackage": "symfony",
       "category": "php",
       "repository": "official",
-      "installedSize": 67584,
+      "installedSize": 68608,
       "dependencies": {
         "requires": [
           "php-common",
@@ -8067,8 +8104,8 @@
     {
       "id": "a3f16840f597739dbc77",
       "name": "libjavascriptcoregtk-4.1-dev",
-      "version": "2.54.0",
-      "release": "1~deb13u3",
+      "version": "2.54.3",
+      "release": "1~deb13u1",
       "architecture": "amd64",
       "summary": "JavaScript engine library from WebKitGTK - development files",
       "description": "JavaScript engine library from WebKitGTK - development files",
@@ -8081,14 +8118,14 @@
       "dependencies": {
         "requires": [
           "gir1.2-gobject-2.0-dev",
-          "gir1.2-javascriptcoregtk-4.1 (= 2.54.0-1~deb13u3)",
+          "gir1.2-javascriptcoregtk-4.1 (= 2.54.3-1~deb13u1)",
           "libglib2.0-dev",
-          "libjavascriptcoregtk-4.1-0 (= 2.54.0-1~deb13u3)"
+          "libjavascriptcoregtk-4.1-0 (= 2.54.3-1~deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "gir1.2-javascriptcore-4.1-dev (= 2.54.0-1~deb13u3)"
+          "gir1.2-javascriptcore-4.1-dev (= 2.54.3-1~deb13u1)"
         ],
         "conflicts": [],
         "replaces": []
@@ -8209,8 +8246,8 @@
       "id": "a3f3cf78c1343360933c",
       "name": "libreoffice-math-nogui",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "office productivity suite -- equation editor (no GUI variant)",
       "description": "office productivity suite -- equation editor (no GUI variant)",
@@ -8219,15 +8256,17 @@
       "sourcePackage": "libreoffice",
       "category": "editors",
       "repository": "official",
-      "installedSize": 1935360,
+      "installedSize": 1999872,
       "dependencies": {
         "requires": [
           "fonts-opensymbol (>= 2:102.11)",
           "libc6 (>= 2.32)",
           "libgcc-s1 (>= 3.3.1)",
           "libicu76 (>= 76.1-1~)",
-          "libreoffice-core-nogui (= 4:25.2.3-2+deb13u8) | libreoffice-core (= 4:25.2.3-2+deb13u8)",
-          "libreoffice-uiconfig-math (= 4:25.2.3-2+deb13u8)",
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
+          "libreoffice-core-nogui (= 4:26.8.3.1-0+deb13u1) | libreoffice-core (= 4:26.8.3.1-0+deb13u1)",
+          "libreoffice-sal-private-abi (= 26.8.3)",
+          "libreoffice-uiconfig-math (= 4:26.8.3.1-0+deb13u1)",
           "libstdc++6 (>= 11)",
           "libuno-cppu3t64 (>= 4.4.0~alpha)",
           "libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha)",
@@ -8581,16 +8620,16 @@
     {
       "id": "a3ff83c30bbfeb9a79e1",
       "name": "debian-edu-doc-ja",
-      "version": "2.12.27",
+      "version": "2.13.3~deb13u1",
       "architecture": "all",
       "summary": "Japanese documentation from the Debian Edu project",
       "description": "Japanese documentation from the Debian Edu project",
-      "homepage": "https://wiki.debian.org/DebianEdu/Documentation/Bookworm",
+      "homepage": "https://wiki.debian.org/DebianEdu/Documentation/Trixie",
       "maintainer": "Debian Edu Developers <debian-edu@lists.debian.org>",
       "sourcePackage": "debian-edu-doc",
       "category": "doc",
       "repository": "official",
-      "installedSize": 13849600,
+      "installedSize": 20409344,
       "dependencies": {
         "requires": [
           "debian-edu-doc-en"

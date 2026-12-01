@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "01",
   "items": [
@@ -364,7 +364,7 @@
       "id": "010a37a3af50faadbea0",
       "name": "sssd-kcm",
       "version": "2.10.1",
-      "release": "2+b1",
+      "release": "2+deb13u1",
       "architecture": "amd64",
       "summary": "System Security Services Daemon -- Kerberos KCM server implementation",
       "description": "System Security Services Daemon -- Kerberos KCM server implementation",
@@ -373,7 +373,7 @@
       "sourcePackage": "sssd",
       "category": "utils",
       "repository": "official",
-      "installedSize": 476160,
+      "installedSize": 475136,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.34)",
@@ -384,10 +384,10 @@
           "libselinux1 (>= 3.1~)",
           "libsystemd0",
           "libtalloc2 (>= 2.0.4~git20101213)",
-          "libtdb1 (>= 1.2.7+git20101214)",
+          "libtdb1 (>= 1.2.7+git20101215)",
           "libtevent0t64 (>= 0.15.0)",
           "libuuid1 (>= 2.16)",
-          "sssd-common (= 2.10.1-2+b1)"
+          "sssd-common (= 2.10.1-2+deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -2010,6 +2010,43 @@
       }
     },
     {
+      "id": "013a5af364b586ace6d9",
+      "name": "linux-image-6.12.116+deb13-amd64-unsigned",
+      "version": "6.12.116",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Linux 6.12 for 64-bit PCs",
+      "description": "Linux 6.12 for 64-bit PCs",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 111508480,
+      "dependencies": {
+        "requires": [
+          "initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool",
+          "kmod"
+        ],
+        "recommends": [
+          "apparmor"
+        ],
+        "suggests": [
+          "debian-kernel-handbook",
+          "firmware-linux-free",
+          "grub-pc | grub-efi-amd64 | extlinux",
+          "linux-doc-6.12"
+        ],
+        "provides": [],
+        "conflicts": [
+          "linux-image-6.12.116+deb13-amd64"
+        ],
+        "replaces": [
+          "linux-image-6.12.116+deb13-amd64"
+        ]
+      }
+    },
+    {
       "id": "013a873a310e4f86bdb7",
       "name": "libgranite-7-dev",
       "version": "7.6.0",
@@ -3409,6 +3446,33 @@
       }
     },
     {
+      "id": "016033637ad83c09b311",
+      "name": "linux-support-6.12.118+deb13",
+      "version": "6.12.118",
+      "release": "1",
+      "architecture": "all",
+      "summary": "Support files for Linux 6.12",
+      "description": "Support files for Linux 6.12",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 2385920,
+      "dependencies": {
+        "requires": [
+          "python3-dacite",
+          "python3-jinja2",
+          "python3:any"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "0161180c9413aba7c31b",
       "name": "libspring-context-java",
       "version": "4.3.30",
@@ -3491,7 +3555,7 @@
       "id": "01624d88e531dfb8a0a5",
       "name": "grub-coreboot-bin",
       "version": "2.12",
-      "release": "9+deb13u2",
+      "release": "9+deb13u4",
       "architecture": "amd64",
       "summary": "GRand Unified Bootloader, version 2 (Coreboot modules)",
       "description": "GRand Unified Bootloader, version 2 (Coreboot modules)",
@@ -3503,19 +3567,19 @@
       "installedSize": 2035712,
       "dependencies": {
         "requires": [
-          "grub-common (= 2.12-9+deb13u2)"
+          "grub-common (= 2.12-9+deb13u4)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [],
         "conflicts": [
-          "grub-linuxbios (<< 2.12-9+deb13u2)"
+          "grub-linuxbios (<< 2.12-9+deb13u4)"
         ],
         "replaces": [
           "grub-common (<= 1.97~beta2-1)",
           "grub-coreboot (<< 1.99-1)",
           "grub-linuxbios",
-          "grub2 (<< 2.12-9+deb13u2)"
+          "grub2 (<< 2.12-9+deb13u4)"
         ]
       }
     },
@@ -4148,8 +4212,8 @@
       "id": "017811d17b34e8ef67cd",
       "name": "libreoffice-l10n-ts",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "all",
       "summary": "office productivity suite -- Tsonga language package",
       "description": "office productivity suite -- Tsonga language package",
@@ -4158,13 +4222,14 @@
       "sourcePackage": "libreoffice",
       "category": "localization",
       "repository": "official",
-      "installedSize": 1433600,
+      "installedSize": 1421312,
       "dependencies": {
         "requires": [
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
           "locales | locales-all"
         ],
         "recommends": [
-          "libreoffice-core (>> 4:25.2.3)"
+          "libreoffice-core (>> 4:26.8.3.1)"
         ],
         "suggests": [
           "hunspell-dictionary-ts | myspell-dictionary-ts | libreoffice-spellcheck-ts",
@@ -4174,7 +4239,7 @@
           "mythes-ts"
         ],
         "provides": [
-          "libreoffice-l10n (= 25.2)"
+          "libreoffice-l10n (= 26.8)"
         ],
         "conflicts": [],
         "replaces": []
@@ -4616,8 +4681,8 @@
     {
       "id": "01872ca865217a08d8da",
       "name": "gir1.2-javascriptcoregtk-4.1",
-      "version": "2.54.0",
-      "release": "1~deb13u3",
+      "version": "2.54.3",
+      "release": "1~deb13u1",
       "architecture": "amd64",
       "summary": "JavaScript engine library from WebKitGTK - GObject introspection data",
       "description": "JavaScript engine library from WebKitGTK - GObject introspection data",
@@ -4630,12 +4695,12 @@
       "dependencies": {
         "requires": [
           "gir1.2-gobject-2.0",
-          "libjavascriptcoregtk-4.1-0 (= 2.54.0-1~deb13u3)"
+          "libjavascriptcoregtk-4.1-0 (= 2.54.3-1~deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "gir1.2-javascriptcore-4.1 (= 2.54.0-1~deb13u3)"
+          "gir1.2-javascriptcore-4.1 (= 2.54.3-1~deb13u1)"
         ],
         "conflicts": [],
         "replaces": []
@@ -6409,7 +6474,7 @@
     {
       "id": "01bf05c6ef708c7e9b2a",
       "name": "roundcube-core",
-      "version": "1.6.20+dfsg",
+      "version": "1.6.22+dfsg",
       "release": "0+deb13u1",
       "architecture": "all",
       "summary": "skinnable AJAX based webmail solution for IMAP servers",
@@ -6419,7 +6484,7 @@
       "sourcePackage": "roundcube",
       "category": "web",
       "repository": "official",
-      "installedSize": 20427776,
+      "installedSize": 20435968,
       "dependencies": {
         "requires": [
           "dbconfig-common",
@@ -6444,7 +6509,7 @@
           "php-net-sieve (>= 1.4.5)",
           "php-net-smtp (>= 1.10.0)",
           "php-pear (>= 1:1.10.1)",
-          "roundcube-mysql (= 1.6.20+dfsg-0+deb13u1) | roundcube-sqlite3 (= 1.6.20+dfsg-0+deb13u1) | roundcube-pgsql (= 1.6.20+dfsg-0+deb13u1)",
+          "roundcube-mysql (= 1.6.22+dfsg-0+deb13u1) | roundcube-sqlite3 (= 1.6.22+dfsg-0+deb13u1) | roundcube-pgsql (= 1.6.22+dfsg-0+deb13u1)",
           "ucf"
         ],
         "recommends": [

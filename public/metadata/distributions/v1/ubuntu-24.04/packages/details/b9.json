@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "b9",
   "items": [
@@ -901,6 +901,34 @@
       }
     },
     {
+      "id": "b91b249ba378067e9462",
+      "name": "linux-modules-nvidia-595-server-7.0.0-1025-nvidia",
+      "version": "7.0.0",
+      "release": "1025.26~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1025",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1025",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-nvidia-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 28672,
+      "dependencies": {
+        "requires": [
+          "debconf (>= 0.5) | debconf-2.0",
+          "linux-image-7.0.0-1025-nvidia | linux-image-unsigned-7.0.0-1025-nvidia",
+          "linux-objects-nvidia-595-server-7.0.0-1025-nvidia (= 7.0.0-1025.26~24.04.1)",
+          "linux-signatures-nvidia-7.0.0-1025-nvidia (= 7.0.0-1025.26~24.04.1)",
+          "nvidia-kernel-common-595-server (>= 595.91.07)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "b91ba5cdc7f948fbc63c",
       "name": "lib64gphobos4-i386-cross",
       "version": "13.3.0",
@@ -1153,7 +1181,7 @@
       "id": "b92393a4e350c55a7e6c",
       "name": "linux-modules-nvidia-575-server-aws-edge",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-server for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-server for the aws flavour (dummy transitional package)",
@@ -3564,7 +3592,7 @@
       "id": "b9536c09701119dcb973",
       "name": "linux-modules-nvidia-590-generic-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590 for the generic flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590 for the generic flavour (dummy transitional package)",
@@ -3710,7 +3738,7 @@
       "id": "b9540e4a0bc0ac85c16e",
       "name": "libhpmud0",
       "version": "3.23.12+dfsg0",
-      "release": "0ubuntu5.1",
+      "release": "0ubuntu5.4",
       "architecture": "amd64",
       "summary": "HP Multi-Point Transport Driver (hpmud) run-time libraries",
       "description": "HP Multi-Point Transport Driver (hpmud) run-time libraries",
@@ -4205,7 +4233,7 @@
       "id": "b9644055e5e6a865d818",
       "name": "xserver-xorg-video-nvidia-470-server",
       "version": "470.256.02",
-      "release": "0ubuntu0.24.04.5",
+      "release": "0ubuntu0.24.04.6",
       "architecture": "amd64",
       "summary": "NVIDIA binary Xorg driver",
       "description": "NVIDIA binary Xorg driver",
@@ -4214,23 +4242,36 @@
       "sourcePackage": "nvidia-graphics-drivers-470-server",
       "category": "restricted/x11",
       "repository": "official",
-      "installedSize": 19456,
+      "installedSize": 6450176,
       "dependencies": {
         "requires": [
-          "xserver-xorg-video-nvidia-535"
+          "libc6 (>= 2.34)",
+          "libnvidia-cfg1-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "xorg-video-abi-25 | xorg-video-abi-24 | xorg-video-abi-23 | xorg-video-abi-20 | xorg-video-abi-19 | xorg-video-abi-18 | xorg-video-abi-15 | xorg-video-abi-14 | xorg-video-abi-13 | xorg-video-abi-12 | xorg-video-abi-11 | xorg-video-abi-10 | xorg-video-abi-8 | xorg-video-abi-6.0",
+          "xserver-xorg-core (>= 2:1.19.6-1ubuntu2~)"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
+        "provides": [
+          "nvidia-driver-binary",
+          "xorg-driver-binary",
+          "xorg-driver-video"
+        ],
+        "conflicts": [
+          "nvidia-driver-binary",
+          "xorg-driver-binary"
+        ],
+        "replaces": [
+          "nvidia-driver-binary",
+          "xorg-driver-binary"
+        ]
       }
     },
     {
       "id": "b96456a7423f7fe64145",
       "name": "linux-modules-nvidia-595-open-gcp-lts-24.04",
       "version": "6.8.0",
-      "release": "1071.79+2",
+      "release": "1074.82",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-open for the gcp-lts-24.04 flavour",
       "description": "Extra drivers for nvidia-595-open for the gcp-lts-24.04 flavour",
@@ -4241,7 +4282,7 @@
       "installedSize": 25600,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-open-6.8.0-1071-gcp (= 6.8.0-1071.79+2)",
+          "linux-modules-nvidia-595-open-6.8.0-1074-gcp (= 6.8.0-1074.82)",
           "nvidia-kernel-common-595 (>= 595.99.02)"
         ],
         "recommends": [],
@@ -5030,7 +5071,7 @@
       "id": "b97aae65989b9d3c58ec",
       "name": "php8.3-intl",
       "version": "8.3.6",
-      "release": "0ubuntu0.24.04.13",
+      "release": "0ubuntu0.24.04.14",
       "architecture": "amd64",
       "summary": "Internationalisation module for PHP",
       "description": "Internationalisation module for PHP",
@@ -5047,7 +5088,7 @@
           "libicu74 (>= 74.1-1~)",
           "libstdc++6 (>= 4.3)",
           "php-common (>= 1:81~)",
-          "php8.3-common (= 8.3.6-0ubuntu0.24.04.13)",
+          "php8.3-common (= 8.3.6-0ubuntu0.24.04.14)",
           "ucf"
         ],
         "recommends": [],
@@ -5221,7 +5262,7 @@
       "id": "b980ab3fc03ca48a9d97",
       "name": "linux-modules-nvidia-590-server-gke-6.8",
       "version": "6.8.0",
-      "release": "1066.74+2",
+      "release": "1069.78",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-server for the gke flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-server for the gke flavour (dummy transitional package)",
@@ -5279,7 +5320,7 @@
       "id": "b981a5774784407ef165",
       "name": "linux-modules-nvidia-575-server-open-azure-fde-lts-24.04",
       "version": "6.8.0",
-      "release": "1069.76+2",
+      "release": "1072.79",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-server-open for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-server-open for the azure-fde flavour (dummy transitional package)",
@@ -5384,12 +5425,12 @@
     {
       "id": "b9837345c2e6307e63de",
       "name": "openjdk-11-jre-zero",
-      "version": "11.0.32.1+1",
-      "release": "1ubuntu1~24.04",
+      "version": "11.0.33.1+1",
+      "release": "1ubuntu1~24.04.1",
       "architecture": "amd64",
       "summary": "Alternative JVM for OpenJDK, using Zero",
       "description": "Alternative JVM for OpenJDK, using Zero",
-      "homepage": "https://openjdk.java.net/",
+      "homepage": "https://openjdk.org/",
       "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
       "sourcePackage": "openjdk-lts",
       "category": "universe/java",
@@ -5400,7 +5441,7 @@
           "libc6 (>= 2.38)",
           "libgcc-s1 (>= 3.0)",
           "libstdc++6 (>= 4.1.1)",
-          "openjdk-11-jre-headless (= 11.0.32.1+1-1ubuntu1~24.04)"
+          "openjdk-11-jre-headless (= 11.0.33.1+1-1ubuntu1~24.04.1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -5695,7 +5736,7 @@
       "id": "b98f18f66d2ee5330289",
       "name": "linux-modules-nvidia-580-server-generic-7.0",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580-server for the generic-7.0 flavour",
       "description": "Extra drivers for nvidia-580-server for the generic-7.0 flavour",
@@ -5706,7 +5747,7 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-server-7.0.0-42-generic (= 7.0.0-42.42~24.04.1)",
+          "linux-modules-nvidia-580-server-7.0.0-44-generic (= 7.0.0-44.44~24.04.1)",
           "nvidia-kernel-common-580-server (>= 580.178.04)"
         ],
         "recommends": [],
@@ -6619,7 +6660,7 @@
       "id": "b9a1a37ea9e891ed6021",
       "name": "linux-modules-nvidia-595-server-open-nvidia-lowlatency",
       "version": "6.8.0",
-      "release": "1064.67.1+1",
+      "release": "1068.71.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-server-open for the nvidia-lowlatency flavour",
       "description": "Extra drivers for nvidia-595-server-open for the nvidia-lowlatency flavour",
@@ -6630,7 +6671,7 @@
       "installedSize": 27648,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-server-open-6.8.0-1064-nvidia-lowlatency (= 6.8.0-1064.67.1+1)",
+          "linux-modules-nvidia-595-server-open-6.8.0-1068-nvidia-lowlatency (= 6.8.0-1068.71.1)",
           "nvidia-kernel-common-595-server (>= 595.91.07)"
         ],
         "recommends": [],
@@ -6718,6 +6759,30 @@
           "gcc-9-i686-linux-gnu-base (= 9.5.0-6ubuntu2.1cross1)",
           "gobjc++-9-i686-linux-gnu (= 9.5.0-6ubuntu2.1cross1)",
           "gobjc-9-multilib-i686-linux-gnu (= 9.5.0-6ubuntu2.1cross1)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "b9a75774538fb5d02e48",
+      "name": "linux-objects-nvidia-580-open-6.8.0-1072-azure-fde",
+      "version": "6.8.0",
+      "release": "1072.79",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1072 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1072 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-azure-fde",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26255360,
+      "dependencies": {
+        "requires": [
+          "binutils"
         ],
         "recommends": [],
         "suggests": [],
@@ -6856,7 +6921,7 @@
       "id": "b9ac8848d57ca980ffb1",
       "name": "linux-cloud-tools-lowlatency-6.8",
       "version": "6.8.0",
-      "release": "147.147.1",
+      "release": "149.149.1",
       "architecture": "amd64",
       "summary": "lowlatency Linux kernel cloud tools",
       "description": "lowlatency Linux kernel cloud tools",
@@ -6867,7 +6932,7 @@
       "installedSize": 16384,
       "dependencies": {
         "requires": [
-          "linux-cloud-tools-6.8.0-147-lowlatency"
+          "linux-cloud-tools-6.8.0-149-lowlatency"
         ],
         "recommends": [],
         "suggests": [],
@@ -7087,6 +7152,30 @@
         "requires": [
           "libftdi1 (= 0.20-4ubuntu3)",
           "libusb-dev (>= 0.1.11)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "b9b7f7b61ee40a37d4a7",
+      "name": "linux-objects-nvidia-580-server-open-6.8.0-1074-azure",
+      "version": "6.8.0",
+      "release": "1074.83",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1074 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1074 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-azure",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26257408,
+      "dependencies": {
+        "requires": [
+          "binutils"
         ],
         "recommends": [],
         "suggests": [],
@@ -9032,7 +9121,7 @@
       "id": "b9e6b3e70a82a55e6533",
       "name": "linux-modules-nvidia-590-open-generic",
       "version": "6.8.0",
-      "release": "147.147+1",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-open for the generic flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-open for the generic flavour (dummy transitional package)",
@@ -9180,7 +9269,7 @@
       "id": "b9eb09fa03c94abe85d8",
       "name": "linux-modules-nvidia-595-open-azure-fde-6.8",
       "version": "6.8.0",
-      "release": "1069.76+2",
+      "release": "1072.79",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-open for the azure-fde-6.8 flavour",
       "description": "Extra drivers for nvidia-595-open for the azure-fde-6.8 flavour",
@@ -9191,7 +9280,7 @@
       "installedSize": 19456,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-open-6.8.0-1069-azure-fde (= 6.8.0-1069.76+2)",
+          "linux-modules-nvidia-595-open-6.8.0-1072-azure-fde (= 6.8.0-1072.79)",
           "nvidia-kernel-common-595 (>= 595.99.02)"
         ],
         "recommends": [],

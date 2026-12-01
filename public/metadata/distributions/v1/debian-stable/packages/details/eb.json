@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "eb",
   "items": [
@@ -551,7 +551,7 @@
       "id": "eb139a6198388f687bf0",
       "name": "krb5-kdc-ldap",
       "version": "1.21.3",
-      "release": "5+deb13u1",
+      "release": "5+deb13u2",
       "architecture": "amd64",
       "summary": "MIT Kerberos key server (KDC) LDAP plugin",
       "description": "MIT Kerberos key server (KDC) LDAP plugin",
@@ -563,7 +563,7 @@
       "installedSize": 303104,
       "dependencies": {
         "requires": [
-          "krb5-kdc (= 1.21.3-5+deb13u1)",
+          "krb5-kdc (= 1.21.3-5+deb13u2)",
           "libc6 (>= 2.38)",
           "libcom-err2 (>= 1.43.9)",
           "libgssrpc4t64 (>= 1.6.dfsg.2)",
@@ -571,7 +571,7 @@
           "libkadm5srv-mit12 (>= 1.18.2)",
           "libkdb5-10t64 (>= 1.21.3)",
           "libkrb5-3 (>= 1.14+dfsg)",
-          "libkrb5support0 (= 1.21.3-5+deb13u1)",
+          "libkrb5support0 (= 1.21.3-5+deb13u2)",
           "libldap2 (>= 2.6.2)"
         ],
         "recommends": [],
@@ -717,6 +717,34 @@
         "provides": [
           "gir1.2-soup-2.4-dev (= 2.74.3-10.1)"
         ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "eb15c3254d3fe9ef02fe",
+      "name": "librust-rust-uno-dev",
+      "version": "0.1.0+LibO26.8.3.1",
+      "release": "0+deb13u1",
+      "architecture": "amd64",
+      "summary": "Rust FFI binding for LibreOffice UNO API - Rust source code",
+      "description": "Rust FFI binding for LibreOffice UNO API - Rust source code",
+      "homepage": "http://www.libreoffice.org",
+      "maintainer": "Debian LibreOffice Maintainers <debian-openoffice@lists.debian.org>",
+      "sourcePackage": "libreoffice",
+      "category": "rust",
+      "repository": "official",
+      "installedSize": 8501248,
+      "dependencies": {
+        "requires": [
+          "libreoffice-core",
+          "libreoffice-dev"
+        ],
+        "recommends": [],
+        "suggests": [
+          "libreoffice-rust-uno-example"
+        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -1253,7 +1281,7 @@
       "id": "eb271fe7e96d58d60798",
       "name": "mariadb-backup",
       "epoch": "1",
-      "version": "11.8.6",
+      "version": "11.8.9+ds",
       "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "Backup tool for MariaDB server",
@@ -1263,7 +1291,7 @@
       "sourcePackage": "mariadb",
       "category": "database",
       "repository": "official",
-      "installedSize": 33770496,
+      "installedSize": 32536576,
       "dependencies": {
         "requires": [
           "libaio1t64 (>= 0.3.93)",
@@ -1276,7 +1304,7 @@
           "libstdc++6 (>= 14)",
           "libsystemd0 (>= 227)",
           "liburing2 (>= 2.3)",
-          "mariadb-client-core (= 1:11.8.6-0+deb13u1)",
+          "mariadb-client-core (= 1:11.8.9+ds-0+deb13u1)",
           "zlib1g (>= 1:1.2.0)"
         ],
         "recommends": [],
@@ -2298,7 +2326,7 @@
       "name": "llvm-22-doc",
       "epoch": "1",
       "version": "22.1.8",
-      "release": "1~deb13u4",
+      "release": "1~deb13u5",
       "architecture": "all",
       "summary": "Modular compiler and toolchain technologies, documentation",
       "description": "Modular compiler and toolchain technologies, documentation",
@@ -2501,8 +2529,8 @@
       "id": "eb46057e3b2fd381cac5",
       "name": "libreoffice-qt6",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "office productivity suite -- Qt 6 integration",
       "description": "office productivity suite -- Qt 6 integration",
@@ -2511,25 +2539,27 @@
       "sourcePackage": "libreoffice",
       "category": "editors",
       "repository": "official",
-      "installedSize": 1696768,
+      "installedSize": 2774016,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.32)",
           "libcairo2 (>= 1.10.0)",
           "libepoxy0 (>= 1.0)",
           "libgcc-s1 (>= 3.3.1)",
-          "libharfbuzz0b (>= 5.1.0)",
+          "libharfbuzz0b (>= 8.3.0)",
           "libqt6core6t64 (>= 6.8.2)",
           "libqt6gui6 (>= 6.8.2)",
-          "libqt6multimedia6 (>= 6.8.2)",
+          "libqt6multimedia6 (>= 6.6.1)",
           "libqt6multimediawidgets6 (>= 6.6.1)",
           "libqt6widgets6 (>= 6.7.2)",
-          "libreoffice-core (= 4:25.2.3-2+deb13u8)",
+          "libreoffice-core (= 4:26.8.3.1-0+deb13u1)",
+          "libreoffice-sal-private-abi (= 26.8.3)",
           "libstdc++6 (>= 13.1)",
           "libuno-cppu3t64 (>= 4.4.0~alpha)",
           "libuno-cppuhelpergcc3-3t64 (>= 4.0.0~alpha)",
           "libuno-sal3t64 (>= 6.4.0~beta)",
           "libuno-salhelpergcc3-3t64 (>= 1.4.0)",
+          "libxcb1",
           "uno-libs-private"
         ],
         "recommends": [],
@@ -5042,7 +5072,7 @@
       "id": "eb959cdd65f5093ac329",
       "name": "libgpgmepp-doc",
       "version": "1.24.2",
-      "release": "3",
+      "release": "3+deb13u1",
       "architecture": "all",
       "summary": "C++ and Qt bindings for GPGME (documentation for developers)",
       "description": "C++ and Qt bindings for GPGME (documentation for developers)",
@@ -5051,7 +5081,7 @@
       "sourcePackage": "gpgme1.0",
       "category": "doc",
       "repository": "official",
-      "installedSize": 13123584,
+      "installedSize": 13124608,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -5331,7 +5361,7 @@
       "id": "eba138f4354801f3abe6",
       "name": "nut-doc",
       "version": "2.8.1",
-      "release": "5",
+      "release": "5+deb13u1",
       "architecture": "all",
       "summary": "network UPS tools - documentation",
       "description": "network UPS tools - documentation",
@@ -5882,7 +5912,7 @@
       "id": "ebad7befc97430092728",
       "name": "mariadb-plugin-provider-lz4",
       "epoch": "1",
-      "version": "11.8.6",
+      "version": "11.8.9+ds",
       "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "LZ4 compression support in the server and storage engines",
@@ -5892,11 +5922,11 @@
       "sourcePackage": "mariadb",
       "category": "database",
       "repository": "official",
-      "installedSize": 87040,
+      "installedSize": 88064,
       "dependencies": {
         "requires": [
           "liblz4-1 (>= 0.0~r130)",
-          "mariadb-server-core (= 1:11.8.6-0+deb13u1)"
+          "mariadb-server-core (= 1:11.8.9+ds-0+deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -6413,8 +6443,8 @@
       "id": "ebb8a9a676245fdb1c38",
       "name": "libreoffice-base-nogui",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "office productivity suite -- database (no GUI variant)",
       "description": "office productivity suite -- database (no GUI variant)",
@@ -6423,14 +6453,16 @@
       "sourcePackage": "libreoffice",
       "category": "database",
       "repository": "official",
-      "installedSize": 922624,
+      "installedSize": 943104,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.32)",
           "libgcc-s1 (>= 3.3.1)",
-          "libreoffice-base-core (= 4:25.2.3-2+deb13u8)",
-          "libreoffice-base-drivers (= 4:25.2.3-2+deb13u8)",
-          "libreoffice-core-nogui (= 4:25.2.3-2+deb13u8) | libreoffice-core (= 4:25.2.3-2+deb13u8)",
+          "libreoffice-base-core (= 4:26.8.3.1-0+deb13u1)",
+          "libreoffice-base-drivers (= 4:26.8.3.1-0+deb13u1)",
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
+          "libreoffice-core-nogui (= 4:26.8.3.1-0+deb13u1) | libreoffice-core (= 4:26.8.3.1-0+deb13u1)",
+          "libreoffice-sal-private-abi (= 26.8.3)",
           "libstdc++6 (>= 11)",
           "libuno-cppu3t64 (>= 4.4.0~alpha)",
           "libuno-cppuhelpergcc3-3t64 (>= 5.3.0~alpha)",
@@ -6440,7 +6472,7 @@
         ],
         "recommends": [
           "default-jre (>= 2:1.8) | java-runtime (>= 8) | java8-runtime | jre",
-          "libreoffice-java-common (>= 4:25.2.3~)",
+          "libreoffice-java-common (>= 4:26.8.3.1~)",
           "libreoffice-writer"
         ],
         "suggests": [
@@ -7057,7 +7089,7 @@
       "id": "ebcb311d5a299bb95d9b",
       "name": "oar-server-pgsql",
       "version": "2.6.1",
-      "release": "1",
+      "release": "1+deb13u1",
       "architecture": "amd64",
       "summary": "OAR batch scheduler PostgreSQL server backend package",
       "description": "OAR batch scheduler PostgreSQL server backend package",

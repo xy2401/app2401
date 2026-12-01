@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "39",
   "items": [
@@ -1787,8 +1787,8 @@
     {
       "id": "39441883c67cfb7e8e01",
       "name": "debian-edu-artwork-spacefun",
-      "version": "20220131",
-      "release": "1",
+      "version": "20260916",
+      "release": "1~deb13u1",
       "architecture": "all",
       "summary": "Debian Edu Spacefun (squeeze) themes and artwork",
       "description": "Debian Edu Spacefun (squeeze) themes and artwork",
@@ -1797,17 +1797,26 @@
       "sourcePackage": "debian-edu-artwork-legacy",
       "category": "graphics",
       "repository": "official",
-      "installedSize": 7597056,
+      "installedSize": 7604224,
       "dependencies": {
         "requires": [
+          "dconf-gsettings-backend | gsettings-backend",
           "debian-edu-artwork"
         ],
-        "recommends": [],
+        "recommends": [
+          "plymouth-label"
+        ],
         "suggests": [],
         "provides": [],
         "conflicts": [],
         "replaces": [
-          "debian-edu-artwork (<< 0.46~)"
+          "debian-edu-artwork (<< 0.46~)",
+          "debian-edu-artwork-buster",
+          "debian-edu-artwork-ceratopsian",
+          "debian-edu-artwork-emerald",
+          "debian-edu-artwork-futureprototype",
+          "debian-edu-artwork-homeworld",
+          "debian-edu-artwork-softwaves"
         ]
       }
     },
@@ -1840,7 +1849,7 @@
       "id": "3945f4bfeb75fdf40544",
       "name": "incus-client",
       "version": "6.0.4",
-      "release": "2+deb13u11",
+      "release": "2+deb13u12",
       "architecture": "amd64",
       "summary": "Powerful system container and virtual machine manager - client",
       "description": "Powerful system container and virtual machine manager - client",
@@ -4032,7 +4041,7 @@
       "id": "39836f2e54507c3c7b92",
       "name": "thunderbird-l10n-hy-am",
       "epoch": "1",
-      "version": "153.6.0esr",
+      "version": "153.8.0esr",
       "release": "1~deb13u1",
       "architecture": "all",
       "summary": "Armenian language package for Thunderbird",
@@ -4042,11 +4051,11 @@
       "sourcePackage": "thunderbird",
       "category": "localization",
       "repository": "official",
-      "installedSize": 696320,
+      "installedSize": 698368,
       "dependencies": {
         "requires": [
-          "thunderbird (<< 1:153.6.0esr-1~deb13u1.1~)",
-          "thunderbird (>= 1:153.6.0esr-1~deb13u1)"
+          "thunderbird (<< 1:153.8.0esr-1~deb13u1.1~)",
+          "thunderbird (>= 1:153.8.0esr-1~deb13u1)"
         ],
         "recommends": [
           "myspell-hy"
@@ -4093,6 +4102,29 @@
           "gdc (<< 4.4.6-5)",
           "gdc-13 (<< 13.2.0-11)"
         ]
+      }
+    },
+    {
+      "id": "39849e6e77e410d36805",
+      "name": "linux-headers-6.12.116+deb13-common-rt",
+      "version": "6.12.116",
+      "release": "1",
+      "architecture": "all",
+      "summary": "Common header files for Linux 6.12.116+deb13-rt",
+      "description": "Common header files for Linux 6.12.116+deb13-rt",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 51486720,
+      "dependencies": {
+        "requires": [],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
       }
     },
     {
@@ -5768,7 +5800,7 @@
       "id": "39b87d4cee57742b5b8b",
       "name": "ironic-python-agent",
       "version": "10.2.0",
-      "release": "3",
+      "release": "3+deb13u1",
       "architecture": "all",
       "summary": "bare metal hypervisor API for OpenStack - Python Agent",
       "description": "bare metal hypervisor API for OpenStack - Python Agent",
@@ -5776,7 +5808,7 @@
       "maintainer": "Debian OpenStack <team+openstack@tracker.debian.org>",
       "category": "net",
       "repository": "official",
-      "installedSize": 2037760,
+      "installedSize": 2055168,
       "dependencies": {
         "requires": [
           "chrony",
@@ -5849,7 +5881,7 @@
       "name": "llvm-22-tools",
       "epoch": "1",
       "version": "22.1.8",
-      "release": "1~deb13u4",
+      "release": "1~deb13u5",
       "architecture": "amd64",
       "summary": "Modular compiler and toolchain technologies, tools",
       "description": "Modular compiler and toolchain technologies, tools",
@@ -6474,7 +6506,7 @@
     {
       "id": "39cb3b3a92618d454ef4",
       "name": "libapt-pkg7.0",
-      "version": "3.0.3",
+      "version": "3.0.4",
       "architecture": "amd64",
       "summary": "package management runtime library",
       "description": "package management runtime library",
@@ -6482,7 +6514,7 @@
       "sourcePackage": "apt",
       "category": "libs",
       "repository": "official",
-      "installedSize": 3947520,
+      "installedSize": 3948544,
       "dependencies": {
         "requires": [
           "libbz2-1.0",
@@ -6499,11 +6531,11 @@
           "zlib1g (>= 1:1.2.2.3)"
         ],
         "recommends": [
-          "apt (>= 3.0.3)"
+          "apt (>= 3.0.4)"
         ],
         "suggests": [],
         "provides": [
-          "libapt-pkg (= 3.0.3)"
+          "libapt-pkg (= 3.0.4)"
         ],
         "conflicts": [
           "libnettle8 (<< 3.9.1-2.2~)"

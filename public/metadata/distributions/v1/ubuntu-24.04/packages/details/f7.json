@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "f7",
   "items": [
@@ -106,7 +106,7 @@
       "id": "f70200975486b86aa63b",
       "name": "sqlite3",
       "version": "3.45.1",
-      "release": "1ubuntu2.8",
+      "release": "1ubuntu2.11",
       "architecture": "amd64",
       "summary": "Command line interface for SQLite 3",
       "description": "Command line interface for SQLite 3",
@@ -119,7 +119,7 @@
         "requires": [
           "libc6 (>= 2.34)",
           "libreadline8t64 (>= 6.0)",
-          "libsqlite3-0 (= 3.45.1-1ubuntu2.8)",
+          "libsqlite3-0 (= 3.45.1-1ubuntu2.11)",
           "zlib1g (>= 1:1.2.0)"
         ],
         "recommends": [],
@@ -1089,6 +1089,38 @@
         ],
         "suggests": [],
         "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "f7171eff03c79dc24893",
+      "name": "linux-headers-6.8.0-1010-vmware",
+      "version": "6.8.0",
+      "release": "1010.10",
+      "architecture": "amd64",
+      "summary": "Linux kernel headers for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Linux kernel headers for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-vmware",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 117948416,
+      "dependencies": {
+        "requires": [
+          "libc6 (>= 2.38)",
+          "libelf1t64 (>= 0.144)",
+          "libgcc-s1 (>= 4.2)",
+          "libssl3t64 (>= 3.0.0)",
+          "linux-vmware-headers-6.8.0-1010",
+          "zlib1g (>= 1:1.2.3.3)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "linux-headers",
+          "linux-headers-3.0"
+        ],
         "conflicts": [],
         "replaces": []
       }
@@ -2187,7 +2219,7 @@
       "id": "f732865d507c8e0cc6fb",
       "name": "linux-modules-nvidia-535-open-nvidia-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "1024.25~24.04.1",
+      "release": "1025.26~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-open for the nvidia flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-open for the nvidia flavour (dummy transitional package)",
@@ -2386,6 +2418,51 @@
         "suggests": [],
         "provides": [],
         "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "f736b058749e541ee100",
+      "name": "linux-image-6.8.0-1073-gcp",
+      "version": "6.8.0",
+      "release": "1073.81",
+      "architecture": "amd64",
+      "summary": "Signed kernel image gcp",
+      "description": "Signed kernel image gcp",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-signed-gcp",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 15243264,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-6.8.0-1073-gcp"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo"
+        ],
+        "suggests": [
+          "fdutils",
+          "initramfs-tools | linux-initramfs-tool",
+          "linux-gcp-doc-6.8.0 | linux-gcp-source-6.8.0",
+          "linux-gcp-tools",
+          "linux-headers-6.8.0-1073-gcp"
+        ],
+        "provides": [
+          "fuse-module",
+          "linux-image",
+          "spl-dkms",
+          "spl-modules",
+          "v4l2loopback-dkms",
+          "v4l2loopback-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-unsigned-6.8.0-1073-gcp"
+        ],
         "replaces": []
       }
     },
@@ -3097,6 +3174,32 @@
       }
     },
     {
+      "id": "f7494742c12f9d16b6d6",
+      "name": "linux-modules-nvidia-595-open-7.0.0-1019-azure-fde",
+      "version": "7.0.0",
+      "release": "1019.19~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1019",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1019",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-azure-fde-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 25812992,
+      "dependencies": {
+        "requires": [
+          "linux-image-7.0.0-1019-azure-fde | linux-image-unsigned-7.0.0-1019-azure-fde",
+          "nvidia-kernel-common-595 (<= 595.99.02-1)",
+          "nvidia-kernel-common-595 (>= 595.99.02)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "f74abb38ad6fa0a98f34",
       "name": "libspock-java",
       "version": "0.7-groovy-2.0",
@@ -3359,7 +3462,7 @@
       "id": "f75064634fe5b885f2a4",
       "name": "linux-modules-nvidia-570-server-open-azure-lts-24.04",
       "version": "6.8.0",
-      "release": "1071.79+2",
+      "release": "1074.83",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-server-open for the azure flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-server-open for the azure flavour (dummy transitional package)",
@@ -4621,7 +4724,7 @@
       "id": "f76f8dc65dcc61854679",
       "name": "linux-modules-nvidia-615-open-azure-7.0",
       "version": "7.0.0",
-      "release": "1017.17~24.04.1+1",
+      "release": "1020.21~24.04.2",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-615-open for the azure-7.0 flavour",
       "description": "Extra drivers for nvidia-615-open for the azure-7.0 flavour",
@@ -4632,13 +4735,13 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-open-7.0.0-1017-azure (= 7.0.0-1017.17~24.04.1+1)",
+          "linux-modules-nvidia-615-open-7.0.0-1020-azure (= 7.0.0-1020.21~24.04.2)",
           "nvidia-kernel-common-615 (>= 615.71.09)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "nvidia-dkms-615-open (= 615.71.09-0ubuntu0.24.04.1)",
+          "nvidia-dkms-615-open (= 615.71.09-0ubuntu0.24.04.2)",
           "nvidia-prebuilt-kernel"
         ],
         "conflicts": [],
@@ -4676,7 +4779,7 @@
       "id": "f771bf1bc33bdfd03f45",
       "name": "linux-modules-nvidia-550-aws",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-550 for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-550 for the aws flavour (dummy transitional package)",
@@ -5109,7 +5212,7 @@
       "id": "f77eab185d2afb88af0d",
       "name": "linux-modules-nvidia-575-lowlatency",
       "version": "6.8.0",
-      "release": "147.147.1+2",
+      "release": "149.149.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575 for the lowlatency flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575 for the lowlatency flavour (dummy transitional package)",
@@ -5375,7 +5478,7 @@
     {
       "id": "f784f383bd5812e09438",
       "name": "dotnet-targeting-pack-8.0",
-      "version": "8.0.33",
+      "version": "8.0.34",
       "release": "0ubuntu1~24.04.1",
       "architecture": "amd64",
       "summary": "Internal - targeting pack for Microsoft.NETCore.App 8.0",
@@ -7541,6 +7644,31 @@
       }
     },
     {
+      "id": "f7b4e44b05fcfe32b38f",
+      "name": "libstd-rust-1.97-dev-wasm32",
+      "version": "1.97.1+dfsg~24.04",
+      "release": "0ubuntu1~24.04.1",
+      "architecture": "all",
+      "summary": "Rust standard libraries - development files",
+      "description": "Rust standard libraries - development files",
+      "homepage": "http://www.rust-lang.org/",
+      "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+      "sourcePackage": "rustc-1.97",
+      "category": "universe/libdevel",
+      "repository": "official",
+      "installedSize": 223783936,
+      "dependencies": {
+        "requires": [],
+        "recommends": [
+          "rust-1.97-llvm"
+        ],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "f7b55c96feb5abcf8b9a",
       "name": "libghc-hxt-unicode-prof",
       "version": "9.0.2.4",
@@ -7572,19 +7700,19 @@
     {
       "id": "f7b5b4864c7267209aee",
       "name": "linux-modules-nvidia-575-oem-24.04c",
-      "version": "6.17.0",
-      "release": "1033.33+3",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-oem-24.04c (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-oem-24.04c (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-restricted-modules-oem-6.17",
+      "sourcePackage": "linux-restricted-modules-hwe-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 20480,
+      "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-575-oem-24.04d"
+          "linux-modules-nvidia-575-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
@@ -8416,7 +8544,7 @@
       "id": "f7ca6acfd347d8d72099",
       "name": "linux-modules-nvidia-590-server-aws-edge",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-server for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-server for the aws flavour (dummy transitional package)",
@@ -8715,7 +8843,7 @@
       "id": "f7ce377aa79aa0c9e027",
       "name": "linux-modules-nvidia-535-open-vmware",
       "version": "6.8.0",
-      "release": "1008.8+1",
+      "release": "1011.11",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-open for the vmware flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-open for the vmware flavour (dummy transitional package)",
@@ -9366,7 +9494,7 @@
       "id": "f7d8fb1faebc0b0e8f2e",
       "name": "linux-modules-nvidia-595-server-azure-edge",
       "version": "7.0.0",
-      "release": "1017.17~24.04.1+1",
+      "release": "1020.21~24.04.2",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-server for the azure-edge flavour",
       "description": "Extra drivers for nvidia-595-server for the azure-edge flavour",
@@ -9377,7 +9505,7 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-server-7.0.0-1017-azure (= 7.0.0-1017.17~24.04.1+1)",
+          "linux-modules-nvidia-595-server-7.0.0-1020-azure (= 7.0.0-1020.21~24.04.2)",
           "nvidia-kernel-common-595-server (>= 595.91.07)"
         ],
         "recommends": [],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "95",
   "items": [
@@ -422,7 +422,7 @@
       "id": "9507df1609b8bb1ce68f",
       "name": "sssd-ad",
       "version": "2.10.1",
-      "release": "2+b1",
+      "release": "2+deb13u1",
       "architecture": "amd64",
       "summary": "System Security Services Daemon -- Active Directory back end",
       "description": "System Security Services Daemon -- Active Directory back end",
@@ -431,7 +431,7 @@
       "sourcePackage": "sssd",
       "category": "utils",
       "repository": "official",
-      "installedSize": 411648,
+      "installedSize": 414720,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.34)",
@@ -440,17 +440,17 @@
           "libini-config5t64 (>= 0.4.0)",
           "libldap2 (>= 2.6.2)",
           "libldb2 (>= 0.9.21)",
-          "libndr5 (>= 2:4.20.0~rc1)",
+          "libndr6 (>= 2:4.20.0~rc1)",
           "libpopt0 (>= 1.14)",
           "libsasl2-2 (>= 2.1.28+dfsg1)",
           "libsmbclient0 (>= 2:4.0.3+dfsg1)",
-          "libsss-idmap0 (= 2.10.1-2+b1)",
+          "libsss-idmap0 (= 2.10.1-2+deb13u1)",
           "libtalloc2 (>= 2.0.4~git20101213)",
           "libtevent0t64 (>= 0.15.0)",
-          "samba-libs (>> 2:4.21.3+dfsg-6~)",
-          "sssd-ad-common (= 2.10.1-2+b1)",
-          "sssd-common (= 2.10.1-2+b1)",
-          "sssd-krb5-common (= 2.10.1-2+b1)"
+          "samba-libs (>> 2:4.22.11+dfsg-0+deb13u1~)",
+          "sssd-ad-common (= 2.10.1-2+deb13u1)",
+          "sssd-common (= 2.10.1-2+deb13u1)",
+          "sssd-krb5-common (= 2.10.1-2+deb13u1)"
         ],
         "recommends": [],
         "suggests": [
@@ -551,7 +551,7 @@
       "id": "9509ffef4bb4f706198e",
       "name": "liblomiri-download-manager-client0t64",
       "version": "0.2.1",
-      "release": "3",
+      "release": "3+deb13u1",
       "architecture": "amd64",
       "summary": "Qt5 library for Lomiri Download Manager - shared client library",
       "description": "Qt5 library for Lomiri Download Manager - shared client library",
@@ -567,17 +567,17 @@
           "libboost-thread1.83.0 (>= 1.83.0)",
           "libc6 (>= 2.34)",
           "libgcc-s1 (>= 3.0)",
-          "libldm-common0t64 (= 0.2.1-3)",
-          "liblomiri-download-manager-common0t64 (= 0.2.1-3)",
+          "libldm-common0t64 (= 0.2.1-3+deb13u1)",
+          "liblomiri-download-manager-common0t64 (= 0.2.1-3+deb13u1)",
           "libqt5core5t64 (>= 5.15.1)",
-          "libqt5dbus5t64 (>= 5.0.2)",
+          "libqt5dbus5t64 (>= 5.15.1)",
           "libstdc++6 (>= 14)",
-          "lomiri-download-manager-common (>= 0.2.1-3)"
+          "lomiri-download-manager-common (>= 0.2.1-3+deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "liblomiri-download-manager-client0 (= 0.2.1-3)"
+          "liblomiri-download-manager-client0 (= 0.2.1-3+deb13u1)"
         ],
         "conflicts": [],
         "replaces": [
@@ -788,8 +788,8 @@
     {
       "id": "950f064bce6b1d177a2e",
       "name": "libjavascriptcoregtk-4.1-0",
-      "version": "2.54.0",
-      "release": "1~deb13u3",
+      "version": "2.54.3",
+      "release": "1~deb13u1",
       "architecture": "amd64",
       "summary": "JavaScript engine library from WebKitGTK",
       "description": "JavaScript engine library from WebKitGTK",
@@ -798,7 +798,7 @@
       "sourcePackage": "webkit2gtk",
       "category": "libs",
       "repository": "official",
-      "installedSize": 34098176,
+      "installedSize": 33463296,
       "dependencies": {
         "requires": [
           "libatomic1 (>= 4.8)",
@@ -2634,6 +2634,35 @@
       "dependencies": {
         "requires": [
           "python3:any"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "954584937a490f24da37",
+      "name": "linux-headers-6.12.117+deb13-rt-amd64",
+      "version": "6.12.117",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Header files for Linux 6.12.117+deb13-rt-amd64",
+      "description": "Header files for Linux 6.12.117+deb13-rt-amd64",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 10583040,
+      "dependencies": {
+        "requires": [
+          "gcc-14",
+          "linux-base (>= 4.12~)",
+          "linux-headers-6.12.117+deb13-common-rt (= 6.12.117-1)",
+          "linux-image-6.12.117+deb13-rt-amd64 (= 6.12.117-1) | linux-image-6.12.117+deb13-rt-amd64-unsigned (= 6.12.117-1)",
+          "linux-kbuild-6.12.117+deb13"
         ],
         "recommends": [],
         "suggests": [],
@@ -4746,7 +4775,7 @@
       "id": "9587a2ecb5df290b1005",
       "name": "gosa-schema",
       "version": "2.8~git20230203.10abe45+dfsg",
-      "release": "19",
+      "release": "19+deb13u1",
       "architecture": "all",
       "summary": "LDAP schema for GOsa",
       "description": "LDAP schema for GOsa",
@@ -4755,7 +4784,7 @@
       "sourcePackage": "gosa",
       "category": "web",
       "repository": "official",
-      "installedSize": 397312,
+      "installedSize": 398336,
       "dependencies": {
         "requires": [],
         "recommends": [
@@ -7999,7 +8028,7 @@
     {
       "id": "95f55ff41af923f3a7fe",
       "name": "php-symfony-notifier",
-      "version": "6.4.41+dfsg",
+      "version": "6.4.51+dfsg",
       "release": "0+deb13u1",
       "architecture": "all",
       "summary": "Sends notifications via one or more channels (email, SMS, ...)",
@@ -8009,7 +8038,7 @@
       "sourcePackage": "symfony",
       "category": "php",
       "repository": "official",
-      "installedSize": 238592,
+      "installedSize": 239616,
       "dependencies": {
         "requires": [
           "php-common",
@@ -8228,8 +8257,8 @@
       "id": "95ffc7a6786b6f6c24f3",
       "name": "libreoffice-l10n-zh-cn",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "all",
       "summary": "office productivity suite -- Chinese_simplified language package",
       "description": "office productivity suite -- Chinese_simplified language package",
@@ -8238,13 +8267,14 @@
       "sourcePackage": "libreoffice",
       "category": "localization",
       "repository": "official",
-      "installedSize": 4131840,
+      "installedSize": 4229120,
       "dependencies": {
         "requires": [
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
           "locales | locales-all"
         ],
         "recommends": [
-          "libreoffice-core (>> 4:25.2.3)"
+          "libreoffice-core (>> 4:26.8.3.1)"
         ],
         "suggests": [
           "hunspell-dictionary-zh-cn | myspell-dictionary-zh-cn | libreoffice-spellcheck-zh-cn",
@@ -8254,7 +8284,7 @@
           "mythes-zh-cn"
         ],
         "provides": [
-          "libreoffice-l10n (= 25.2)"
+          "libreoffice-l10n (= 26.8)"
         ],
         "conflicts": [],
         "replaces": []

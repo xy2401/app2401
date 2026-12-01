@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "f4",
   "items": [
@@ -804,8 +804,8 @@
       "id": "f41b0043efb3f108eba3",
       "name": "libreoffice-l10n-ko",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "all",
       "summary": "office productivity suite -- Korean language package",
       "description": "office productivity suite -- Korean language package",
@@ -814,13 +814,14 @@
       "sourcePackage": "libreoffice",
       "category": "localization",
       "repository": "official",
-      "installedSize": 3316736,
+      "installedSize": 3233792,
       "dependencies": {
         "requires": [
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
           "locales | locales-all"
         ],
         "recommends": [
-          "libreoffice-core (>> 4:25.2.3)"
+          "libreoffice-core (>> 4:26.8.3.1)"
         ],
         "suggests": [
           "hunspell-dictionary-ko | myspell-dictionary-ko | libreoffice-spellcheck-ko",
@@ -830,7 +831,7 @@
           "mythes-ko"
         ],
         "provides": [
-          "libreoffice-l10n (= 25.2)"
+          "libreoffice-l10n (= 26.8)"
         ],
         "conflicts": [],
         "replaces": []
@@ -1273,7 +1274,7 @@
       "name": "libmlir-22",
       "epoch": "1",
       "version": "22.1.8",
-      "release": "1~deb13u4",
+      "release": "1~deb13u5",
       "architecture": "amd64",
       "summary": "Multi-Level Intermediate Representation library",
       "description": "Multi-Level Intermediate Representation library",
@@ -2627,8 +2628,8 @@
       "id": "f44395e0bccaee5c8869",
       "name": "gir1.2-lokdocview-0.1",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "GTK+ 3 widget wrapping LibreOffice functionality - introspection",
       "description": "GTK+ 3 widget wrapping LibreOffice functionality - introspection",
@@ -2637,7 +2638,7 @@
       "sourcePackage": "libreoffice",
       "category": "introspection",
       "repository": "official",
-      "installedSize": 77824,
+      "installedSize": 87040,
       "dependencies": {
         "requires": [
           "gir1.2-gdk-3.0",
@@ -2646,7 +2647,7 @@
           "gir1.2-glib-2.0",
           "gir1.2-gobject-2.0",
           "gir1.2-gtk-3.0",
-          "liblibreofficekitgtk (= 4:25.2.3-2+deb13u8)"
+          "liblibreofficekitgtk (= 4:26.8.3.1-0+deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -3165,6 +3166,43 @@
         ],
         "conflicts": [],
         "replaces": []
+      }
+    },
+    {
+      "id": "f44e887689d9331c133d",
+      "name": "linux-image-6.12.118+deb13-cloud-amd64",
+      "version": "6.12.118",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Linux 6.12 for x86-64 cloud (signed)",
+      "description": "Linux 6.12 for x86-64 cloud (signed)",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux-signed-amd64",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 35799040,
+      "dependencies": {
+        "requires": [
+          "initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool",
+          "kmod"
+        ],
+        "recommends": [
+          "apparmor"
+        ],
+        "suggests": [
+          "debian-kernel-handbook",
+          "firmware-linux-free",
+          "grub-pc | grub-efi-amd64 | extlinux",
+          "linux-doc-6.12"
+        ],
+        "provides": [],
+        "conflicts": [
+          "linux-image-6.12.118+deb13-cloud-amd64-unsigned"
+        ],
+        "replaces": [
+          "linux-image-6.12.118+deb13-cloud-amd64-unsigned"
+        ]
       }
     },
     {
@@ -4133,7 +4171,7 @@
       "id": "f4662a7ab0bcead917a4",
       "name": "oar-server-mysql",
       "version": "2.6.1",
-      "release": "1",
+      "release": "1+deb13u1",
       "architecture": "amd64",
       "summary": "OAR batch scheduler MySQL server backend package",
       "description": "OAR batch scheduler MySQL server backend package",
@@ -5068,7 +5106,7 @@
       "id": "f480c95f7eb09cb357d3",
       "name": "libparted-i18n",
       "version": "3.6",
-      "release": "5",
+      "release": "5+deb13u1",
       "architecture": "all",
       "summary": "disk partition manipulator - i18n support",
       "description": "disk partition manipulator - i18n support",
@@ -5511,11 +5549,48 @@
       }
     },
     {
+      "id": "f494a4f3d64a70faa6c2",
+      "name": "linux-image-6.12.117+deb13-amd64",
+      "version": "6.12.117",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Linux 6.12 for 64-bit PCs (signed)",
+      "description": "Linux 6.12 for 64-bit PCs (signed)",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux-signed-amd64",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 111514624,
+      "dependencies": {
+        "requires": [
+          "initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool",
+          "kmod"
+        ],
+        "recommends": [
+          "apparmor"
+        ],
+        "suggests": [
+          "debian-kernel-handbook",
+          "firmware-linux-free",
+          "grub-pc | grub-efi-amd64 | extlinux",
+          "linux-doc-6.12"
+        ],
+        "provides": [],
+        "conflicts": [
+          "linux-image-6.12.117+deb13-amd64-unsigned"
+        ],
+        "replaces": [
+          "linux-image-6.12.117+deb13-amd64-unsigned"
+        ]
+      }
+    },
+    {
       "id": "f496694a845f11b52c04",
       "name": "libomp-22-dev",
       "epoch": "1",
       "version": "22.1.8",
-      "release": "1~deb13u4",
+      "release": "1~deb13u5",
       "architecture": "amd64",
       "summary": "LLVM OpenMP runtime - dev package",
       "description": "LLVM OpenMP runtime - dev package",
@@ -7573,7 +7648,7 @@
       "name": "libc++abi-22-dev-wasm32",
       "epoch": "1",
       "version": "22.1.8",
-      "release": "1~deb13u4",
+      "release": "1~deb13u5",
       "architecture": "all",
       "summary": "LLVM low level support for a standard C++ library (WASI)",
       "description": "LLVM low level support for a standard C++ library (WASI)",
@@ -7793,7 +7868,7 @@
     {
       "id": "f4ce712a4745d75f7b49",
       "name": "firefox-esr-l10n-pt-br",
-      "version": "153.6.0esr",
+      "version": "153.8.0esr",
       "release": "1~deb13u1",
       "architecture": "all",
       "summary": "Portuguese (Brazil) language package for Firefox ESR",
@@ -7802,11 +7877,11 @@
       "sourcePackage": "firefox-esr",
       "category": "localization",
       "repository": "official",
-      "installedSize": 552960,
+      "installedSize": 553984,
       "dependencies": {
         "requires": [
-          "firefox-esr (<< 153.6.0esr-1~deb13u1.1~)",
-          "firefox-esr (>= 153.6.0esr-1~deb13u1)"
+          "firefox-esr (<< 153.8.0esr-1~deb13u1.1~)",
+          "firefox-esr (>= 153.8.0esr-1~deb13u1)"
         ],
         "recommends": [
           "hunspell-pt-br | myspell-pt-br"
@@ -8361,7 +8436,7 @@
       "name": "ironic-conductor",
       "epoch": "1",
       "version": "29.0.5",
-      "release": "0+deb13u3",
+      "release": "0+deb13u4",
       "architecture": "all",
       "summary": "bare metal hypervisor API for OpenStack - conductor",
       "description": "bare metal hypervisor API for OpenStack - conductor",
@@ -8370,12 +8445,12 @@
       "sourcePackage": "ironic",
       "category": "net",
       "repository": "official",
-      "installedSize": 35840,
+      "installedSize": 36864,
       "dependencies": {
         "requires": [
           "ipmitool",
           "ipxe",
-          "ironic-common (= 1:29.0.5-0+deb13u3)",
+          "ironic-common (= 1:29.0.5-0+deb13u4)",
           "open-iscsi",
           "pxelinux",
           "qemu-utils",
@@ -9196,8 +9271,8 @@
       "id": "f4f22f7c48dc736fe563",
       "name": "libreoffice-l10n-fa",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "all",
       "summary": "office productivity suite -- Farsi language package",
       "description": "office productivity suite -- Farsi language package",
@@ -9206,14 +9281,15 @@
       "sourcePackage": "libreoffice",
       "category": "localization",
       "repository": "official",
-      "installedSize": 1881088,
+      "installedSize": 1844224,
       "dependencies": {
         "requires": [
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
           "locales | locales-all"
         ],
         "recommends": [
           "fonts-farsiweb",
-          "libreoffice-core (>> 4:25.2.3)"
+          "libreoffice-core (>> 4:26.8.3.1)"
         ],
         "suggests": [
           "hunspell-dictionary-fa | myspell-dictionary-fa | libreoffice-spellcheck-fa",
@@ -9223,7 +9299,7 @@
           "mythes-fa"
         ],
         "provides": [
-          "libreoffice-l10n (= 25.2)"
+          "libreoffice-l10n (= 26.8)"
         ],
         "conflicts": [],
         "replaces": []
@@ -9232,7 +9308,7 @@
     {
       "id": "f4f4a4ebb569365104c3",
       "name": "libcpupower-dev",
-      "version": "6.12.113",
+      "version": "6.12.118",
       "release": "1",
       "architecture": "amd64",
       "summary": "CPU frequency and voltage scaling tools for Linux (development files)",
@@ -9242,10 +9318,10 @@
       "sourcePackage": "linux",
       "category": "libdevel",
       "repository": "official",
-      "installedSize": 1490944,
+      "installedSize": 1571840,
       "dependencies": {
         "requires": [
-          "libcpupower1 (= 6.12.113-1)"
+          "libcpupower1 (= 6.12.118-1)"
         ],
         "recommends": [],
         "suggests": [],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "ad",
   "items": [
@@ -2036,7 +2036,7 @@
     {
       "id": "ad3d8129fd05c5bf2c5d",
       "name": "php-symfony-templating",
-      "version": "6.4.41+dfsg",
+      "version": "6.4.51+dfsg",
       "release": "0+deb13u1",
       "architecture": "all",
       "summary": "tools needed to build a template system",
@@ -2046,7 +2046,7 @@
       "sourcePackage": "symfony",
       "category": "php",
       "repository": "official",
-      "installedSize": 113664,
+      "installedSize": 115712,
       "dependencies": {
         "requires": [
           "php-common",
@@ -3418,7 +3418,7 @@
       "id": "ad6c40eed707307691b6",
       "name": "mariadb-plugin-cracklib-password-check",
       "epoch": "1",
-      "version": "11.8.6",
+      "version": "11.8.9+ds",
       "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "CrackLib Password Validation Plugin for MariaDB server",
@@ -3428,12 +3428,12 @@
       "sourcePackage": "mariadb",
       "category": "database",
       "repository": "official",
-      "installedSize": 84992,
+      "installedSize": 86016,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.14)",
           "libcrack2 (>= 2.9.0)",
-          "mariadb-server-core (= 1:11.8.6-0+deb13u1)"
+          "mariadb-server-core (= 1:11.8.9+ds-0+deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -4320,7 +4320,7 @@
       "name": "python3-clang-22",
       "epoch": "1",
       "version": "22.1.8",
-      "release": "1~deb13u4",
+      "release": "1~deb13u5",
       "architecture": "amd64",
       "summary": "Clang Python Bindings",
       "description": "Clang Python Bindings",
@@ -4608,7 +4608,7 @@
     {
       "id": "ad8fb552c46bbb6d03ba",
       "name": "php8.4-curl",
-      "version": "8.4.27",
+      "version": "8.4.28",
       "release": "1~deb13u1",
       "architecture": "amd64",
       "summary": "CURL module for PHP",
@@ -4624,7 +4624,7 @@
           "libc6 (>= 2.14)",
           "libcurl4t64 (>= 7.63.0)",
           "php-common (>= 2:95~)",
-          "php8.4-common (= 8.4.27-1~deb13u1)",
+          "php8.4-common (= 8.4.28-1~deb13u1)",
           "ucf"
         ],
         "recommends": [],
@@ -6557,7 +6557,7 @@
     {
       "id": "adc63f7010b82f146585",
       "name": "lintian-doc",
-      "version": "2.122.0",
+      "version": "2.122.0+deb13u1",
       "architecture": "all",
       "summary": "Debian package checker -- HTML documentation",
       "description": "Debian package checker -- HTML documentation",
@@ -6566,7 +6566,7 @@
       "sourcePackage": "lintian",
       "category": "doc",
       "repository": "official",
-      "installedSize": 7549952,
+      "installedSize": 7565312,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -7688,7 +7688,7 @@
       "id": "ade3012b2d47f4d329a8",
       "name": "thunderbird-l10n-ast",
       "epoch": "1",
-      "version": "153.6.0esr",
+      "version": "153.8.0esr",
       "release": "1~deb13u1",
       "architecture": "all",
       "summary": "Asturian language package for Thunderbird",
@@ -7698,11 +7698,11 @@
       "sourcePackage": "thunderbird",
       "category": "localization",
       "repository": "official",
-      "installedSize": 577536,
+      "installedSize": 579584,
       "dependencies": {
         "requires": [
-          "thunderbird (<< 1:153.6.0esr-1~deb13u1.1~)",
-          "thunderbird (>= 1:153.6.0esr-1~deb13u1)"
+          "thunderbird (<< 1:153.8.0esr-1~deb13u1.1~)",
+          "thunderbird (>= 1:153.8.0esr-1~deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -7786,6 +7786,43 @@
         "provides": [],
         "conflicts": [],
         "replaces": []
+      }
+    },
+    {
+      "id": "ade4eb5464efb3234031",
+      "name": "linux-image-6.12.118+deb13-rt-amd64-unsigned",
+      "version": "6.12.118",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Linux 6.12 for 64-bit PCs, PREEMPT_RT",
+      "description": "Linux 6.12 for 64-bit PCs, PREEMPT_RT",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 111543296,
+      "dependencies": {
+        "requires": [
+          "initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool",
+          "kmod"
+        ],
+        "recommends": [
+          "apparmor"
+        ],
+        "suggests": [
+          "debian-kernel-handbook",
+          "firmware-linux-free",
+          "grub-pc | grub-efi-amd64 | extlinux",
+          "linux-doc-6.12"
+        ],
+        "provides": [],
+        "conflicts": [
+          "linux-image-6.12.118+deb13-rt-amd64"
+        ],
+        "replaces": [
+          "linux-image-6.12.118+deb13-rt-amd64"
+        ]
       }
     },
     {

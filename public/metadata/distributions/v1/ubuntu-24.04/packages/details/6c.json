@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "6c",
   "items": [
@@ -720,6 +720,30 @@
       "installedSize": 1811456,
       "dependencies": {
         "requires": [],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "6c0c1177829f9b1f5c54",
+      "name": "linux-objects-nvidia-595-server-7.0.0-1020-azure",
+      "version": "7.0.0",
+      "release": "1020.21~24.04.2",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1020 (objects)",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1020 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-azure-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 187313152,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
         "recommends": [],
         "suggests": [],
         "provides": [],
@@ -1911,6 +1935,38 @@
       }
     },
     {
+      "id": "6c2522e8f612cfd63eed",
+      "name": "linux-headers-6.8.0-151-generic",
+      "version": "6.8.0",
+      "release": "151.151",
+      "architecture": "amd64",
+      "summary": "Linux kernel headers for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Linux kernel headers for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 29688832,
+      "dependencies": {
+        "requires": [
+          "libc6 (>= 2.38)",
+          "libelf1t64 (>= 0.144)",
+          "libgcc-s1 (>= 4.2)",
+          "libssl3t64 (>= 3.0.0)",
+          "linux-headers-6.8.0-151",
+          "zlib1g (>= 1:1.2.3.3)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "linux-headers",
+          "linux-headers-3.0"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "6c256d385571cb70b42e",
       "name": "gmerlin-plugins-avdecoder",
       "version": "2.0.0~svn6298~dfsg0",
@@ -2272,39 +2328,24 @@
     {
       "id": "6c30cb68be9d8a79b98b",
       "name": "linux-image-oem-24.04d",
-      "version": "6.17.0",
-      "release": "1033.33",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "OEM Linux kernel image",
-      "description": "OEM Linux kernel image",
+      "summary": "OEM Linux kernel image (transitional package)",
+      "description": "OEM Linux kernel image (transitional package)",
       "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-meta-oem-6.17",
+      "sourcePackage": "linux-meta-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 10240,
+      "installedSize": 9216,
       "dependencies": {
         "requires": [
-          "amd64-microcode",
-          "intel-microcode",
-          "linux-firmware",
-          "linux-image-6.17.0-1033-oem"
+          "linux-image-generic-hwe-24.04"
         ],
-        "recommends": [
-          "thermald"
-        ],
+        "recommends": [],
         "suggests": [],
-        "provides": [
-          "ivsc-modules (= 0~git202311021215.73a044d9)",
-          "spl-modules (= 2.3.4-1ubuntu2)",
-          "v4l2loopback-modules (= 0.15.3-1ubuntu2)",
-          "virtualbox-guest-modules (= 6.17.0-1033)",
-          "wireguard-modules (= 1.0.0)",
-          "zfs-modules (= 2.3.4-1ubuntu2)"
-        ],
-        "conflicts": [
-          "linux-modules-nvidia-580-open-oem-24.04d (<< 6.17.0-1025.25)",
-          "linux-modules-nvidia-595-open-oem-24.04d (<< 6.17.0-1025.25)"
-        ],
+        "provides": [],
+        "conflicts": [],
         "replaces": []
       }
     },
@@ -3925,7 +3966,7 @@
       "id": "6c5a47fe0375dcaf9c36",
       "name": "linux-modules-nvidia-570-server-generic",
       "version": "6.8.0",
-      "release": "147.147+1",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-server for the generic flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-server for the generic flavour (dummy transitional package)",
@@ -4263,7 +4304,7 @@
       "id": "6c60af77c2fa13f930b4",
       "name": "linux-modules-nvidia-580-aws",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580 for the aws flavour",
       "description": "Extra drivers for nvidia-580 for the aws flavour",
@@ -4274,7 +4315,7 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-7.0.0-1014-aws (= 7.0.0-1014.14~24.04.1+1)",
+          "linux-modules-nvidia-580-7.0.0-1018-aws (= 7.0.0-1018.19~24.04.1)",
           "nvidia-kernel-common-580 (>= 580.178.04)"
         ],
         "recommends": [],
@@ -5747,10 +5788,42 @@
       }
     },
     {
+      "id": "6c8769a55c7554ceaa5b",
+      "name": "linux-headers-7.0.0-1019-azure-fde",
+      "version": "7.0.0",
+      "release": "1019.19~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel headers for version 7.0.0",
+      "description": "Linux kernel headers for version 7.0.0",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-azure-fde-7.0",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 31327232,
+      "dependencies": {
+        "requires": [
+          "libc6 (>= 2.38)",
+          "libdw1t64 (>= 0.171)",
+          "libelf1t64 (>= 0.144)",
+          "libssl3t64 (>= 3.0.0)",
+          "linux-azure-fde-7.0-headers-7.0.0-1019",
+          "zlib1g (>= 1:1.2.3.3)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "linux-headers",
+          "linux-headers-3.0"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "6c879ed80e2591129cdd",
       "name": "linux-modules-nvidia-590-open-azure-lts-24.04",
       "version": "6.8.0",
-      "release": "1071.79+2",
+      "release": "1074.83",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-open for the azure flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-open for the azure flavour (dummy transitional package)",
@@ -6203,7 +6276,7 @@
       "id": "6c8f094a563052a472e8",
       "name": "linux-modules-nvidia-570-server-azure-6.8",
       "version": "6.8.0",
-      "release": "1071.79+2",
+      "release": "1074.83",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-server for the azure flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-server for the azure flavour (dummy transitional package)",
@@ -8079,7 +8152,7 @@
       "id": "6cbb56acbdf27d7b8723",
       "name": "linux-modules-nvidia-535-open-gcp-7.0",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+2",
+      "release": "1018.20~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-open for the gcp flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-open for the gcp flavour (dummy transitional package)",
@@ -10336,7 +10409,7 @@
     {
       "id": "6ce8d1556e58d21cee44",
       "name": "aspnetcore-targeting-pack-8.0",
-      "version": "8.0.33",
+      "version": "8.0.34",
       "release": "0ubuntu1~24.04.1",
       "architecture": "amd64",
       "summary": "Internal - targeting pack for Microsoft.AspNetCore.App 8.0",
@@ -10346,7 +10419,7 @@
       "sourcePackage": "dotnet8",
       "category": "devel",
       "repository": "official",
-      "installedSize": 15604736,
+      "installedSize": 15608832,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -11191,6 +11264,30 @@
         "requires": [
           "ruby | ruby-interpreter",
           "ruby-peek"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "6cf7644c683c61c0a0e2",
+      "name": "linux-signatures-nvidia-6.8.0-1068-gke",
+      "version": "6.8.0",
+      "release": "1068.77",
+      "architecture": "amd64",
+      "summary": "Linux kernel signatures for nvidia modules for version 6.8.0-1068-gke",
+      "description": "Linux kernel signatures for nvidia modules for version 6.8.0-1068-gke",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-gke",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 51200,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1068-gke | linux-image-unsigned-6.8.0-1068-gke"
         ],
         "recommends": [],
         "suggests": [],

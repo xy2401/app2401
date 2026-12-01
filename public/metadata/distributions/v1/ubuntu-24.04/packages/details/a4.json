@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "a4",
   "items": [
@@ -1689,8 +1689,8 @@
     {
       "id": "a42d0e3a311e795fd5f0",
       "name": "rsync",
-      "version": "3.2.7",
-      "release": "1ubuntu1.5",
+      "version": "3.2.8",
+      "release": "0ubuntu0.24.04.1",
       "architecture": "amd64",
       "summary": "fast, versatile, remote (and local) file-copying tool",
       "description": "fast, versatile, remote (and local) file-copying tool",
@@ -1698,7 +1698,7 @@
       "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
       "category": "net",
       "repository": "official",
-      "installedSize": 820224,
+      "installedSize": 908288,
       "dependencies": {
         "requires": [
           "libacl1 (>= 2.2.23)",
@@ -2351,10 +2351,10 @@
       "id": "a443ec0afa7b00410050",
       "name": "cuda-drivers-fabricmanager-470",
       "version": "470.256.02",
-      "release": "0ubuntu0.24.04.3",
+      "release": "0ubuntu0.24.04.4",
       "architecture": "amd64",
-      "summary": "Transitional package cuda-drivers-fabricmanager-470",
-      "description": "Transitional package cuda-drivers-fabricmanager-470",
+      "summary": "Meta-package for FM and Driver",
+      "description": "Meta-package for FM and Driver",
       "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
       "sourcePackage": "fabric-manager-470",
       "category": "multiverse/libs",
@@ -2362,13 +2362,19 @@
       "installedSize": 16384,
       "dependencies": {
         "requires": [
-          "nvidia-fabricmanager-535"
+          "nvidia-fabricmanager-470 (= 470.256.02-0ubuntu0.24.04.4)"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
+        "provides": [
+          "cuda-drivers-fabricmanager"
+        ],
+        "conflicts": [
+          "cuda-drivers-fabricmanager"
+        ],
+        "replaces": [
+          "cuda-drivers-fabricmanager"
+        ]
       }
     },
     {
@@ -2399,6 +2405,32 @@
         "suggests": [
           "r-cran-zoo"
         ],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "a44757541a5b715bdfea",
+      "name": "linux-modules-nvidia-615-server-open-6.8.0-1068-nvidia-lowlatency",
+      "version": "6.8.0",
+      "release": "1068.71.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1068",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1068",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-nvidia-lowlatency",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27872256,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1068-nvidia-lowlatency | linux-image-unsigned-6.8.0-1068-nvidia-lowlatency",
+          "nvidia-kernel-common-615-server (<= 615.71.09-1)",
+          "nvidia-kernel-common-615-server (>= 615.71.09)"
+        ],
+        "recommends": [],
+        "suggests": [],
         "provides": [],
         "conflicts": [],
         "replaces": []
@@ -2689,7 +2721,7 @@
       "id": "a44ce6b32b4a9d9ed3b9",
       "name": "php8.3-xml",
       "version": "8.3.6",
-      "release": "0ubuntu0.24.04.13",
+      "release": "0ubuntu0.24.04.14",
       "architecture": "amd64",
       "summary": "DOM, SimpleXML, XML, and XSL module for PHP",
       "description": "DOM, SimpleXML, XML, and XSL module for PHP",
@@ -2705,7 +2737,7 @@
           "libxml2 (>= 2.9.0)",
           "libxslt1.1 (>= 1.1.25)",
           "php-common (>= 1:81~)",
-          "php8.3-common (= 8.3.6-0ubuntu0.24.04.13)",
+          "php8.3-common (= 8.3.6-0ubuntu0.24.04.14)",
           "ucf"
         ],
         "recommends": [],
@@ -2815,7 +2847,7 @@
       "id": "a44e1f63baac04f76e79",
       "name": "linux-modules-nvidia-590-server-open-azure-6.8",
       "version": "6.8.0",
-      "release": "1071.79+2",
+      "release": "1074.83",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-server-open for the azure flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-server-open for the azure flavour (dummy transitional package)",
@@ -3477,7 +3509,7 @@
       "id": "a4619936d08f20819b5b",
       "name": "linux-modules-nvidia-595-open-nvidia-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "1024.25~24.04.1",
+      "release": "1025.26~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-open for the nvidia-hwe-24.04-edge flavour",
       "description": "Extra drivers for nvidia-595-open for the nvidia-hwe-24.04-edge flavour",
@@ -3488,7 +3520,7 @@
       "installedSize": 19456,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-open-7.0.0-1024-nvidia (= 7.0.0-1024.25~24.04.1)",
+          "linux-modules-nvidia-595-open-7.0.0-1025-nvidia (= 7.0.0-1025.26~24.04.1)",
           "nvidia-kernel-common-595 (>= 595.99.02)"
         ],
         "recommends": [],
@@ -4034,7 +4066,7 @@
       "id": "a46d873c76f42bd3c74d",
       "name": "linux-modules-nvidia-580-open-azure-fde-lts-24.04",
       "version": "6.8.0",
-      "release": "1069.76+2",
+      "release": "1072.79",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580-open for the azure-fde-lts-24.04 flavour",
       "description": "Extra drivers for nvidia-580-open for the azure-fde-lts-24.04 flavour",
@@ -4045,7 +4077,7 @@
       "installedSize": 19456,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-open-6.8.0-1069-azure-fde (= 6.8.0-1069.76+2)",
+          "linux-modules-nvidia-580-open-6.8.0-1072-azure-fde (= 6.8.0-1072.79)",
           "nvidia-kernel-common-580 (>= 580.178.04)"
         ],
         "recommends": [],
@@ -4152,6 +4184,30 @@
       "installedSize": 2987008,
       "dependencies": {
         "requires": [],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "a472bc3c5146736e7b0d",
+      "name": "linux-modules-involflt-6.8.0-1071-azure-fde",
+      "version": "6.8.0",
+      "release": "1071.78",
+      "architecture": "amd64",
+      "summary": "Linux kernel involflt modules for version 6.8.0-1071",
+      "description": "Linux kernel involflt modules for version 6.8.0-1071",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-azure-fde",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 1037312,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1071-azure-fde | linux-image-unsigned-6.8.0-1071-azure-fde"
+        ],
         "recommends": [],
         "suggests": [],
         "provides": [],
@@ -4755,7 +4811,7 @@
       "id": "a484901637c2c93e6ece",
       "name": "elfutils",
       "version": "0.190",
-      "release": "1.1ubuntu0.1",
+      "release": "1.1ubuntu0.2",
       "architecture": "amd64",
       "summary": "collection of utilities to handle ELF objects",
       "description": "collection of utilities to handle ELF objects",
@@ -4763,13 +4819,13 @@
       "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
       "category": "utils",
       "repository": "official",
-      "installedSize": 3028992,
+      "installedSize": 3033088,
       "dependencies": {
         "requires": [
           "libasm1t64 (>= 0.132)",
           "libc6 (>= 2.38)",
-          "libdw1t64 (= 0.190-1.1ubuntu0.1)",
-          "libelf1t64 (= 0.190-1.1ubuntu0.1)",
+          "libdw1t64 (= 0.190-1.1ubuntu0.2)",
+          "libelf1t64 (= 0.190-1.1ubuntu0.2)",
           "libgcc-s1 (>= 3.0)",
           "libstdc++6 (>= 13.1)"
         ],
@@ -5531,6 +5587,58 @@
       }
     },
     {
+      "id": "a498e30c17b4f72d0397",
+      "name": "linux-image-unsigned-6.8.0-1067-nvidia",
+      "version": "6.8.0",
+      "release": "1067.70",
+      "architecture": "amd64",
+      "summary": "Linux kernel image for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Linux kernel image for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-nvidia",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 16052224,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-6.8.0-1067-nvidia"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo",
+          "initramfs-tools | linux-initramfs-tool"
+        ],
+        "suggests": [
+          "fdutils",
+          "linux-doc | linux-nvidia-source-6.8.0",
+          "linux-headers-6.8.0-1067-nvidia",
+          "linux-modules-extra-6.8.0-1067-nvidia",
+          "linux-nvidia-tools"
+        ],
+        "provides": [
+          "fuse-module",
+          "ivtv-modules",
+          "kvm-api-4",
+          "linux-image",
+          "mstflint-dkms",
+          "mstflint-modules",
+          "redhat-cluster-modules",
+          "spl-dkms",
+          "spl-modules",
+          "v4l2loopback-dkms",
+          "v4l2loopback-modules",
+          "virtualbox-guest-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-6.8.0-1067-nvidia"
+        ],
+        "replaces": []
+      }
+    },
+    {
       "id": "a499fb86231d076ef3d6",
       "name": "minizinc-ide",
       "version": "2.8.2",
@@ -5885,7 +5993,7 @@
       "id": "a4a00b1081a00bc70457",
       "name": "linux-modules-nvidia-575-open-nvidia-7.0",
       "version": "7.0.0",
-      "release": "1024.25~24.04.1",
+      "release": "1025.26~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-open for the nvidia flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-open for the nvidia flavour (dummy transitional package)",
@@ -6128,7 +6236,7 @@
       "id": "a4a42b3448bc55b645c6",
       "name": "linux-modules-nvidia-610-azure-lts-24.04",
       "version": "6.8.0",
-      "release": "1071.79+2",
+      "release": "1074.83",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-610 for the azure flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-610 for the azure flavour (dummy transitional package)",
@@ -6888,7 +6996,7 @@
       "id": "a4b69f176a4cb0ceb9e4",
       "name": "libboost-thread1.83-dev",
       "version": "1.83.0",
-      "release": "2.1ubuntu3.2",
+      "release": "2.1ubuntu3.3",
       "architecture": "amd64",
       "summary": "portable C++ multi-threading",
       "description": "portable C++ multi-threading",
@@ -6900,12 +7008,12 @@
       "installedSize": 2545664,
       "dependencies": {
         "requires": [
-          "libboost-atomic1.83-dev (= 1.83.0-2.1ubuntu3.2)",
-          "libboost-chrono1.83-dev (= 1.83.0-2.1ubuntu3.2)",
-          "libboost-date-time1.83-dev (= 1.83.0-2.1ubuntu3.2)",
-          "libboost-system1.83-dev (= 1.83.0-2.1ubuntu3.2)",
-          "libboost-thread1.83.0 (= 1.83.0-2.1ubuntu3.2)",
-          "libboost1.83-dev (= 1.83.0-2.1ubuntu3.2)"
+          "libboost-atomic1.83-dev (= 1.83.0-2.1ubuntu3.3)",
+          "libboost-chrono1.83-dev (= 1.83.0-2.1ubuntu3.3)",
+          "libboost-date-time1.83-dev (= 1.83.0-2.1ubuntu3.3)",
+          "libboost-system1.83-dev (= 1.83.0-2.1ubuntu3.3)",
+          "libboost-thread1.83.0 (= 1.83.0-2.1ubuntu3.3)",
+          "libboost1.83-dev (= 1.83.0-2.1ubuntu3.3)"
         ],
         "recommends": [],
         "suggests": [],
@@ -9235,6 +9343,30 @@
       }
     },
     {
+      "id": "a4e7e5b6a47c1a16681d",
+      "name": "linux-objects-nvidia-595-open-7.0.0-1017-aws",
+      "version": "7.0.0",
+      "release": "1017.18~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1017 (objects)",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1017 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-aws-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 28156928,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "a4e7e7c66194aecd643c",
       "name": "libpeas-2-common",
       "version": "2.0.1",
@@ -9320,19 +9452,19 @@
     {
       "id": "a4e83bf2b16bf7a0b72a",
       "name": "linux-modules-nvidia-535-open-oem-24.04a",
-      "version": "6.17.0",
-      "release": "1033.33+3",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-open-oem-24.04a (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-open-oem-24.04a (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-restricted-modules-oem-6.17",
+      "sourcePackage": "linux-restricted-modules-hwe-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 20480,
+      "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-535-open-oem-24.04d"
+          "linux-modules-nvidia-535-open-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
@@ -9857,7 +9989,7 @@
       "id": "a4fb1b5148565546de3a",
       "name": "placement-api",
       "epoch": "1",
-      "version": "11.0.0",
+      "version": "11.0.1",
       "release": "0ubuntu1",
       "architecture": "all",
       "summary": "OpenStack Placement - API",
@@ -9872,7 +10004,7 @@
         "requires": [
           "apache2 | httpd",
           "libapache2-mod-wsgi-py3",
-          "python3-placement (= 1:11.0.0-0ubuntu1)"
+          "python3-placement (= 1:11.0.1-0ubuntu1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -9937,7 +10069,7 @@
       "id": "a4ff9da248493476013a",
       "name": "linux-modules-nvidia-615-open-nvidia-lowlatency",
       "version": "6.8.0",
-      "release": "1064.67.1+1",
+      "release": "1068.71.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-615-open for the nvidia-lowlatency flavour",
       "description": "Extra drivers for nvidia-615-open for the nvidia-lowlatency flavour",
@@ -9948,13 +10080,13 @@
       "installedSize": 27648,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-open-6.8.0-1064-nvidia-lowlatency (= 6.8.0-1064.67.1+1)",
+          "linux-modules-nvidia-615-open-6.8.0-1068-nvidia-lowlatency (= 6.8.0-1068.71.1)",
           "nvidia-kernel-common-615 (>= 615.71.09)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "nvidia-dkms-615-open (= 615.71.09-0ubuntu0.24.04.1)",
+          "nvidia-dkms-615-open (= 615.71.09-0ubuntu0.24.04.2)",
           "nvidia-prebuilt-kernel"
         ],
         "conflicts": [],

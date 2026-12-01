@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "b3",
   "items": [
@@ -1712,7 +1712,7 @@
       "id": "b3237204c3d2790f1c55",
       "name": "linux-modules-ipu7-generic-7.0",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for ipu7 for the generic flavour",
       "description": "Extra drivers for ipu7 for the generic flavour",
@@ -1724,7 +1724,7 @@
       "dependencies": {
         "requires": [
           "kmod",
-          "linux-main-modules-ipu7-7.0.0-42-generic"
+          "linux-main-modules-ipu7-7.0.0-44-generic"
         ],
         "recommends": [],
         "suggests": [],
@@ -3216,7 +3216,7 @@
       "id": "b3482724fe1e54f85a07",
       "name": "linux-modules-nvidia-550-open-nvidia",
       "version": "6.8.0",
-      "release": "1064.67+1",
+      "release": "1068.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-550-open for the nvidia flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-550-open for the nvidia flavour (dummy transitional package)",
@@ -3451,7 +3451,7 @@
       "id": "b34f25edee7f98eb993f",
       "name": "linux-modules-nvidia-580-generic",
       "version": "6.8.0",
-      "release": "147.147+1",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580 for the generic flavour",
       "description": "Extra drivers for nvidia-580 for the generic flavour",
@@ -3462,7 +3462,7 @@
       "installedSize": 26624,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-6.8.0-147-generic (= 6.8.0-147.147+1)",
+          "linux-modules-nvidia-580-6.8.0-151-generic (= 6.8.0-151.151)",
           "nvidia-kernel-common-580 (>= 580.178.04)"
         ],
         "recommends": [],
@@ -3824,27 +3824,23 @@
     {
       "id": "b357d7723cd312d65036",
       "name": "linux-modules-ipu7-oem-24.04",
-      "version": "6.17.0",
-      "release": "1033.33",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "Extra drivers for ipu7 for the oem flavour",
-      "description": "Extra drivers for ipu7 for the oem flavour",
-      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-meta-oem-6.17",
+      "summary": "Extra drivers for ipu7 for the oem-24.04 flavour (transitional package)",
+      "description": "Extra drivers for ipu7 for the oem-24.04 flavour (transitional package)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-main-signed-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 10240,
+      "installedSize": 8192,
       "dependencies": {
         "requires": [
-          "linux-modules-ipu7-6.17.0-1033-oem"
+          "linux-modules-ipu7-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [
-          "intel-ipu7-dkms (= 0~git202602091007.a88b1909-0ubuntu1.1)",
-          "ipu7-modules (= 0~git202602091007.a88b1909-0ubuntu1.1)",
-          "ipu7-prebuilt-kernel (= 0~git202602091007.a88b1909-0ubuntu1.1)"
-        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -4275,7 +4271,7 @@
       "id": "b35f9cd8b57224ef7bff",
       "name": "libasm1t64",
       "version": "0.190",
-      "release": "1.1ubuntu0.1",
+      "release": "1.1ubuntu0.2",
       "architecture": "amd64",
       "summary": "library with a programmable assembler interface",
       "description": "library with a programmable assembler interface",
@@ -4288,13 +4284,13 @@
       "dependencies": {
         "requires": [
           "libc6 (>= 2.14)",
-          "libdw1t64 (= 0.190-1.1ubuntu0.1)",
-          "libelf1t64 (= 0.190-1.1ubuntu0.1)"
+          "libdw1t64 (= 0.190-1.1ubuntu0.2)",
+          "libelf1t64 (= 0.190-1.1ubuntu0.2)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "libasm1 (= 0.190-1.1ubuntu0.1)"
+          "libasm1 (= 0.190-1.1ubuntu0.2)"
         ],
         "conflicts": [],
         "replaces": [
@@ -5434,6 +5430,30 @@
       }
     },
     {
+      "id": "b379f4e3345615d3db0f",
+      "name": "linux-objects-nvidia-615-open-6.8.0-1067-nvidia-lowlatency",
+      "version": "6.8.0",
+      "release": "1067.70.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1067 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1067 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-nvidia-lowlatency",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27873280,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "b37a6bf16a87d44a7cbe",
       "name": "linux-buildinfo-6.17.0-14-generic",
       "version": "6.17.0",
@@ -5486,7 +5506,7 @@
       "id": "b37d7ef72e5a91d1b6c4",
       "name": "linux-modules-nvidia-550-open-vmware-6.8",
       "version": "6.8.0",
-      "release": "1008.8+1",
+      "release": "1011.11",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-550-open for the vmware flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-550-open for the vmware flavour (dummy transitional package)",
@@ -5748,7 +5768,7 @@
       "id": "b38757d645639b2a1817",
       "name": "linux-modules-nvidia-590-server-open-azure-fde-lts-24.04",
       "version": "6.8.0",
-      "release": "1069.76+2",
+      "release": "1072.79",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-server-open for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-server-open for the azure-fde flavour (dummy transitional package)",
@@ -7328,7 +7348,7 @@
       "id": "b3baf02cb5dec22c4886",
       "name": "linux-modules-nvidia-615-server-open-ibm-lts-24.04",
       "version": "6.8.0",
-      "release": "1067.68+2",
+      "release": "1070.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-615-server-open for the ibm-lts-24.04 flavour",
       "description": "Extra drivers for nvidia-615-server-open for the ibm-lts-24.04 flavour",
@@ -7339,7 +7359,7 @@
       "installedSize": 20480,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-server-open-6.8.0-1067-ibm (= 6.8.0-1067.68+2)",
+          "linux-modules-nvidia-615-server-open-6.8.0-1070-ibm (= 6.8.0-1070.71)",
           "nvidia-kernel-common-615-server (>= 615.71.09)"
         ],
         "recommends": [],
@@ -8259,7 +8279,7 @@
       "id": "b3d297e7d8ed11f86ca9",
       "name": "libkadm5srv-mit12",
       "version": "1.20.1",
-      "release": "6ubuntu2.10",
+      "release": "6ubuntu2.12",
       "architecture": "amd64",
       "summary": "MIT Kerberos runtime libraries - KDC and Admin Server",
       "description": "MIT Kerberos runtime libraries - KDC and Admin Server",
@@ -8268,7 +8288,7 @@
       "sourcePackage": "krb5",
       "category": "libs",
       "repository": "official",
-      "installedSize": 201728,
+      "installedSize": 202752,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.38)",
@@ -8278,7 +8298,7 @@
           "libk5crypto3 (>= 1.6.dfsg.2)",
           "libkdb5-10t64 (>= 1.20.1)",
           "libkrb5-3 (>= 1.13~alpha1+dfsg)",
-          "libkrb5support0 (= 1.20.1-6ubuntu2.10)"
+          "libkrb5support0 (= 1.20.1-6ubuntu2.12)"
         ],
         "recommends": [],
         "suggests": [

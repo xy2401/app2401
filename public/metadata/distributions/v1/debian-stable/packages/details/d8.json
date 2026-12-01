@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "d8",
   "items": [
@@ -638,7 +638,7 @@
       "id": "d8134a121df254a4a8ae",
       "name": "libnghttp2-doc",
       "version": "1.64.0",
-      "release": "1.1+deb13u1",
+      "release": "1.1+deb13u2",
       "architecture": "all",
       "summary": "library implementing HTTP/2 protocol (documentation)",
       "description": "library implementing HTTP/2 protocol (documentation)",
@@ -738,8 +738,8 @@
       "id": "d815d3057dd52f5d4e45",
       "name": "libreoffice-impress-nogui",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "office productivity suite -- presentation (no GUI variant)",
       "description": "office productivity suite -- presentation (no GUI variant)",
@@ -748,7 +748,7 @@
       "sourcePackage": "libreoffice",
       "category": "editors",
       "repository": "official",
-      "installedSize": 2288640,
+      "installedSize": 2263040,
       "dependencies": {
         "requires": [
           "libbox2d2 (>= 2.4.1)",
@@ -757,9 +757,11 @@
           "libgcc-s1 (>= 3.3.1)",
           "libmwaw-0.3-3",
           "libodfgen-0.1-1",
-          "libreoffice-core-nogui (= 4:25.2.3-2+deb13u8) | libreoffice-core (= 4:25.2.3-2+deb13u8)",
-          "libreoffice-draw-nogui (= 4:25.2.3-2+deb13u8) | libreoffice-draw (= 4:25.2.3-2+deb13u8)",
-          "libreoffice-uiconfig-impress (= 4:25.2.3-2+deb13u8)",
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
+          "libreoffice-core-nogui (= 4:26.8.3.1-0+deb13u1) | libreoffice-core (= 4:26.8.3.1-0+deb13u1)",
+          "libreoffice-draw-nogui (= 4:26.8.3.1-0+deb13u1) | libreoffice-draw (= 4:26.8.3.1-0+deb13u1)",
+          "libreoffice-sal-private-abi (= 26.8.3)",
+          "libreoffice-uiconfig-impress (= 4:26.8.3.1-0+deb13u1)",
           "librevenge-0.0-0",
           "libstaroffice-0.0-0",
           "libstdc++6 (>= 13.1)",
@@ -1529,6 +1531,43 @@
         "provides": [],
         "conflicts": [],
         "replaces": []
+      }
+    },
+    {
+      "id": "d82d970e0d70c5dd7bde",
+      "name": "linux-image-6.12.115+deb13-cloud-amd64",
+      "version": "6.12.115",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Linux 6.12 for x86-64 cloud (signed)",
+      "description": "Linux 6.12 for x86-64 cloud (signed)",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux-signed-amd64",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 35715072,
+      "dependencies": {
+        "requires": [
+          "initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool",
+          "kmod"
+        ],
+        "recommends": [
+          "apparmor"
+        ],
+        "suggests": [
+          "debian-kernel-handbook",
+          "firmware-linux-free",
+          "grub-pc | grub-efi-amd64 | extlinux",
+          "linux-doc-6.12"
+        ],
+        "provides": [],
+        "conflicts": [
+          "linux-image-6.12.115+deb13-cloud-amd64-unsigned"
+        ],
+        "replaces": [
+          "linux-image-6.12.115+deb13-cloud-amd64-unsigned"
+        ]
       }
     },
     {
@@ -3434,7 +3473,7 @@
     {
       "id": "d86d28289ece8e85c005",
       "name": "tomcat10-common",
-      "version": "10.1.55",
+      "version": "10.1.60",
       "release": "1~deb13u1",
       "architecture": "all",
       "summary": "Apache Tomcat 10 - Servlet and JSP engine -- common files",
@@ -3444,11 +3483,11 @@
       "sourcePackage": "tomcat10",
       "category": "java",
       "repository": "official",
-      "installedSize": 180224,
+      "installedSize": 181248,
       "dependencies": {
         "requires": [
           "default-jre-headless | java11-runtime-headless | java11-runtime",
-          "libtomcat10-java (>= 10.1.55-1~deb13u1)"
+          "libtomcat10-java (>= 10.1.60-1~deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -5037,7 +5076,7 @@
       "name": "ruby-actiontext",
       "epoch": "2",
       "version": "7.2.2.2+dfsg",
-      "release": "2~deb13u2",
+      "release": "2~deb13u3",
       "architecture": "all",
       "summary": "edit and display rich text (part of Rails)",
       "description": "edit and display rich text (part of Rails)",
@@ -5049,10 +5088,10 @@
       "installedSize": 785408,
       "dependencies": {
         "requires": [
-          "ruby-actionpack (= 2:7.2.2.2+dfsg-2~deb13u2)",
-          "ruby-activerecord (= 2:7.2.2.2+dfsg-2~deb13u2)",
-          "ruby-activestorage (= 2:7.2.2.2+dfsg-2~deb13u2)",
-          "ruby-activesupport (= 2:7.2.2.2+dfsg-2~deb13u2)",
+          "ruby-actionpack (= 2:7.2.2.2+dfsg-2~deb13u3)",
+          "ruby-activerecord (= 2:7.2.2.2+dfsg-2~deb13u3)",
+          "ruby-activestorage (= 2:7.2.2.2+dfsg-2~deb13u3)",
+          "ruby-activesupport (= 2:7.2.2.2+dfsg-2~deb13u3)",
           "ruby-nokogiri (>= 1.8.5)",
           "ruby:any (>= 1:2.5.0)"
         ],
@@ -7710,8 +7749,8 @@
     {
       "id": "d8ef7d05f96133d54314",
       "name": "libclamav-dev",
-      "version": "1.4.3+dfsg",
-      "release": "1",
+      "version": "1.4.6+dfsg",
+      "release": "1~deb13u1",
       "architecture": "amd64",
       "summary": "anti-virus utility for Unix - development files",
       "description": "anti-virus utility for Unix - development files",
@@ -7720,12 +7759,12 @@
       "sourcePackage": "clamav",
       "category": "libdevel",
       "repository": "official",
-      "installedSize": 147456,
+      "installedSize": 148480,
       "dependencies": {
         "requires": [
           "libbz2-dev",
           "libc6-dev",
-          "libclamav12 (= 1.4.3+dfsg-1)",
+          "libclamav12 (= 1.4.6+dfsg-1~deb13u1)",
           "libssl-dev",
           "zlib1g-dev"
         ],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "65",
   "items": [
@@ -231,7 +231,7 @@
       "id": "6508b9e37ae9f56b447c",
       "name": "linux-modules-nvidia-590-open-azure-fde",
       "version": "7.0.0",
-      "release": "1016.16~24.04.1+1",
+      "release": "1020.20~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-open for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-open for the azure-fde flavour (dummy transitional package)",
@@ -674,7 +674,7 @@
       "id": "6512202a50c5008b8798",
       "name": "krb5-gss-samples",
       "version": "1.20.1",
-      "release": "6ubuntu2.10",
+      "release": "6ubuntu2.12",
       "architecture": "amd64",
       "summary": "MIT Kerberos GSS Sample applications",
       "description": "MIT Kerberos GSS Sample applications",
@@ -683,7 +683,7 @@
       "sourcePackage": "krb5",
       "category": "universe/net",
       "repository": "official",
-      "installedSize": 137216,
+      "installedSize": 138240,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.34)",
@@ -2000,6 +2000,32 @@
       }
     },
     {
+      "id": "6537e19b9d8374852d43",
+      "name": "linux-modules-nvidia-595-server-open-6.8.0-1067-oracle",
+      "version": "6.8.0",
+      "release": "1067.71",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1067",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1067",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-oracle",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26358784,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1067-oracle | linux-image-unsigned-6.8.0-1067-oracle",
+          "nvidia-kernel-common-595-server (<= 595.91.07-1)",
+          "nvidia-kernel-common-595-server (>= 595.91.07)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "6537f7c382e60e1e34d1",
       "name": "linux-modules-nvidia-535-open-6.8.0-136-lowlatency",
       "version": "6.8.0",
@@ -2681,8 +2707,8 @@
     {
       "id": "655184b69563d7462629",
       "name": "openjdk-21-demo",
-      "version": "21.0.12.1+1",
-      "release": "1~24.04.4",
+      "version": "21.0.13.1+2",
+      "release": "1~24.04.1",
       "architecture": "amd64",
       "summary": "Java runtime based on OpenJDK (demos and examples)",
       "description": "Java runtime based on OpenJDK (demos and examples)",
@@ -2694,7 +2720,7 @@
       "installedSize": 5857280,
       "dependencies": {
         "requires": [
-          "openjdk-21-jre (= 21.0.12.1+1-1~24.04.4)"
+          "openjdk-21-jre (= 21.0.13.1+2-1~24.04.1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -4050,7 +4076,7 @@
       "id": "65727c18b5160d6cd830",
       "name": "linux-modules-nvidia-580-azure-fde-6.8",
       "version": "6.8.0",
-      "release": "1069.76+2",
+      "release": "1072.79",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580 for the azure-fde-6.8 flavour",
       "description": "Extra drivers for nvidia-580 for the azure-fde-6.8 flavour",
@@ -4061,7 +4087,7 @@
       "installedSize": 19456,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-6.8.0-1069-azure-fde (= 6.8.0-1069.76+2)",
+          "linux-modules-nvidia-580-6.8.0-1072-azure-fde (= 6.8.0-1072.79)",
           "nvidia-kernel-common-580 (>= 580.178.04)"
         ],
         "recommends": [],
@@ -5222,7 +5248,7 @@
       "id": "658f8fcdfdb8e5bd1488",
       "name": "libnvidia-encode-460-server",
       "version": "470.256.02",
-      "release": "0ubuntu0.24.04.5",
+      "release": "0ubuntu0.24.04.6",
       "architecture": "amd64",
       "summary": "Transitional package for libnvidia-encode-470-server",
       "description": "Transitional package for libnvidia-encode-470-server",
@@ -6199,6 +6225,48 @@
       }
     },
     {
+      "id": "65a4a49ebd49699dcb29",
+      "name": "linux-image-7.0.0-1017-gcp",
+      "version": "7.0.0",
+      "release": "1017.19~24.04.1",
+      "architecture": "amd64",
+      "summary": "Signed kernel image gcp",
+      "description": "Signed kernel image gcp",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-signed-gcp-7.0",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 17246208,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-7.0.0-1017-gcp"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo"
+        ],
+        "suggests": [
+          "bpftool",
+          "linux-gcp-7.0-tools",
+          "linux-headers-7.0.0-1017-gcp",
+          "linux-perf"
+        ],
+        "provides": [
+          "fuse-module",
+          "linux-image",
+          "spl-dkms",
+          "spl-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-unsigned-7.0.0-1017-gcp"
+        ],
+        "replaces": []
+      }
+    },
+    {
       "id": "65a4b273ada3c473a75d",
       "name": "mariadb-plugin-rocksdb",
       "epoch": "1",
@@ -6942,7 +7010,7 @@
       "id": "65b2e3b6d38f555cbec1",
       "name": "linux-azure-fde-7.0",
       "version": "7.0.0",
-      "release": "1016.16~24.04.1",
+      "release": "1020.20~24.04.1",
       "architecture": "amd64",
       "summary": "Complete Linux kernel for Azure systems (kernel.efi).",
       "description": "Complete Linux kernel for Azure systems (kernel.efi).",
@@ -6953,13 +7021,13 @@
       "installedSize": 9216,
       "dependencies": {
         "requires": [
-          "linux-cloud-tools-azure-fde-7.0 (= 7.0.0-1016.16~24.04.1)",
-          "linux-headers-azure-fde-7.0 (= 7.0.0-1016.16~24.04.1)",
-          "linux-image-azure-fde-7.0 (= 7.0.0-1016.16~24.04.1)",
-          "linux-tools-azure-fde-7.0 (= 7.0.0-1016.16~24.04.1)"
+          "linux-cloud-tools-azure-fde-7.0 (= 7.0.0-1020.20~24.04.1)",
+          "linux-headers-azure-fde-7.0 (= 7.0.0-1020.20~24.04.1)",
+          "linux-image-azure-fde-7.0 (= 7.0.0-1020.20~24.04.1)",
+          "linux-tools-azure-fde-7.0 (= 7.0.0-1020.20~24.04.1)"
         ],
         "recommends": [
-          "linux-tools-7.0.0-1016-azure",
+          "linux-tools-7.0.0-1020-azure",
           "ubuntu-kernel-accessories"
         ],
         "suggests": [],
@@ -7746,7 +7814,7 @@
       "id": "65ca1b8cdd0dc8c5ab48",
       "name": "linux-modules-nvidia-570-open-oracle",
       "version": "7.0.0",
-      "release": "1013.13~24.04.1+1",
+      "release": "1017.21~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-open for the oracle flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-open for the oracle flavour (dummy transitional package)",
@@ -8182,7 +8250,7 @@
       "id": "65d99d6d917824645109",
       "name": "linux-modules-nvidia-550-open-aws-7.0",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-550-open for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-550-open for the aws flavour (dummy transitional package)",
@@ -8941,7 +9009,7 @@
       "id": "65ea7ae48010b8d6bee0",
       "name": "linux-modules-nvidia-595-generic",
       "version": "6.8.0",
-      "release": "147.147+1",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595 for the generic flavour",
       "description": "Extra drivers for nvidia-595 for the generic flavour",
@@ -8952,7 +9020,7 @@
       "installedSize": 26624,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-6.8.0-147-generic (= 6.8.0-147.147+1)",
+          "linux-modules-nvidia-595-6.8.0-151-generic (= 6.8.0-151.151)",
           "nvidia-kernel-common-595 (>= 595.99.02)"
         ],
         "recommends": [],

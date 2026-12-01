@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "9e",
   "items": [
@@ -935,7 +935,7 @@
       "id": "9e15deebd9bdfb9e0389",
       "name": "libnma0",
       "version": "1.10.6",
-      "release": "3build2",
+      "release": "3ubuntu0.1",
       "architecture": "amd64",
       "summary": "NetworkManager GUI library",
       "description": "NetworkManager GUI library",
@@ -951,10 +951,10 @@
           "libcairo2 (>= 1.2.4)",
           "libgck-2-2 (>= 4.0.0)",
           "libgcr-4-4 (>= 3.8.0)",
-          "libglib2.0-0 (>= 2.38.0)",
+          "libglib2.0-0t64 (>= 2.38.0)",
           "libgtk-3-0t64 (>= 3.21.5)",
           "libnm0 (>= 1.8.0)",
-          "libnma-common (= 1.10.6-3build2)"
+          "libnma-common (= 1.10.6-3ubuntu0.1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -1074,7 +1074,7 @@
       "id": "9e188d81e1ad1c03b818",
       "name": "linux-modules-nvidia-575-open-aws-lts-24.04",
       "version": "6.8.0",
-      "release": "1067.70+2",
+      "release": "1070.76",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-open for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-open for the aws flavour (dummy transitional package)",
@@ -3394,6 +3394,30 @@
       }
     },
     {
+      "id": "9e4b09226db0d66a7bca",
+      "name": "linux-objects-nvidia-580-server-open-7.0.0-1025-nvidia",
+      "version": "7.0.0",
+      "release": "1025.26~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1025 (objects)",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1025 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-nvidia-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 25713664,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "9e4b52dc5da4e4b749d8",
       "name": "qt5-image-formats-plugins",
       "version": "5.15.13",
@@ -3949,6 +3973,34 @@
       }
     },
     {
+      "id": "9e57f1bb6314f8e7f87e",
+      "name": "linux-modules-nvidia-595-6.8.0-1074-gcp",
+      "version": "6.8.0",
+      "release": "1074.82",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1074",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1074",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-gcp",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 34816,
+      "dependencies": {
+        "requires": [
+          "debconf (>= 0.5) | debconf-2.0",
+          "linux-image-6.8.0-1074-gcp | linux-image-unsigned-6.8.0-1074-gcp",
+          "linux-objects-nvidia-595-6.8.0-1074-gcp (= 6.8.0-1074.82)",
+          "linux-signatures-nvidia-6.8.0-1074-gcp (= 6.8.0-1074.82)",
+          "nvidia-kernel-common-595 (>= 595.99.02)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "9e58cf43cc07c82d5f94",
       "name": "guider",
       "version": "3.9.897",
@@ -4168,7 +4220,7 @@
       "id": "9e5d926b4ba163611fee",
       "name": "linux-modules-nvidia-550-generic-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-550 for the generic flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-550 for the generic flavour (dummy transitional package)",
@@ -4281,6 +4333,52 @@
         "suggests": [],
         "provides": [],
         "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "9e60062bf17174a56073",
+      "name": "linux-image-7.0.0-1017-aws",
+      "version": "7.0.0",
+      "release": "1017.18~24.04.1",
+      "architecture": "amd64",
+      "summary": "Signed kernel image aws",
+      "description": "Signed kernel image aws",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-signed-aws-7.0",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 17019904,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-7.0.0-1017-aws"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo",
+          "initramfs-tools | linux-initramfs-tool"
+        ],
+        "suggests": [
+          "bpftool",
+          "linux-aws-7.0-doc-7.0.0 | linux-aws-7.0-source-7.0.0",
+          "linux-aws-7.0-tools",
+          "linux-headers-7.0.0-1017-aws",
+          "linux-perf"
+        ],
+        "provides": [
+          "fuse-module",
+          "linux-image",
+          "spl-dkms",
+          "spl-modules",
+          "v4l2loopback-dkms",
+          "v4l2loopback-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-unsigned-7.0.0-1017-aws"
+        ],
         "replaces": []
       }
     },
@@ -5112,7 +5210,7 @@
       "id": "9e77f9edaae061bccf49",
       "name": "linux-modules-nvidia-595-server-open-oracle-edge",
       "version": "7.0.0",
-      "release": "1013.13~24.04.1+1",
+      "release": "1017.21~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-server-open for the oracle-edge flavour",
       "description": "Extra drivers for nvidia-595-server-open for the oracle-edge flavour",
@@ -5123,7 +5221,7 @@
       "installedSize": 24576,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-server-open-7.0.0-1013-oracle (= 7.0.0-1013.13~24.04.1+1)",
+          "linux-modules-nvidia-595-server-open-7.0.0-1017-oracle (= 7.0.0-1017.21~24.04.1)",
           "nvidia-kernel-common-595-server (>= 595.91.07)"
         ],
         "recommends": [],
@@ -5374,6 +5472,32 @@
       }
     },
     {
+      "id": "9e7f945cbc2d0c287d90",
+      "name": "linux-modules-nvidia-595-open-6.8.0-1068-oracle",
+      "version": "6.8.0",
+      "release": "1068.72",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1068",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1068",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-oracle",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26363904,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1068-oracle | linux-image-unsigned-6.8.0-1068-oracle",
+          "nvidia-kernel-common-595 (<= 595.99.02-1)",
+          "nvidia-kernel-common-595 (>= 595.99.02)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "9e8007b5c640a4adeccd",
       "name": "fonts-gfs-theokritos",
       "version": "1.1",
@@ -5535,7 +5659,7 @@
       "id": "9e85c13cd62e4307dbc1",
       "name": "libsystemd-shared",
       "version": "255.4",
-      "release": "1ubuntu8.18",
+      "release": "1ubuntu8.19",
       "architecture": "amd64",
       "summary": "systemd shared private library",
       "description": "systemd shared private library",
@@ -5544,7 +5668,7 @@
       "sourcePackage": "systemd",
       "category": "libs",
       "repository": "official",
-      "installedSize": 6013952,
+      "installedSize": 6018048,
       "dependencies": {
         "requires": [
           "libacl1 (>= 2.2.23)",
@@ -6548,7 +6672,7 @@
       "id": "9ea084e9651c45786d00",
       "name": "linux-modules-nvidia-570-open-oracle-6.8",
       "version": "6.8.0",
-      "release": "1064.67+2",
+      "release": "1068.72",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-open for the oracle flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-open for the oracle flavour (dummy transitional package)",
@@ -6556,7 +6680,7 @@
       "sourcePackage": "linux-restricted-modules-oracle",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 24576,
+      "installedSize": 25600,
       "dependencies": {
         "requires": [
           "linux-modules-nvidia-580-open-oracle-6.8"
@@ -6754,7 +6878,7 @@
       "id": "9ea535663cf79a0b608f",
       "name": "linux-modules-nvidia-595-server-open-aws-6.8",
       "version": "6.8.0",
-      "release": "1067.70+2",
+      "release": "1070.76",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-server-open for the aws-6.8 flavour",
       "description": "Extra drivers for nvidia-595-server-open for the aws-6.8 flavour",
@@ -6765,7 +6889,7 @@
       "installedSize": 25600,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-server-open-6.8.0-1067-aws (= 6.8.0-1067.70+2)",
+          "linux-modules-nvidia-595-server-open-6.8.0-1070-aws (= 6.8.0-1070.76)",
           "nvidia-kernel-common-595-server (>= 595.91.07)"
         ],
         "recommends": [],
@@ -6916,7 +7040,7 @@
       "id": "9ea6a8884f46de483040",
       "name": "linux-modules-nvidia-575-open-aws-edge",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-open for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-open for the aws flavour (dummy transitional package)",

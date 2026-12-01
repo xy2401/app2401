@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "1c",
   "items": [
@@ -867,34 +867,6 @@
       }
     },
     {
-      "id": "1c1ef3ec506b00a3af18",
-      "name": "debian-edu-artwork-buster",
-      "version": "2.13.0",
-      "release": "1",
-      "architecture": "all",
-      "summary": "Debian Edu futurePrototype \"buster\" theme and artwork",
-      "description": "Debian Edu futurePrototype \"buster\" theme and artwork",
-      "homepage": "https://blends.debian.org/edu",
-      "maintainer": "Debian Edu Developers <debian-edu@lists.debian.org>",
-      "sourcePackage": "debian-edu-artwork",
-      "category": "graphics",
-      "repository": "official",
-      "installedSize": 743424,
-      "dependencies": {
-        "requires": [
-          "desktop-base"
-        ],
-        "recommends": [
-          "debian-edu-artwork",
-          "fonts-quicksand"
-        ],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
       "id": "1c20233b2c6a76eaf4e0",
       "name": "cyborg-doc",
       "version": "14.0.0",
@@ -1233,8 +1205,8 @@
       "id": "1c27230ff5016c8ebacc",
       "name": "libreoffice-l10n-nl",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "all",
       "summary": "office productivity suite -- Dutch language package",
       "description": "office productivity suite -- Dutch language package",
@@ -1243,13 +1215,14 @@
       "sourcePackage": "libreoffice",
       "category": "localization",
       "repository": "official",
-      "installedSize": 4336640,
+      "installedSize": 4430848,
       "dependencies": {
         "requires": [
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
           "locales | locales-all"
         ],
         "recommends": [
-          "libreoffice-core (>> 4:25.2.3)"
+          "libreoffice-core (>> 4:26.8.3.1)"
         ],
         "suggests": [
           "hunspell-dictionary-nl | myspell-dictionary-nl | libreoffice-spellcheck-nl",
@@ -1259,7 +1232,7 @@
           "mythes-nl"
         ],
         "provides": [
-          "libreoffice-l10n (= 25.2)"
+          "libreoffice-l10n (= 26.8)"
         ],
         "conflicts": [],
         "replaces": []
@@ -1466,8 +1439,8 @@
       "id": "1c2c01d709397eba45d0",
       "name": "libreoffice-sdbc-mysql",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "MariaDB/MySQL SDBC driver for LibreOffice",
       "description": "MariaDB/MySQL SDBC driver for LibreOffice",
@@ -1476,13 +1449,14 @@
       "sourcePackage": "libreoffice",
       "category": "misc",
       "repository": "official",
-      "installedSize": 666624,
+      "installedSize": 670720,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.14)",
           "libgcc-s1 (>= 3.3.1)",
           "libmariadb3 (>= 3.0.0)",
           "libreoffice-core-nogui | libreoffice-core",
+          "libreoffice-sal-private-abi (= 26.8.3)",
           "libstdc++6 (>= 11)",
           "libuno-cppu3t64 (>= 4.4.0~alpha)",
           "libuno-cppuhelpergcc3-3t64 (>= 1:7.4.0~alpha)",
@@ -2773,7 +2747,7 @@
       "id": "1c6d94d8b5d671b37649",
       "name": "libbrlapi-java",
       "version": "6.7",
-      "release": "3.1+deb13u3",
+      "release": "3.1+deb13u5",
       "architecture": "all",
       "summary": "Java bindings for BrlAPI",
       "description": "Java bindings for BrlAPI",
@@ -2785,7 +2759,7 @@
       "installedSize": 4183040,
       "dependencies": {
         "requires": [
-          "libbrlapi-jni (>= 6.7-3.1+deb13u3)"
+          "libbrlapi-jni (>= 6.7-3.1+deb13u5)"
         ],
         "recommends": [],
         "suggests": [],
@@ -3579,6 +3553,43 @@
       }
     },
     {
+      "id": "1c7e6630cc334dfdf84e",
+      "name": "linux-image-6.12.116+deb13-rt-amd64",
+      "version": "6.12.116",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Linux 6.12 for 64-bit PCs (signed), PREEMPT_RT",
+      "description": "Linux 6.12 for 64-bit PCs (signed), PREEMPT_RT",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux-signed-amd64",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 111470592,
+      "dependencies": {
+        "requires": [
+          "initramfs-tools (>= 0.120+deb8u2) | linux-initramfs-tool",
+          "kmod"
+        ],
+        "recommends": [
+          "apparmor"
+        ],
+        "suggests": [
+          "debian-kernel-handbook",
+          "firmware-linux-free",
+          "grub-pc | grub-efi-amd64 | extlinux",
+          "linux-doc-6.12"
+        ],
+        "provides": [],
+        "conflicts": [
+          "linux-image-6.12.116+deb13-rt-amd64-unsigned"
+        ],
+        "replaces": [
+          "linux-image-6.12.116+deb13-rt-amd64-unsigned"
+        ]
+      }
+    },
+    {
       "id": "1c7edbcc3e000fa28dcd",
       "name": "python3-stem",
       "version": "1.8.2",
@@ -3829,7 +3840,7 @@
     {
       "id": "1c87f5f35da86252b449",
       "name": "education-desktop-cinnamon",
-      "version": "2.13.3",
+      "version": "2.13.3+deb13u1",
       "architecture": "amd64",
       "summary": "Debian Edu Cinnamon desktop applications",
       "description": "Debian Edu Cinnamon desktop applications",
@@ -3838,10 +3849,10 @@
       "sourcePackage": "debian-edu",
       "category": "metapackages",
       "repository": "official",
-      "installedSize": 30720,
+      "installedSize": 31744,
       "dependencies": {
         "requires": [
-          "education-tasks (= 2.13.3)"
+          "education-tasks (= 2.13.3+deb13u1)"
         ],
         "recommends": [
           "education-astronomy",
@@ -4142,7 +4153,7 @@
       "id": "1c94836d801dae597790",
       "name": "sssd-idp",
       "version": "2.10.1",
-      "release": "2+b1",
+      "release": "2+deb13u1",
       "architecture": "amd64",
       "summary": "System Security Services Daemon -- Kerberos plugins for external id providers",
       "description": "System Security Services Daemon -- Kerberos plugins for external id providers",
@@ -4151,7 +4162,7 @@
       "sourcePackage": "sssd",
       "category": "utils",
       "repository": "official",
-      "installedSize": 111616,
+      "installedSize": 110592,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.34)",
@@ -4163,7 +4174,7 @@
           "libkrb5-3 (>= 1.7dfsg)",
           "libpopt0 (>= 1.14)",
           "libtalloc2 (>= 2.0.4~git20101213)",
-          "sssd-common (= 2.10.1-2+b1)"
+          "sssd-common (= 2.10.1-2+deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -4531,7 +4542,7 @@
     {
       "id": "1ca309558c25cb27915e",
       "name": "php-symfony-bandwidth-notifier",
-      "version": "6.4.41+dfsg",
+      "version": "6.4.51+dfsg",
       "release": "0+deb13u1",
       "architecture": "all",
       "summary": "Symfony Bandwidth Notifier Bridge",
@@ -4541,7 +4552,7 @@
       "sourcePackage": "symfony",
       "category": "php",
       "repository": "official",
-      "installedSize": 70656,
+      "installedSize": 71680,
       "dependencies": {
         "requires": [
           "php-common",
@@ -4966,7 +4977,7 @@
       "id": "1cad11d09f4bc968f173",
       "name": "proftpd-core",
       "version": "1.3.8.c+dfsg",
-      "release": "4+deb13u3",
+      "release": "4+deb13u5",
       "architecture": "amd64",
       "summary": "Versatile, virtual-hosting FTP daemon - binaries",
       "description": "Versatile, virtual-hosting FTP daemon - binaries",
@@ -5364,7 +5375,7 @@
       "id": "1cb9c39c3e76e72c0ab1",
       "name": "lomiri-download-manager-common",
       "version": "0.2.1",
-      "release": "3",
+      "release": "3+deb13u1",
       "architecture": "all",
       "summary": "Lomiri Download Manager - Common files",
       "description": "Lomiri Download Manager - Common files",
@@ -5846,7 +5857,7 @@
       "name": "kwin-x11",
       "epoch": "4",
       "version": "6.3.6",
-      "release": "1",
+      "release": "1+deb13u1",
       "architecture": "amd64",
       "summary": "KDE window manager, X11 version",
       "description": "KDE window manager, X11 version",
@@ -5894,7 +5905,8 @@
           "libxcb1 (>= 1.6)",
           "libxkbcommon-x11-0 (>= 0.5.0)",
           "libxkbcommon0 (>= 0.7.0~)",
-          "qt6-base-private-abi (= 6.8.2)"
+          "qt6-base-private-abi (= 6.8.2)",
+          "qt6-declarative-private-abi (= 6.8.2)"
         ],
         "recommends": [],
         "suggests": [],
@@ -6599,7 +6611,7 @@
       "id": "1cd4a2569b0e870ee783",
       "name": "libmateweather1t64",
       "version": "1.26.3",
-      "release": "4",
+      "release": "4+deb13u1",
       "architecture": "amd64",
       "summary": "MateWeather shared library",
       "description": "MateWeather shared library",
@@ -6615,14 +6627,14 @@
           "libgdk-pixbuf-2.0-0 (>= 2.27.1)",
           "libglib2.0-0t64 (>= 2.80.0)",
           "libgtk-3-0t64 (>= 3.0.0)",
-          "libmateweather-common (= 1.26.3-4)",
+          "libmateweather-common (= 1.26.3-4+deb13u1)",
           "libsoup-3.0-0 (>= 3.0.3)",
           "libxml2 (>= 2.7.4)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "libmateweather1 (= 1.26.3-4)"
+          "libmateweather1 (= 1.26.3-4+deb13u1)"
         ],
         "conflicts": [],
         "replaces": [
@@ -6771,7 +6783,7 @@
       "id": "1cd82ddc8c884218d28f",
       "name": "libsaml13",
       "version": "3.3.1",
-      "release": "2",
+      "release": "2+deb13u1",
       "architecture": "amd64",
       "summary": "Security Assertion Markup Language library (runtime)",
       "description": "Security Assertion Markup Language library (runtime)",
@@ -7058,6 +7070,35 @@
           "cpp-13-hppa-linux-gnu (<< 7.1.1-8)",
           "gcc-13 (<< 13.2.0-11)"
         ]
+      }
+    },
+    {
+      "id": "1cdba8d90ace0ce45ea1",
+      "name": "linux-headers-6.12.117+deb13-cloud-amd64",
+      "version": "6.12.117",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Header files for Linux 6.12.117+deb13-cloud-amd64",
+      "description": "Header files for Linux 6.12.117+deb13-cloud-amd64",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 8206336,
+      "dependencies": {
+        "requires": [
+          "gcc-14",
+          "linux-base (>= 4.12~)",
+          "linux-headers-6.12.117+deb13-common (= 6.12.117-1)",
+          "linux-image-6.12.117+deb13-cloud-amd64 (= 6.12.117-1) | linux-image-6.12.117+deb13-cloud-amd64-unsigned (= 6.12.117-1)",
+          "linux-kbuild-6.12.117+deb13"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
       }
     },
     {

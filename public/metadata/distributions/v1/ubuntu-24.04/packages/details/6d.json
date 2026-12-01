@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "6d",
   "items": [
@@ -191,7 +191,7 @@
       "id": "6d06d53311a9da870353",
       "name": "nvidia-headless-470-server",
       "version": "470.256.02",
-      "release": "0ubuntu0.24.04.5",
+      "release": "0ubuntu0.24.04.6",
       "architecture": "amd64",
       "summary": "NVIDIA headless metapackage",
       "description": "NVIDIA headless metapackage",
@@ -203,13 +203,20 @@
       "installedSize": 19456,
       "dependencies": {
         "requires": [
-          "nvidia-headless-535"
+          "nvidia-dkms-470-server",
+          "nvidia-headless-no-dkms-470-server"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
+        "provides": [
+          "nvidia-headless"
+        ],
+        "conflicts": [
+          "nvidia-headless"
+        ],
+        "replaces": [
+          "nvidia-headless"
+        ]
       }
     },
     {
@@ -484,7 +491,7 @@
       "id": "6d0df54c5b642f864f08",
       "name": "linux-modules-nvidia-575-open-azure-fde-lts-24.04",
       "version": "6.8.0",
-      "release": "1069.76+2",
+      "release": "1072.79",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-open for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-open for the azure-fde flavour (dummy transitional package)",
@@ -1002,6 +1009,58 @@
         "requires": [
           "r-api-4.0",
           "r-base-core (>= 4.2.0-1ubuntu1)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "6d1b38c1707c8f2163d1",
+      "name": "linux-modules-nvidia-580-open-6.8.0-1069-aws",
+      "version": "6.8.0",
+      "release": "1069.74",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1069",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1069",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-aws",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26263552,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1069-aws | linux-image-unsigned-6.8.0-1069-aws",
+          "nvidia-kernel-common-580 (<= 580.178.04-1)",
+          "nvidia-kernel-common-580 (>= 580.178.04)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "6d1b484adae9c6086036",
+      "name": "linux-modules-nvidia-580-server-open-6.8.0-1069-aws",
+      "version": "6.8.0",
+      "release": "1069.74",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1069",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1069",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-aws",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26263552,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1069-aws | linux-image-unsigned-6.8.0-1069-aws",
+          "nvidia-kernel-common-580-server (<= 580.178.04-1)",
+          "nvidia-kernel-common-580-server (>= 580.178.04)"
         ],
         "recommends": [],
         "suggests": [],
@@ -2056,7 +2115,7 @@
       "id": "6d378b108789f1a4f508",
       "name": "linux-modules-nvidia-575-open-oracle",
       "version": "7.0.0",
-      "release": "1013.13~24.04.1+1",
+      "release": "1017.21~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-open for the oracle flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-open for the oracle flavour (dummy transitional package)",
@@ -2678,7 +2737,7 @@
       "id": "6d46fe5f24237ce97500",
       "name": "linux-modules-nvidia-590-open-aws-6.8",
       "version": "6.8.0",
-      "release": "1067.70+2",
+      "release": "1070.76",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-open for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-open for the aws flavour (dummy transitional package)",
@@ -3222,20 +3281,19 @@
     {
       "id": "6d555a6248fcb3b20fc0",
       "name": "linux-modules-nvidia-580-oem-24.04",
-      "version": "6.17.0",
-      "release": "1033.33+3",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "Extra drivers for nvidia-580 for the oem-24.04 flavour",
-      "description": "Extra drivers for nvidia-580 for the oem-24.04 flavour",
+      "summary": "Extra drivers for nvidia-580-oem-24.04 (dummy transitional package)",
+      "description": "Extra drivers for nvidia-580-oem-24.04 (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-restricted-modules-oem-6.17",
+      "sourcePackage": "linux-restricted-modules-hwe-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 20480,
+      "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-6.17.0-1033-oem (= 6.17.0-1033.33+3)",
-          "nvidia-kernel-common-580 (>= 580.178.04)"
+          "linux-modules-nvidia-580-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
@@ -3706,7 +3764,7 @@
       "id": "6d5f6f9e36161a476d26",
       "name": "libgphoto2-6t64",
       "version": "2.5.31",
-      "release": "2.1ubuntu1.1",
+      "release": "2.1ubuntu1.2",
       "architecture": "amd64",
       "summary": "gphoto2 digital camera library",
       "description": "gphoto2 digital camera library",
@@ -3728,13 +3786,13 @@
           "libxml2 (>= 2.7.4)"
         ],
         "recommends": [
-          "libgphoto2-l10n (= 2.5.31-2.1ubuntu1.1)"
+          "libgphoto2-l10n (= 2.5.31-2.1ubuntu1.2)"
         ],
         "suggests": [
           "gphoto2"
         ],
         "provides": [
-          "libgphoto2-6 (= 2.5.31-2.1ubuntu1.1)"
+          "libgphoto2-6 (= 2.5.31-2.1ubuntu1.2)"
         ],
         "conflicts": [],
         "replaces": [
@@ -4065,7 +4123,7 @@
       "id": "6d64d10458fae2d096da",
       "name": "linux-modules-nvidia-535-open-aws-7.0",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-open for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-open for the aws flavour (dummy transitional package)",
@@ -4540,7 +4598,7 @@
       "id": "6d6d4057bc4f744f6cbd",
       "name": "linux-modules-nvidia-615-server-open-aws-edge",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-615-server-open for the aws-edge flavour",
       "description": "Extra drivers for nvidia-615-server-open for the aws-edge flavour",
@@ -4551,13 +4609,13 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-server-open-7.0.0-1014-aws (= 7.0.0-1014.14~24.04.1+1)",
+          "linux-modules-nvidia-615-server-open-7.0.0-1018-aws (= 7.0.0-1018.19~24.04.1)",
           "nvidia-kernel-common-615-server (>= 615.71.09)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "nvidia-dkms-615-server-open (= 615.71.09-0ubuntu0.24.04.1)",
+          "nvidia-dkms-615-server-open (= 615.71.09-0ubuntu0.24.04.2)",
           "nvidia-prebuilt-kernel"
         ],
         "conflicts": [],
@@ -6827,7 +6885,7 @@
       "id": "6da345148cb9c8c642f9",
       "name": "linux-modules-nvidia-575-nvidia",
       "version": "6.8.0",
-      "release": "1064.67+1",
+      "release": "1068.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575 for the nvidia flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575 for the nvidia flavour (dummy transitional package)",
@@ -7397,7 +7455,7 @@
       "id": "6db5d70c91f17526ea21",
       "name": "linux-modules-nvidia-610-open-gcp",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+2",
+      "release": "1018.20~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-610-open for the gcp flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-610-open for the gcp flavour (dummy transitional package)",
@@ -7976,7 +8034,7 @@
       "id": "6dbeb7c7c4eac0b4ad0c",
       "name": "linux-modules-nvidia-615-server-open-vmware",
       "version": "6.8.0",
-      "release": "1008.8+1",
+      "release": "1011.11",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-615-server-open for the vmware flavour",
       "description": "Extra drivers for nvidia-615-server-open for the vmware flavour",
@@ -7987,7 +8045,7 @@
       "installedSize": 26624,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-server-open-6.8.0-1008-vmware (= 6.8.0-1008.8+1)",
+          "linux-modules-nvidia-615-server-open-6.8.0-1011-vmware (= 6.8.0-1011.11)",
           "nvidia-kernel-common-615-server (>= 615.71.09)"
         ],
         "recommends": [],
@@ -8029,7 +8087,7 @@
       "id": "6dc1af6ce9e9e30ca1a6",
       "name": "linux-modules-nvidia-615-open-ibm-classic",
       "version": "6.8.0",
-      "release": "1067.68+2",
+      "release": "1070.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-615-open for the ibm-classic flavour",
       "description": "Extra drivers for nvidia-615-open for the ibm-classic flavour",
@@ -8040,7 +8098,7 @@
       "installedSize": 20480,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-open-6.8.0-1067-ibm (= 6.8.0-1067.68+2)",
+          "linux-modules-nvidia-615-open-6.8.0-1070-ibm (= 6.8.0-1070.71)",
           "nvidia-kernel-common-615 (>= 615.71.09)"
         ],
         "recommends": [],
@@ -8295,7 +8353,7 @@
       "id": "6dc7e1b882a0a107e55e",
       "name": "linux-modules-nvidia-575-gcp-lts-24.04",
       "version": "6.8.0",
-      "release": "1071.79+2",
+      "release": "1074.82",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575 for the gcp flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575 for the gcp flavour (dummy transitional package)",
@@ -8931,7 +8989,7 @@
       "id": "6dd5d0156e360081d4a7",
       "name": "libboost-contract1.83-dev",
       "version": "1.83.0",
-      "release": "2.1ubuntu3.2",
+      "release": "2.1ubuntu3.3",
       "architecture": "amd64",
       "summary": "Contract library for C++ - dev files",
       "description": "Contract library for C++ - dev files",
@@ -8943,8 +9001,8 @@
       "installedSize": 2476032,
       "dependencies": {
         "requires": [
-          "libboost-contract1.83.0 (= 1.83.0-2.1ubuntu3.2)",
-          "libboost1.83-dev (= 1.83.0-2.1ubuntu3.2)"
+          "libboost-contract1.83.0 (= 1.83.0-2.1ubuntu3.3)",
+          "libboost1.83-dev (= 1.83.0-2.1ubuntu3.3)"
         ],
         "recommends": [],
         "suggests": [],
@@ -9523,7 +9581,7 @@
       "id": "6ddf369e04b65e713f46",
       "name": "linux-modules-nvidia-610-nvidia-6.8",
       "version": "6.8.0",
-      "release": "1064.67+1",
+      "release": "1068.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-610 for the nvidia flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-610 for the nvidia flavour (dummy transitional package)",
@@ -9596,7 +9654,7 @@
       "id": "6de11dc4039b395dd74c",
       "name": "libnvidia-encode-470-server",
       "version": "470.256.02",
-      "release": "0ubuntu0.24.04.5",
+      "release": "0ubuntu0.24.04.6",
       "architecture": "amd64",
       "summary": "NVENC Video Encoding runtime library",
       "description": "NVENC Video Encoding runtime library",
@@ -9605,23 +9663,30 @@
       "sourcePackage": "nvidia-graphics-drivers-470-server",
       "category": "restricted/libs",
       "repository": "official",
-      "installedSize": 19456,
+      "installedSize": 143360,
       "dependencies": {
         "requires": [
-          "libnvidia-encode-535"
+          "libc6 (>= 2.2.5)",
+          "libnvidia-decode-470-server"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
+        "provides": [
+          "libnvidia-encode"
+        ],
+        "conflicts": [
+          "libnvidia-encode"
+        ],
+        "replaces": [
+          "libnvidia-encode"
+        ]
       }
     },
     {
       "id": "6de358b884bcaea612de",
       "name": "linux-vmware",
       "version": "6.8.0",
-      "release": "1008.8",
+      "release": "1011.11",
       "architecture": "amd64",
       "summary": "Complete VMWare Linux kernel and headers",
       "description": "Complete VMWare Linux kernel and headers",
@@ -9632,11 +9697,11 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-headers-vmware (= 6.8.0-1008.8)",
-          "linux-image-vmware (= 6.8.0-1008.8)"
+          "linux-headers-vmware (= 6.8.0-1011.11)",
+          "linux-image-vmware (= 6.8.0-1011.11)"
         ],
         "recommends": [
-          "linux-tools-6.8.0-1008-vmware",
+          "linux-tools-6.8.0-1011-vmware",
           "ubuntu-kernel-accessories"
         ],
         "suggests": [],

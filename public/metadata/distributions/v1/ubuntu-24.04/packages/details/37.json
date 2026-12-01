@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "37",
   "items": [
@@ -100,8 +100,8 @@
     {
       "id": "3703b32f41839bef21b6",
       "name": "openjdk-21-jre",
-      "version": "21.0.12.1+1",
-      "release": "1~24.04.4",
+      "version": "21.0.13.1+2",
+      "release": "1~24.04.1",
       "architecture": "amd64",
       "summary": "OpenJDK Java runtime, using Hotspot JIT",
       "description": "OpenJDK Java runtime, using Hotspot JIT",
@@ -134,7 +134,7 @@
           "libxrandr2",
           "libxrender1",
           "libxtst6",
-          "openjdk-21-jre-headless (= 21.0.12.1+1-1~24.04.4)",
+          "openjdk-21-jre-headless (= 21.0.13.1+2-1~24.04.1)",
           "zlib1g (>= 1:1.1.4)"
         ],
         "recommends": [
@@ -435,7 +435,7 @@
       "id": "370789478cc6903bc788",
       "name": "linux-modules-nvidia-580-server-lowlatency",
       "version": "6.8.0",
-      "release": "147.147.1+2",
+      "release": "149.149.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580-server for the lowlatency flavour",
       "description": "Extra drivers for nvidia-580-server for the lowlatency flavour",
@@ -446,7 +446,7 @@
       "installedSize": 26624,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-server-6.8.0-147-lowlatency (= 6.8.0-147.147.1+2)",
+          "linux-modules-nvidia-580-server-6.8.0-149-lowlatency (= 6.8.0-149.149.1)",
           "nvidia-kernel-common-580-server (>= 580.178.04)"
         ],
         "recommends": [],
@@ -2149,6 +2149,30 @@
       }
     },
     {
+      "id": "372fc8d4ac61e14d475f",
+      "name": "linux-objects-nvidia-615-server-open-6.8.0-1070-ibm",
+      "version": "6.8.0",
+      "release": "1070.71",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1070 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1070 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-ibm",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27834368,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "3731b70d54efbf09fb56",
       "name": "libtext-simpletable-autowidth-perl",
       "version": "0.09",
@@ -2301,6 +2325,30 @@
           "libxext6",
           "tix",
           "tk"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "3734056cb6add66d971a",
+      "name": "linux-objects-nvidia-615-server-open-6.8.0-1011-vmware",
+      "version": "6.8.0",
+      "release": "1011.11",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1011 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1011 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-vmware",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27831296,
+      "dependencies": {
+        "requires": [
+          "binutils"
         ],
         "recommends": [],
         "suggests": [],
@@ -2751,7 +2799,7 @@
       "id": "373f711c223a81a929e5",
       "name": "linux-modules-nvidia-535-server-gke",
       "version": "6.8.0",
-      "release": "1066.74+2",
+      "release": "1069.78",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-server for the gke flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-server for the gke flavour (dummy transitional package)",
@@ -4099,7 +4147,7 @@
       "id": "376661a96886aafcf98b",
       "name": "linux-modules-nvidia-570-open-ibm-classic",
       "version": "6.8.0",
-      "release": "1067.68+2",
+      "release": "1070.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-open for the ibm flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-open for the ibm flavour (dummy transitional package)",
@@ -4202,6 +4250,51 @@
         "suggests": [],
         "provides": [],
         "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "3768ff58436fc926b547",
+      "name": "linux-image-6.8.0-1069-gke",
+      "version": "6.8.0",
+      "release": "1069.78",
+      "architecture": "amd64",
+      "summary": "Signed kernel image gke",
+      "description": "Signed kernel image gke",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-signed-gke",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 15210496,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-6.8.0-1069-gke"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo"
+        ],
+        "suggests": [
+          "fdutils",
+          "initramfs-tools | linux-initramfs-tool",
+          "linux-gke-doc-6.8.0 | linux-gke-source-6.8.0",
+          "linux-gke-tools",
+          "linux-headers-6.8.0-1069-gke"
+        ],
+        "provides": [
+          "fuse-module",
+          "linux-image",
+          "spl-dkms",
+          "spl-modules",
+          "v4l2loopback-dkms",
+          "v4l2loopback-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-unsigned-6.8.0-1069-gke"
+        ],
         "replaces": []
       }
     },
@@ -4871,6 +4964,30 @@
         "provides": [
           "aspell-dictionary"
         ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "377bbb52c73b73e7f439",
+      "name": "linux-objects-nvidia-580-server-6.8.0-1073-azure",
+      "version": "6.8.0",
+      "release": "1073.82",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1073 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1073 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-azure",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 197437440,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -5600,6 +5717,34 @@
       }
     },
     {
+      "id": "37896becd7776972e5c0",
+      "name": "linux-modules-nvidia-595-server-6.8.0-1074-gcp",
+      "version": "6.8.0",
+      "release": "1074.82",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1074",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1074",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-gcp",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 34816,
+      "dependencies": {
+        "requires": [
+          "debconf (>= 0.5) | debconf-2.0",
+          "linux-image-6.8.0-1074-gcp | linux-image-unsigned-6.8.0-1074-gcp",
+          "linux-objects-nvidia-595-server-6.8.0-1074-gcp (= 6.8.0-1074.82)",
+          "linux-signatures-nvidia-6.8.0-1074-gcp (= 6.8.0-1074.82)",
+          "nvidia-kernel-common-595-server (>= 595.91.07)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "378996499a6dcbba4ba2",
       "name": "librust-sysexits-dev",
       "version": "0.7.11",
@@ -5887,7 +6032,7 @@
       "id": "378fc11588df862d2eeb",
       "name": "linux-modules-nvidia-595-server-nvidia-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "1024.25~24.04.1",
+      "release": "1025.26~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-server for the nvidia-hwe-24.04-edge flavour",
       "description": "Extra drivers for nvidia-595-server for the nvidia-hwe-24.04-edge flavour",
@@ -5898,7 +6043,7 @@
       "installedSize": 19456,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-server-7.0.0-1024-nvidia (= 7.0.0-1024.25~24.04.1)",
+          "linux-modules-nvidia-595-server-7.0.0-1025-nvidia (= 7.0.0-1025.26~24.04.1)",
           "nvidia-kernel-common-595-server (>= 595.91.07)"
         ],
         "recommends": [],
@@ -7592,7 +7737,7 @@
       "id": "37b5008800bd8819c203",
       "name": "linux-modules-nvidia-610-open-azure",
       "version": "7.0.0",
-      "release": "1017.17~24.04.1+1",
+      "release": "1020.21~24.04.2",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-610-open for the azure flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-610-open for the azure flavour (dummy transitional package)",
@@ -7850,7 +7995,7 @@
       "id": "37ba4c8371d39fffeba5",
       "name": "linux-modules-nvidia-610-open-oracle-edge",
       "version": "7.0.0",
-      "release": "1013.13~24.04.1+1",
+      "release": "1017.21~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-610-open for the oracle flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-610-open for the oracle flavour (dummy transitional package)",
@@ -8455,7 +8600,7 @@
       "id": "37cace88124ab5d69c88",
       "name": "libmysqlclient-dev",
       "version": "8.0.46",
-      "release": "0ubuntu0.24.04.4",
+      "release": "0ubuntu0.24.04.5",
       "architecture": "amd64",
       "summary": "MySQL database development files",
       "description": "MySQL database development files",
@@ -8464,10 +8609,10 @@
       "sourcePackage": "mysql-8.0",
       "category": "libdevel",
       "repository": "official",
-      "installedSize": 9117696,
+      "installedSize": 9119744,
       "dependencies": {
         "requires": [
-          "libmysqlclient21 (= 8.0.46-0ubuntu0.24.04.4)",
+          "libmysqlclient21 (= 8.0.46-0ubuntu0.24.04.5)",
           "libssl-dev",
           "libzstd-dev",
           "zlib1g-dev"
@@ -8791,10 +8936,38 @@
       }
     },
     {
+      "id": "37d08aa334b942d78bda",
+      "name": "linux-modules-nvidia-595-server-7.0.0-44-generic",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-44",
+      "description": "Linux kernel nvidia modules for version 7.0.0-44",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-hwe-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27648,
+      "dependencies": {
+        "requires": [
+          "debconf (>= 0.5) | debconf-2.0",
+          "linux-image-7.0.0-44-generic | linux-image-unsigned-7.0.0-44-generic",
+          "linux-objects-nvidia-595-server-7.0.0-44-generic (= 7.0.0-44.44~24.04.1)",
+          "linux-signatures-nvidia-7.0.0-44-generic (= 7.0.0-44.44~24.04.1)",
+          "nvidia-kernel-common-595-server (>= 595.91.07)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "37d1eeff4e362496c527",
       "name": "binutils-doc",
       "version": "2.42",
-      "release": "4ubuntu2.10",
+      "release": "4ubuntu2.11",
       "architecture": "all",
       "summary": "Documentation for the GNU assembler, linker and binary utilities",
       "description": "Documentation for the GNU assembler, linker and binary utilities",
@@ -8803,12 +8976,12 @@
       "sourcePackage": "binutils",
       "category": "doc",
       "repository": "official",
-      "installedSize": 878592,
+      "installedSize": 879616,
       "dependencies": {
         "requires": [],
         "recommends": [],
         "suggests": [
-          "binutils (= 2.42-4ubuntu2.10)"
+          "binutils (= 2.42-4ubuntu2.11)"
         ],
         "provides": [],
         "conflicts": [],
@@ -10290,7 +10463,7 @@
       "id": "37ecb06ea8eee8dc96d8",
       "name": "libsqlite3-dev",
       "version": "3.45.1",
-      "release": "1ubuntu2.8",
+      "release": "1ubuntu2.11",
       "architecture": "amd64",
       "summary": "SQLite 3 development files",
       "description": "SQLite 3 development files",
@@ -10303,7 +10476,7 @@
       "dependencies": {
         "requires": [
           "libc-dev",
-          "libsqlite3-0 (= 3.45.1-1ubuntu2.8)"
+          "libsqlite3-0 (= 3.45.1-1ubuntu2.11)"
         ],
         "recommends": [],
         "suggests": [
@@ -10446,7 +10619,7 @@
       "id": "37f0f4d0e92640f682a0",
       "name": "linux-modules-nvidia-615-server-open-azure-fde-7.0",
       "version": "7.0.0",
-      "release": "1016.16~24.04.1+1",
+      "release": "1020.20~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-615-server-open for the azure-fde-7.0 flavour",
       "description": "Extra drivers for nvidia-615-server-open for the azure-fde-7.0 flavour",
@@ -10457,13 +10630,13 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-server-open-7.0.0-1016-azure-fde (= 7.0.0-1016.16~24.04.1+1)",
+          "linux-modules-nvidia-615-server-open-7.0.0-1020-azure-fde (= 7.0.0-1020.20~24.04.1)",
           "nvidia-kernel-common-615-server (>= 615.71.09)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "nvidia-dkms-615-server-open (= 615.71.09-0ubuntu0.24.04.1)",
+          "nvidia-dkms-615-server-open (= 615.71.09-0ubuntu0.24.04.2)",
           "nvidia-prebuilt-kernel"
         ],
         "conflicts": [],
@@ -10559,7 +10732,7 @@
       "id": "37f58aa7f03ddc3c355c",
       "name": "linux-modules-nvidia-570-server-open-nvidia-6.8",
       "version": "6.8.0",
-      "release": "1064.67+1",
+      "release": "1068.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-server-open for the nvidia flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-server-open for the nvidia flavour (dummy transitional package)",

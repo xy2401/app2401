@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "43",
   "items": [
@@ -565,8 +565,8 @@
       "id": "4312d83b30d4f1747d32",
       "name": "libreoffice-writer",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "amd64",
       "summary": "office productivity suite -- word processor",
       "description": "office productivity suite -- word processor",
@@ -575,7 +575,7 @@
       "sourcePackage": "libreoffice",
       "category": "editors",
       "repository": "official",
-      "installedSize": 33435648,
+      "installedSize": 34198528,
       "dependencies": {
         "requires": [
           "libabw-0.1-1",
@@ -585,11 +585,14 @@
           "libetonyek-0.1-1",
           "libgcc-s1 (>= 3.3.1)",
           "libicu76 (>= 76.1-1~)",
+          "libmd4c0 (>= 0.2.7)",
           "libmwaw-0.3-3",
           "libodfgen-0.1-1",
-          "libreoffice-base-core (= 4:25.2.3-2+deb13u8)",
-          "libreoffice-core (= 4:25.2.3-2+deb13u8)",
-          "libreoffice-uiconfig-writer (= 4:25.2.3-2+deb13u8)",
+          "libreoffice-base-core (= 4:26.8.3.1-0+deb13u1)",
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
+          "libreoffice-core (= 4:26.8.3.1-0+deb13u1)",
+          "libreoffice-sal-private-abi (= 26.8.3)",
+          "libreoffice-uiconfig-writer (= 4:26.8.3.1-0+deb13u1)",
           "librevenge-0.0-0",
           "libstaroffice-0.0-0",
           "libstdc++6 (>= 13.1)",
@@ -612,7 +615,7 @@
           "fonts-crosextra-caladea",
           "fonts-crosextra-carlito",
           "libreoffice-base",
-          "libreoffice-java-common (>= 4:25.2.3~)"
+          "libreoffice-java-common (>= 4:26.8.3.1~)"
         ],
         "provides": [],
         "conflicts": [],
@@ -767,7 +770,7 @@
       "name": "dhcpcd-base",
       "epoch": "1",
       "version": "10.1.0",
-      "release": "11+deb13u4",
+      "release": "11+deb13u5",
       "architecture": "amd64",
       "summary": "DHCPv4 and DHCPv6 dual-stack client (binaries and exit hooks)",
       "description": "DHCPv4 and DHCPv6 dual-stack client (binaries and exit hooks)",
@@ -793,7 +796,7 @@
         ],
         "conflicts": [],
         "replaces": [
-          "dhcpcd5 (<< 1:10.1.0-11+deb13u4~)"
+          "dhcpcd5 (<< 1:10.1.0-11+deb13u5~)"
         ]
       }
     },
@@ -1536,8 +1539,8 @@
       "id": "432f0625b0f6fe92cafc",
       "name": "libreoffice-uiconfig-calc",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "all",
       "summary": "UI data (\"config\") for LibreOffice Calc",
       "description": "UI data (\"config\") for LibreOffice Calc",
@@ -1546,7 +1549,7 @@
       "sourcePackage": "libreoffice",
       "category": "misc",
       "repository": "official",
-      "installedSize": 6198272,
+      "installedSize": 6014976,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -2507,7 +2510,7 @@
       "id": "4349c36d44d3cbeaa647",
       "name": "thunderbird-l10n-en-ca",
       "epoch": "1",
-      "version": "153.6.0esr",
+      "version": "153.8.0esr",
       "release": "1~deb13u1",
       "architecture": "all",
       "summary": "English (Canada) language package for Thunderbird",
@@ -2517,11 +2520,11 @@
       "sourcePackage": "thunderbird",
       "category": "localization",
       "repository": "official",
-      "installedSize": 633856,
+      "installedSize": 635904,
       "dependencies": {
         "requires": [
-          "thunderbird (<< 1:153.6.0esr-1~deb13u1.1~)",
-          "thunderbird (>= 1:153.6.0esr-1~deb13u1)"
+          "thunderbird (<< 1:153.8.0esr-1~deb13u1.1~)",
+          "thunderbird (>= 1:153.8.0esr-1~deb13u1)"
         ],
         "recommends": [
           "hunspell-en-ca"
@@ -3004,7 +3007,7 @@
     {
       "id": "4354c6fa0ac87275f680",
       "name": "linux-image-amd64-dbg",
-      "version": "6.12.113",
+      "version": "6.12.118",
       "release": "1",
       "architecture": "amd64",
       "summary": "Debugging symbols for Linux amd64 configuration (meta-package)",
@@ -3017,13 +3020,42 @@
       "installedSize": 10240,
       "dependencies": {
         "requires": [
-          "linux-image-6.12.113+deb13-amd64-dbg (= 6.12.113-1)"
+          "linux-image-6.12.118+deb13-amd64-dbg (= 6.12.118-1)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
           "linux-latest-image-dbg"
         ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "43571005495f49b37a05",
+      "name": "linux-headers-6.12.118+deb13-cloud-amd64",
+      "version": "6.12.118",
+      "release": "1",
+      "architecture": "amd64",
+      "summary": "Header files for Linux 6.12.118+deb13-cloud-amd64",
+      "description": "Header files for Linux 6.12.118+deb13-cloud-amd64",
+      "homepage": "https://www.kernel.org/",
+      "maintainer": "Debian Kernel Team <debian-kernel@lists.debian.org>",
+      "sourcePackage": "linux",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 8227840,
+      "dependencies": {
+        "requires": [
+          "gcc-14",
+          "linux-base (>= 4.12~)",
+          "linux-headers-6.12.118+deb13-common (= 6.12.118-1)",
+          "linux-image-6.12.118+deb13-cloud-amd64 (= 6.12.118-1) | linux-image-6.12.118+deb13-cloud-amd64-unsigned (= 6.12.118-1)",
+          "linux-kbuild-6.12.118+deb13"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -3338,7 +3370,7 @@
       "id": "43607a4697ba6c48f051",
       "name": "octavia-health-manager",
       "version": "16.0.0",
-      "release": "2",
+      "release": "2+deb13u1",
       "architecture": "all",
       "summary": "OpenStack Load Balancer Service - Health manager",
       "description": "OpenStack Load Balancer Service - Health manager",
@@ -3352,7 +3384,7 @@
         "requires": [
           "adduser",
           "debconf (>= 0.5) | debconf-2.0",
-          "octavia-common (= 16.0.0-2)"
+          "octavia-common (= 16.0.0-2+deb13u1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -3364,7 +3396,7 @@
     {
       "id": "4363921c3fb76c4ef8a9",
       "name": "php-symfony-mailgun-mailer",
-      "version": "6.4.41+dfsg",
+      "version": "6.4.51+dfsg",
       "release": "0+deb13u1",
       "architecture": "all",
       "summary": "Symfony Mailgun Mailer Bridge",
@@ -3374,7 +3406,7 @@
       "sourcePackage": "symfony",
       "category": "php",
       "repository": "official",
-      "installedSize": 89088,
+      "installedSize": 90112,
       "dependencies": {
         "requires": [
           "php-common",
@@ -3500,7 +3532,7 @@
       "name": "libmagickwand-7.q16-10",
       "epoch": "8",
       "version": "7.1.1.43+dfsg1",
-      "release": "1+deb13u13",
+      "release": "1+deb13u14",
       "architecture": "amd64",
       "summary": "image manipulation library -- quantum depth Q16",
       "description": "image manipulation library -- quantum depth Q16",
@@ -3509,14 +3541,14 @@
       "sourcePackage": "imagemagick",
       "category": "libs",
       "repository": "official",
-      "installedSize": 1497088,
+      "installedSize": 1500160,
       "dependencies": {
         "requires": [
           "imagemagick-7-common (>= 8:7.0.0~)",
           "libc6 (>= 2.38)",
           "libgcc-s1 (>= 3.3.1)",
           "libgomp1 (>= 4.9)",
-          "libmagickcore-7.q16-10 (>= 8:7.1.1.43+dfsg1-1+deb13u13)",
+          "libmagickcore-7.q16-10 (>= 8:7.1.1.43+dfsg1-1+deb13u14)",
           "libx11-6"
         ],
         "recommends": [],
@@ -5215,7 +5247,7 @@
     {
       "id": "438a6e82a60628e91bad",
       "name": "php-symfony-filesystem",
-      "version": "6.4.41+dfsg",
+      "version": "6.4.51+dfsg",
       "release": "0+deb13u1",
       "architecture": "all",
       "summary": "basic filesystem utilities",
@@ -5225,7 +5257,7 @@
       "sourcePackage": "symfony",
       "category": "php",
       "repository": "official",
-      "installedSize": 124928,
+      "installedSize": 128000,
       "dependencies": {
         "requires": [
           "php-common",
@@ -6741,7 +6773,7 @@
       "name": "ironic-doc",
       "epoch": "1",
       "version": "29.0.5",
-      "release": "0+deb13u3",
+      "release": "0+deb13u4",
       "architecture": "all",
       "summary": "bare metal hypervisor API for OpenStack - doc",
       "description": "bare metal hypervisor API for OpenStack - doc",
@@ -6750,7 +6782,7 @@
       "sourcePackage": "ironic",
       "category": "net",
       "repository": "official",
-      "installedSize": 46353408,
+      "installedSize": 46449664,
       "dependencies": {
         "requires": [
           "libjs-sphinxdoc (>= 8.1)"
@@ -6994,8 +7026,8 @@
     {
       "id": "43c458bdabdd686f9b46",
       "name": "openssl",
-      "version": "3.5.7",
-      "release": "1~deb13u3",
+      "version": "3.5.9",
+      "release": "1~deb13u1",
       "architecture": "amd64",
       "summary": "Secure Sockets Layer toolkit - cryptographic utility",
       "description": "Secure Sockets Layer toolkit - cryptographic utility",
@@ -7003,7 +7035,7 @@
       "maintainer": "Debian OpenSSL Team <pkg-openssl-devel@alioth-lists.debian.net>",
       "category": "utils",
       "repository": "official",
-      "installedSize": 2570240,
+      "installedSize": 2583552,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.34)",
@@ -7712,7 +7744,7 @@
       "id": "43dc6b22f58f30f2ce64",
       "name": "cimg-examples",
       "version": "3.5.2+dfsg",
-      "release": "1+deb13u1",
+      "release": "1+deb13u2",
       "architecture": "all",
       "summary": "examples for cimg-dev imaging library",
       "description": "examples for cimg-dev imaging library",
@@ -8651,7 +8683,7 @@
       "id": "43fbd1d7a5d797587faf",
       "name": "freetype2-demos",
       "version": "2.13.3+dfsg",
-      "release": "1+deb13u1",
+      "release": "1+deb13u2",
       "architecture": "amd64",
       "summary": "FreeType 2 demonstration programs",
       "description": "FreeType 2 demonstration programs",
@@ -8820,7 +8852,7 @@
     {
       "id": "43ff4c03e5a8d65706d2",
       "name": "freedombox-doc-es",
-      "version": "25.9.3+deb13u1",
+      "version": "25.9.3+deb13u2",
       "architecture": "all",
       "summary": "easy to manage, privacy oriented home server - user manual (Spanish)",
       "description": "easy to manage, privacy oriented home server - user manual (Spanish)",

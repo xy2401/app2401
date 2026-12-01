@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "f2",
   "items": [
@@ -1003,7 +1003,7 @@
       "id": "f22179855999f1a07e9b",
       "name": "linux-modules-nvidia-615-server-open-generic",
       "version": "6.8.0",
-      "release": "147.147+1",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-615-server-open for the generic flavour",
       "description": "Extra drivers for nvidia-615-server-open for the generic flavour",
@@ -1014,13 +1014,13 @@
       "installedSize": 26624,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-server-open-6.8.0-147-generic (= 6.8.0-147.147+1)",
+          "linux-modules-nvidia-615-server-open-6.8.0-151-generic (= 6.8.0-151.151)",
           "nvidia-kernel-common-615-server (>= 615.71.09)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "nvidia-dkms-615-server-open (= 615.71.09-0ubuntu0.24.04.1)",
+          "nvidia-dkms-615-server-open (= 615.71.09-0ubuntu0.24.04.2)",
           "nvidia-prebuilt-kernel"
         ],
         "conflicts": [],
@@ -3059,7 +3059,7 @@
       "id": "f25ab57b8c86280eeb80",
       "name": "linux-modules-nvidia-570-server-generic-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-server for the generic flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-server for the generic flavour (dummy transitional package)",
@@ -3182,7 +3182,7 @@
       "id": "f25cb8cb9f272ced2a3e",
       "name": "mesa-va-drivers",
       "version": "25.2.8",
-      "release": "0ubuntu0.24.04.4",
+      "release": "0ubuntu0.24.04.5",
       "architecture": "amd64",
       "summary": "Mesa VA-API video acceleration drivers",
       "description": "Mesa VA-API video acceleration drivers",
@@ -3194,7 +3194,7 @@
       "installedSize": 53248,
       "dependencies": {
         "requires": [
-          "mesa-libgallium (= 25.2.8-0ubuntu0.24.04.4)"
+          "mesa-libgallium (= 25.2.8-0ubuntu0.24.04.5)"
         ],
         "recommends": [],
         "suggests": [],
@@ -3439,19 +3439,19 @@
     {
       "id": "f2625c7d1ae3a29c96fc",
       "name": "linux-modules-vision-oem-24.04b",
-      "version": "6.17.0",
-      "release": "1033.33",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "Extra drivers for vision for the oem flavour (transitional package)",
-      "description": "Extra drivers for vision for the oem flavour (transitional package)",
-      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-meta-oem-6.17",
+      "summary": "Extra drivers for vision for the oem-24.04b flavour (transitional package)",
+      "description": "Extra drivers for vision for the oem-24.04b flavour (transitional package)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-main-signed-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 10240,
+      "installedSize": 8192,
       "dependencies": {
         "requires": [
-          "linux-modules-vision-oem-24.04d"
+          "linux-modules-vision-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
@@ -4161,6 +4161,31 @@
       "installedSize": 502784,
       "dependencies": {
         "requires": [],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "f274076116954b1bb2cc",
+      "name": "linux-cloud-tools-6.8.0-149",
+      "version": "6.8.0",
+      "release": "149.149",
+      "architecture": "amd64",
+      "summary": "Linux kernel version specific cloud tools for version 6.8.0-149",
+      "description": "Linux kernel version specific cloud tools for version 6.8.0-149",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 919552,
+      "dependencies": {
+        "requires": [
+          "libc6 (>= 2.34)",
+          "linux-cloud-tools-common"
+        ],
         "recommends": [],
         "suggests": [],
         "provides": [],
@@ -5510,6 +5535,32 @@
       }
     },
     {
+      "id": "f2972c56ca0eeab2dc22",
+      "name": "linux-modules-nvidia-615-server-open-7.0.0-1019-azure-fde",
+      "version": "7.0.0",
+      "release": "1019.19~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1019",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1019",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-azure-fde-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27951104,
+      "dependencies": {
+        "requires": [
+          "linux-image-7.0.0-1019-azure-fde | linux-image-unsigned-7.0.0-1019-azure-fde",
+          "nvidia-kernel-common-615-server (<= 615.71.09-1)",
+          "nvidia-kernel-common-615-server (>= 615.71.09)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "f298ef75c9c100b16494",
       "name": "goby",
       "version": "1.1+0.20180214",
@@ -6197,6 +6248,30 @@
       }
     },
     {
+      "id": "f2ab031bc7137d8fc0f4",
+      "name": "linux-objects-nvidia-615-server-open-6.8.0-1074-gcp",
+      "version": "6.8.0",
+      "release": "1074.82",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1074 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1074 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-gcp",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27839488,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "f2ab67515a309ba2e167",
       "name": "vim-autopep8",
       "version": "1.2.0",
@@ -6304,7 +6379,7 @@
       "id": "f2aff94c6bccbbfebeef",
       "name": "libgssapi-krb5-2",
       "version": "1.20.1",
-      "release": "6ubuntu2.10",
+      "release": "6ubuntu2.12",
       "architecture": "amd64",
       "summary": "MIT Kerberos runtime libraries - krb5 GSS-API Mechanism",
       "description": "MIT Kerberos runtime libraries - krb5 GSS-API Mechanism",
@@ -6313,14 +6388,14 @@
       "sourcePackage": "krb5",
       "category": "libs",
       "repository": "official",
-      "installedSize": 436224,
+      "installedSize": 437248,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.38)",
           "libcom-err2 (>= 1.43.9)",
           "libk5crypto3 (>= 1.20)",
-          "libkrb5-3 (= 1.20.1-6ubuntu2.10)",
-          "libkrb5support0 (= 1.20.1-6ubuntu2.10)"
+          "libkrb5-3 (= 1.20.1-6ubuntu2.12)",
+          "libkrb5support0 (= 1.20.1-6ubuntu2.12)"
         ],
         "recommends": [],
         "suggests": [
@@ -8537,7 +8612,7 @@
       "id": "f2e48443d1a2a2269989",
       "name": "linux-modules-nvidia-615-server-open-nvidia-7.0",
       "version": "7.0.0",
-      "release": "1024.25~24.04.1",
+      "release": "1025.26~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-615-server-open for the nvidia-7.0 flavour",
       "description": "Extra drivers for nvidia-615-server-open for the nvidia-7.0 flavour",
@@ -8548,7 +8623,7 @@
       "installedSize": 19456,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-server-open-7.0.0-1024-nvidia (= 7.0.0-1024.25~24.04.1)",
+          "linux-modules-nvidia-615-server-open-7.0.0-1025-nvidia (= 7.0.0-1025.26~24.04.1)",
           "nvidia-kernel-common-615-server (>= 615.71.09)"
         ],
         "recommends": [],
@@ -8845,7 +8920,7 @@
       "id": "f2e9046dc5c2f9dd410c",
       "name": "linux-modules-nvidia-580-server-oracle-edge",
       "version": "7.0.0",
-      "release": "1013.13~24.04.1+1",
+      "release": "1017.21~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580-server for the oracle-edge flavour",
       "description": "Extra drivers for nvidia-580-server for the oracle-edge flavour",
@@ -8856,7 +8931,7 @@
       "installedSize": 24576,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-server-7.0.0-1013-oracle (= 7.0.0-1013.13~24.04.1+1)",
+          "linux-modules-nvidia-580-server-7.0.0-1017-oracle (= 7.0.0-1017.21~24.04.1)",
           "nvidia-kernel-common-580-server (>= 580.178.04)"
         ],
         "recommends": [],
@@ -9020,7 +9095,7 @@
       "id": "f2eac6fce0816e1ecd7f",
       "name": "systemd-standalone-tmpfiles",
       "version": "255.4",
-      "release": "1ubuntu8.18",
+      "release": "1ubuntu8.19",
       "architecture": "amd64",
       "summary": "standalone tmpfiles binary for use in non-systemd systems",
       "description": "standalone tmpfiles binary for use in non-systemd systems",
@@ -9040,7 +9115,7 @@
         "recommends": [],
         "suggests": [],
         "provides": [
-          "systemd-tmpfiles (= 255.4-1ubuntu8.18)"
+          "systemd-tmpfiles (= 255.4-1ubuntu8.19)"
         ],
         "conflicts": [
           "systemd (<< 249.3-3)",
@@ -9425,23 +9500,25 @@
     {
       "id": "f2f43981c9cf4eba5fb8",
       "name": "linux-modules-nvidia-535-oem-24.04d",
-      "version": "6.17.0",
-      "release": "1033.33+3",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "Extra drivers for nvidia-535 for the oem flavour (dummy transitional package)",
-      "description": "Extra drivers for nvidia-535 for the oem flavour (dummy transitional package)",
+      "summary": "Extra drivers for nvidia-535-oem-24.04d (dummy transitional package)",
+      "description": "Extra drivers for nvidia-535-oem-24.04d (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-restricted-modules-oem-6.17",
+      "sourcePackage": "linux-restricted-modules-hwe-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 20480,
+      "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-oem-24.04d"
+          "linux-modules-nvidia-535-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [],
+        "provides": [
+          "nvidia-prebuilt-kernel"
+        ],
         "conflicts": [],
         "replaces": []
       }

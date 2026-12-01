@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "59",
   "items": [
@@ -1608,23 +1608,25 @@
     {
       "id": "592c376b58c2ea5b9819",
       "name": "linux-modules-nvidia-570-open-oem-24.04",
-      "version": "6.17.0",
-      "release": "1033.33+3",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "Extra drivers for nvidia-570-open for the oem flavour (dummy transitional package)",
-      "description": "Extra drivers for nvidia-570-open for the oem flavour (dummy transitional package)",
+      "summary": "Extra drivers for nvidia-570-open-oem-24.04 (dummy transitional package)",
+      "description": "Extra drivers for nvidia-570-open-oem-24.04 (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-restricted-modules-oem-6.17",
+      "sourcePackage": "linux-restricted-modules-hwe-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 20480,
+      "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-open-oem-24.04"
+          "linux-modules-nvidia-570-open-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [],
+        "provides": [
+          "nvidia-prebuilt-kernel"
+        ],
         "conflicts": [],
         "replaces": []
       }
@@ -1925,7 +1927,7 @@
       "id": "5931f39da1b99e84a7fc",
       "name": "linux-modules-nvidia-575-gcp-7.0",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+2",
+      "release": "1018.20~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575 for the gcp flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575 for the gcp flavour (dummy transitional package)",
@@ -2348,7 +2350,7 @@
       "id": "5940a88e2e91ba229ea1",
       "name": "linux-modules-nvidia-595-server-open-generic-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-server-open for the generic-hwe-24.04-edge flavour",
       "description": "Extra drivers for nvidia-595-server-open for the generic-hwe-24.04-edge flavour",
@@ -2359,7 +2361,7 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-server-open-7.0.0-42-generic (= 7.0.0-42.42~24.04.1)",
+          "linux-modules-nvidia-595-server-open-7.0.0-44-generic (= 7.0.0-44.44~24.04.1)",
           "nvidia-kernel-common-595-server (>= 595.91.07)"
         ],
         "recommends": [],
@@ -2451,6 +2453,30 @@
           "librust-eww-shared-util-0.1.0+default-dev (= 0.1.0-1)",
           "librust-eww-shared-util-0.1.0-dev (= 0.1.0-1)"
         ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "59429c8d1abf819682de",
+      "name": "linux-objects-nvidia-580-server-open-6.8.0-1011-vmware",
+      "version": "6.8.0",
+      "release": "1011.11",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1011 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1011 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-vmware",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26252288,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -2962,7 +2988,7 @@
     {
       "id": "594ce4cdefc54b31ec15",
       "name": "netstandard-targeting-pack-2.1-8.0",
-      "version": "8.0.133",
+      "version": "8.0.134",
       "release": "0ubuntu1~24.04.1",
       "architecture": "amd64",
       "summary": "Internal - targeting pack for NETStandard.Library 2.1",
@@ -3450,6 +3476,32 @@
       }
     },
     {
+      "id": "59564dbb1a95f4442123",
+      "name": "linux-modules-nvidia-580-open-6.8.0-1069-ibm",
+      "version": "6.8.0",
+      "release": "1069.70",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1069",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1069",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-ibm",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26263552,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1069-ibm | linux-image-unsigned-6.8.0-1069-ibm",
+          "nvidia-kernel-common-580 (<= 580.178.04-1)",
+          "nvidia-kernel-common-580 (>= 580.178.04)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "59578370701fae49dd2f",
       "name": "libregexp-pattern-license-perl",
       "version": "3.11.0",
@@ -3765,7 +3817,7 @@
       "id": "595fa2494e2b05a95e29",
       "name": "linux-headers-gcp",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1",
+      "release": "1018.20~24.04.1",
       "architecture": "amd64",
       "summary": "Google Cloud Platform (GCP) Linux kernel headers",
       "description": "Google Cloud Platform (GCP) Linux kernel headers",
@@ -3776,7 +3828,7 @@
       "installedSize": 14336,
       "dependencies": {
         "requires": [
-          "linux-headers-7.0.0-1014-gcp"
+          "linux-headers-7.0.0-1018-gcp"
         ],
         "recommends": [],
         "suggests": [],
@@ -3918,7 +3970,7 @@
       "id": "59653c11c63b72463614",
       "name": "linux-tools-nvidia-lowlatency",
       "version": "6.8.0",
-      "release": "1064.67.1",
+      "release": "1068.71.1",
       "architecture": "amd64",
       "summary": "Nvidia Low Latency Linux kernel tools",
       "description": "Nvidia Low Latency Linux kernel tools",
@@ -3929,7 +3981,7 @@
       "installedSize": 17408,
       "dependencies": {
         "requires": [
-          "linux-tools-6.8.0-1064-nvidia-lowlatency"
+          "linux-tools-6.8.0-1068-nvidia-lowlatency"
         ],
         "recommends": [],
         "suggests": [],
@@ -4987,7 +5039,7 @@
       "name": "git-man",
       "epoch": "1",
       "version": "2.43.0",
-      "release": "1ubuntu7.4",
+      "release": "1ubuntu7.5",
       "architecture": "all",
       "summary": "fast, scalable, distributed revision control system (manual pages)",
       "description": "fast, scalable, distributed revision control system (manual pages)",
@@ -4996,7 +5048,7 @@
       "sourcePackage": "git",
       "category": "vcs",
       "repository": "official",
-      "installedSize": 2214912,
+      "installedSize": 2215936,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -7095,7 +7147,7 @@
       "id": "59b4e431842f1ac6cee7",
       "name": "linux-modules-nvidia-535-oracle-6.8",
       "version": "6.8.0",
-      "release": "1064.67+2",
+      "release": "1068.72",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535 for the oracle flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535 for the oracle flavour (dummy transitional package)",
@@ -7103,7 +7155,7 @@
       "sourcePackage": "linux-restricted-modules-oracle",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 24576,
+      "installedSize": 25600,
       "dependencies": {
         "requires": [
           "linux-modules-nvidia-580-oracle-6.8"
@@ -7415,6 +7467,34 @@
           "librust-libc-0+rustc-std-workspace-core-dev (= 0.2.152-1)",
           "librust-libc-0.2+rustc-std-workspace-core-dev (= 0.2.152-1)",
           "librust-libc-0.2.152+rustc-std-workspace-core-dev (= 0.2.152-1)"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "59c1c6d045c97ce3f06f",
+      "name": "linux-main-modules-evdi-unsigned-7.0.0-43-generic",
+      "version": "7.0.0",
+      "release": "43.43~24.04.1",
+      "architecture": "amd64",
+      "summary": "Unsigned evdi module for 7.0.0-43",
+      "description": "Unsigned evdi module for 7.0.0-43",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-main-modules-hwe-7.0",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 63488,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-image-7.0.0-43-generic | linux-image-unsigned-7.0.0-43-generic"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "evdi-dkms",
+          "evdi-modules"
         ],
         "conflicts": [],
         "replaces": []
@@ -7741,7 +7821,7 @@
       "id": "59ca2b4fa0fa7cae0434",
       "name": "linux-modules-nvidia-580-gcp-6.8",
       "version": "6.8.0",
-      "release": "1071.79+2",
+      "release": "1074.82",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580 for the gcp-6.8 flavour",
       "description": "Extra drivers for nvidia-580 for the gcp-6.8 flavour",
@@ -7752,7 +7832,7 @@
       "installedSize": 25600,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-6.8.0-1071-gcp (= 6.8.0-1071.79+2)",
+          "linux-modules-nvidia-580-6.8.0-1074-gcp (= 6.8.0-1074.82)",
           "nvidia-kernel-common-580 (>= 580.178.04)"
         ],
         "recommends": [],
@@ -8155,7 +8235,7 @@
       "id": "59d0f0a089d84b427892",
       "name": "libtiff-doc",
       "version": "4.5.1+git230720",
-      "release": "4ubuntu2.5",
+      "release": "4ubuntu2.6",
       "architecture": "all",
       "summary": "TIFF manipulation and conversion documentation",
       "description": "TIFF manipulation and conversion documentation",
@@ -8709,7 +8789,7 @@
       "id": "59dfb4550d31535d58fb",
       "name": "linux-modules-nvidia-575-open-gcp",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+2",
+      "release": "1018.20~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-open for the gcp flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-open for the gcp flavour (dummy transitional package)",
@@ -9537,6 +9617,55 @@
       }
     },
     {
+      "id": "59f1718f3eca6adaf6ff",
+      "name": "linux-image-6.8.0-1011-vmware",
+      "version": "6.8.0",
+      "release": "1011.11",
+      "architecture": "amd64",
+      "summary": "Signed kernel image vmware",
+      "description": "Signed kernel image vmware",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-signed-vmware",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 15456256,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-6.8.0-1011-vmware"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo",
+          "initramfs-tools | linux-initramfs-tool"
+        ],
+        "suggests": [
+          "fdutils",
+          "linux-headers-6.8.0-1011-vmware",
+          "linux-modules-extra-6.8.0-1011-vmware",
+          "linux-vmware-tools"
+        ],
+        "provides": [
+          "fuse-module",
+          "ivtv-modules",
+          "kvm-api-4",
+          "linux-image",
+          "redhat-cluster-modules",
+          "spl-dkms",
+          "spl-modules",
+          "v4l2loopback-dkms",
+          "v4l2loopback-modules",
+          "virtualbox-guest-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-unsigned-6.8.0-1011-vmware"
+        ],
+        "replaces": []
+      }
+    },
+    {
       "id": "59f1b11f2a7a33d49e13",
       "name": "libghc-mwc-random-doc",
       "version": "0.15.0.2",
@@ -9785,14 +9914,14 @@
     {
       "id": "59f6a551d239ccaf619e",
       "name": "ca-certificates",
-      "version": "20260816ubuntu0.24.04.1",
+      "version": "20261130ubuntu0.24.04.1",
       "architecture": "all",
       "summary": "Common CA certificates",
       "description": "Common CA certificates",
       "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
       "category": "misc",
       "repository": "official",
-      "installedSize": 337920,
+      "installedSize": 321536,
       "dependencies": {
         "requires": [
           "debconf (>= 0.5) | debconf-2.0",

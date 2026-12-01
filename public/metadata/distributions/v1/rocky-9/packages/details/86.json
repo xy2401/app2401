@@ -1,154 +1,234 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "rocky-9",
   "shard": "86",
   "items": [
     {
-      "id": "8602dc029486b221a88d",
-      "name": "glibc-langpack-oc",
-      "epoch": "0",
-      "version": "2.34",
-      "release": "266.el9_8",
-      "architecture": "amd64",
-      "summary": "Locale data for Occitan",
-      "description": "The glibc-langpack-oc package includes the basic information required\nto support the Occitan language in your applications.",
-      "homepage": "http://www.gnu.org/software/glibc/",
-      "license": "LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception",
-      "sourcePackage": "glibc-2.34-266.el9_8.src.rpm",
-      "repository": "baseos",
-      "installedSize": 2912322,
-      "downloadSize": 461352,
-      "dependencies": {
-        "requires": [
-          "glibc = 2.34-266.el9_8",
-          "glibc-common = 2.34-266.el9_8"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "glibc-langpack = 2.34-266.el9_8",
-          "glibc-langpack-oc = 2.34-266.el9_8",
-          "glibc-langpack-oc(x86-64) = 2.34-266.el9_8"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "8604f9f936494d3dd20e",
-      "name": "qt5-srpm-macros",
-      "epoch": "0",
-      "version": "5.15.9",
-      "release": "1.el9",
+      "id": "86118211f8c2e7e7d319",
+      "name": "texlive-xltxtra",
+      "epoch": "9",
+      "version": "20200406",
+      "release": "26.el9_2",
       "architecture": "noarch",
-      "summary": "RPM macros for source Qt5 packages",
-      "description": "RPM macros for source Qt5 packages.",
-      "homepage": "https://getfedora.org/",
-      "license": "GPLv3",
-      "sourcePackage": "qt5-5.15.9-1.el9.src.rpm",
+      "summary": "\"Extras\" for LaTeX users of XeTeX",
+      "description": "The package loads the fixltx2e package from the LaTeX\ndistribution, and etex.sty from the e-TeX distribution. The\npackage then patches the \\- (discretionary hyphen command) to\nuse the current hyphen character (which may be different from\nthan the default, which is the character at the ASCII hyphen\nslot), and loads the realscripts to patch the \\textsuperscript\ncommand (from the LaTeX kernel) and the \\textsubscript command\n(from the fixltx2e package). The package is loaded by the\nfontspec package, so that it should not ordinarily be necessary\nto load it explicitly. The package relies on the metalogo\npackage for typesetting the XeTeX and XeLaTeX logos.",
+      "homepage": "http://tug.org/texlive/",
+      "license": "LPPL",
+      "sourcePackage": "texlive-20200406-26.el9_2.src.rpm",
       "repository": "appstream",
-      "installedSize": 492,
-      "downloadSize": 8077,
+      "installedSize": 109425,
+      "downloadSize": 111746,
       "dependencies": {
-        "requires": [],
+        "requires": [
+          "tex(fontspec.sty)",
+          "tex(ifluatex.sty)",
+          "tex(ifxetex.sty)",
+          "tex(metalogo.sty)",
+          "tex(realscripts.sty)",
+          "tex-kpathsea",
+          "texlive-base"
+        ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "qt5-srpm-macros = 5.15.9-1.el9"
+          "tex(xltxtra.sty) = 9:20200406-26.el9_2",
+          "tex-xltxtra = 9:20200406-26.el9_2",
+          "tex-xltxtra-doc = 9:20200406-26.el9_2",
+          "texlive-xltxtra = 9:20200406-26.el9_2",
+          "texlive-xltxtra-doc = 9:20200406-26.el9_2"
+        ],
+        "conflicts": [],
+        "replaces": [
+          "texlive-xltxtra-doc < 9:20200406"
+        ]
+      }
+    },
+    {
+      "id": "8615fb8e1f73c88c83bb",
+      "name": "texlive-pdfescape",
+      "epoch": "9",
+      "version": "20200406",
+      "release": "26.el9_2",
+      "architecture": "noarch",
+      "summary": "Implements pdfTeX's escape features using TeX or e-TeX",
+      "description": "This package implements pdfTeX's escape features\n(\\pdfescapehex, \\pdfunescapehex, \\pdfescapename,\n\\pdfescapestring) using TeX or e-TeX.",
+      "homepage": "http://tug.org/texlive/",
+      "license": "LPPL",
+      "sourcePackage": "texlive-20200406-26.el9_2.src.rpm",
+      "repository": "appstream",
+      "installedSize": 365871,
+      "downloadSize": 352146,
+      "dependencies": {
+        "requires": [
+          "texlive-base",
+          "texlive-kpathsea"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "tex(pdfescape.sty) = 20200406",
+          "texlive-pdfescape = 9:20200406-26.el9_2"
         ],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "860d5a7f3481644ad2f8",
-      "name": "geocode-glib",
+      "id": "861f88022495336314e6",
+      "name": "sg3_utils-libs",
       "epoch": "0",
-      "version": "3.26.2",
-      "release": "5.el9",
-      "architecture": "i686",
-      "summary": "Geocoding helper library",
-      "description": "geocode-glib is a convenience library for the geocoding (finding longitude,\nand latitude from an address) and reverse geocoding (finding an address from\ncoordinates). It uses Nominatim service to achieve that. It also caches\n(reverse-)geocoding requests for faster results and to avoid unnecessary server\nload.",
-      "homepage": "http://www.gnome.org/",
-      "license": "LGPLv2+",
-      "sourcePackage": "geocode-glib-3.26.2-5.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 243245,
-      "downloadSize": 75329,
+      "version": "1.47",
+      "release": "12.el9",
+      "architecture": "amd64",
+      "summary": "Shared library for sg3_utils",
+      "description": "This package contains the shared library for sg3_utils.",
+      "homepage": "https://sg.danny.cz/sg/sg3_utils.html",
+      "license": "GPLv2+ and BSD",
+      "sourcePackage": "sg3_utils-1.47-12.el9.src.rpm",
+      "repository": "baseos",
+      "installedSize": 287029,
+      "downloadSize": 103380,
       "dependencies": {
         "requires": [
-          "json-glib(x86-32) >= 0.99.2",
-          "libc.so.6(GLIBC_2.4)",
-          "libgcc_s.so.1",
-          "libgcc_s.so.1(GCC_3.0)",
-          "libgcc_s.so.1(GCC_3.3.1)",
-          "libgio-2.0.so.0",
-          "libglib-2.0.so.0",
-          "libgobject-2.0.so.0",
-          "libjson-glib-1.0.so.0",
-          "libjson-glib-1.0.so.0(libjson-glib-1.0.so.0)",
-          "libm.so.6",
-          "libm.so.6(GLIBC_2.0)",
-          "libm.so.6(GLIBC_2.1)",
-          "libsoup-2.4.so.1",
+          "libc.so.6(GLIBC_2.33)(64bit)",
           "rtld(GNU_HASH)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "geocode-glib = 3.26.2-5.el9",
-          "geocode-glib(x86-32) = 3.26.2-5.el9",
-          "libgeocode-glib.so.0"
+          "libsgutils2-1.47.so.2()(64bit)",
+          "sg3_utils-libs = 1.47-12.el9",
+          "sg3_utils-libs(x86-64) = 1.47-12.el9"
         ],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "8615a837940623e0881e",
-      "name": "libpinyin-data",
+      "id": "862b3500ba67746ae1d6",
+      "name": "pesign",
       "epoch": "0",
-      "version": "2.6.0",
-      "release": "4.el9",
-      "architecture": "i686",
-      "summary": "Data files for libpinyin",
-      "description": "The libpinyin-data package contains data files.",
-      "homepage": "https://github.com/libpinyin/libpinyin",
-      "license": "GPLv3+",
-      "sourcePackage": "libpinyin-2.6.0-4.el9.src.rpm",
+      "version": "115",
+      "release": "6.el9_1.rocky.2",
+      "architecture": "amd64",
+      "summary": "Signing utility for UEFI binaries",
+      "description": "This package contains the pesign utility for signing UEFI binaries as\nwell as other associated tools.",
+      "homepage": "https://github.com/rhboot/pesign",
+      "license": "GPL-2.0-only",
+      "sourcePackage": "pesign-115-6.el9_1.rocky.2.src.rpm",
       "repository": "appstream",
-      "installedSize": 51446292,
-      "downloadSize": 13347307,
+      "installedSize": 828382,
+      "downloadSize": 174654,
       "dependencies": {
         "requires": [
-          "libpinyin = 2.6.0-4.el9"
+          "/bin/sh",
+          "/usr/bin/bash",
+          "/usr/bin/python3",
+          "ld-linux-x86-64.so.2()(64bit)",
+          "ld-linux-x86-64.so.2(GLIBC_2.3)(64bit)",
+          "libc.so.6(GLIBC_2.34)(64bit)",
+          "libefivar.so.1()(64bit)",
+          "libefivar.so.1(libefivar.so.0)(64bit)",
+          "libnspr4.so()(64bit)",
+          "libnss3.so()(64bit)",
+          "libnss3.so(NSS_3.10)(64bit)",
+          "libnss3.so(NSS_3.11.7)(64bit)",
+          "libnss3.so(NSS_3.12)(64bit)",
+          "libnss3.so(NSS_3.2)(64bit)",
+          "libnss3.so(NSS_3.3)(64bit)",
+          "libnss3.so(NSS_3.4)(64bit)",
+          "libnss3.so(NSS_3.5)(64bit)",
+          "libnss3.so(NSS_3.6)(64bit)",
+          "libnss3.so(NSS_3.9)(64bit)",
+          "libnssutil3.so()(64bit)",
+          "libnssutil3.so(NSSUTIL_3.12)(64bit)",
+          "libpopt.so.0()(64bit)",
+          "libpopt.so.0(LIBPOPT_0)(64bit)",
+          "libsmime3.so()(64bit)",
+          "libsmime3.so(NSS_3.15)(64bit)",
+          "libsmime3.so(NSS_3.2)(64bit)",
+          "libsmime3.so(NSS_3.3)(64bit)",
+          "libsmime3.so(NSS_3.4)(64bit)",
+          "libuuid.so.1()(64bit)",
+          "libuuid.so.1(UUID_1.0)(64bit)",
+          "nspr",
+          "nss",
+          "nss-tools >= 3.53",
+          "nss-util",
+          "popt",
+          "rpm",
+          "rtld(GNU_HASH)",
+          "shadow-utils"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "libpinyin-data = 2.6.0-4.el9",
-          "libpinyin-data(x86-32) = 2.6.0-4.el9"
+          "config(pesign) = 115-6.el9_1.rocky.2",
+          "pesign = 115-6.el9_1.rocky.2",
+          "pesign(x86-64) = 115-6.el9_1.rocky.2"
         ],
         "conflicts": [],
-        "replaces": []
+        "replaces": [
+          "pesign-rh-test-certs <= 0.111-7"
+        ]
       }
     },
     {
-      "id": "8617c4ade5d4bb9d3699",
-      "name": "lohit-bengali-fonts",
+      "id": "862d81e5f1c0f43b0c80",
+      "name": "python3-rtslib",
       "epoch": "0",
-      "version": "2.91.5",
-      "release": "13.el9.0.1",
+      "version": "2.1.76",
+      "release": "1.el9",
       "architecture": "noarch",
-      "summary": "Free Bengali script font",
-      "description": "This package provides a free Bengali TrueType/OpenType font.",
+      "summary": "API for Linux kernel LIO SCSI target",
+      "description": "API for generic Linux SCSI kernel target.",
+      "homepage": "https://github.com/open-iscsi/rtslib-fb",
+      "license": "ASL 2.0",
+      "sourcePackage": "python-rtslib-2.1.76-1.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 693741,
+      "downloadSize": 91381,
+      "dependencies": {
+        "requires": [
+          "python(abi) = 3.9",
+          "python3-kmod",
+          "python3-pyudev",
+          "python3-six",
+          "python3.9dist(pyudev) >= 0.16.1",
+          "python3.9dist(six)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "python-rtslib = 2.1.76-1.el9",
+          "python3-rtslib = 2.1.76-1.el9",
+          "python3.9-rtslib = 2.1.76-1.el9",
+          "python3.9dist(rtslib-fb) = 2.1.76",
+          "python3dist(rtslib-fb) = 2.1.76"
+        ],
+        "conflicts": [],
+        "replaces": [
+          "python-rtslib-doc < 2.1.76-1.el9",
+          "python39-rtslib < 2.1.76-1.el9"
+        ]
+      }
+    },
+    {
+      "id": "863092d13f84e238ccbb",
+      "name": "lohit-devanagari-fonts",
+      "epoch": "0",
+      "version": "2.95.4",
+      "release": "14.el9",
+      "architecture": "noarch",
+      "summary": "Free Devanagari Script Font",
+      "description": "This package provides a free Devanagari Script TrueType/OpenType font.",
       "homepage": "https://pagure.io/lohit",
       "license": "OFL",
-      "sourcePackage": "lohit-bengali-fonts-2.91.5-13.el9.0.1.src.rpm",
+      "sourcePackage": "lohit-devanagari-fonts-2.95.4-14.el9.src.rpm",
       "repository": "appstream",
-      "installedSize": 145643,
-      "downloadSize": 77137,
+      "installedSize": 183510,
+      "downloadSize": 91883,
       "dependencies": {
         "requires": [
           "fontpackages-filesystem"
@@ -156,225 +236,102 @@
         "recommends": [],
         "suggests": [],
         "provides": [
-          "config(lohit-bengali-fonts) = 2.91.5-13.el9.0.1",
-          "font(lohitbengali)",
-          "lohit-bengali-fonts = 2.91.5-13.el9.0.1",
+          "config(lohit-devanagari-fonts) = 2.95.4-14.el9",
+          "font(lohitdevanagari)",
+          "lohit-devanagari-fonts = 2.95.4-14.el9",
           "metainfo()",
-          "metainfo(io.pagure.lohit.bengali.font.metainfo.xml)"
+          "metainfo(io.pagure.lohit.devanagari.font.metainfo.xml)"
         ],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "861dbd62452651c360bc",
-      "name": "libreport-plugin-bugzilla",
+      "id": "86354551105ab49254ae",
+      "name": "ibus-libs",
       "epoch": "0",
-      "version": "2.15.2",
-      "release": "6.el9.rocky.0.2",
+      "version": "1.5.25",
+      "release": "6.el9",
       "architecture": "amd64",
-      "summary": "libreport's bugzilla plugin",
-      "description": "Plugin to report bugs into the bugzilla.",
-      "homepage": "https://abrt.readthedocs.org/",
-      "license": "GPLv2+",
-      "sourcePackage": "libreport-2.15.2-6.el9.rocky.0.2.src.rpm",
+      "summary": "IBus libraries",
+      "description": "This package contains the libraries for IBus",
+      "homepage": "https://github.com/ibus/ibus/wiki",
+      "license": "LGPLv2+",
+      "sourcePackage": "ibus-1.5.25-6.el9.src.rpm",
       "repository": "appstream",
-      "installedSize": 174679,
-      "downloadSize": 65143,
+      "installedSize": 848358,
+      "downloadSize": 260913,
       "dependencies": {
         "requires": [
-          "libc.so.6(GLIBC_2.34)(64bit)",
-          "libgcc_s.so.1()(64bit)",
-          "libgcc_s.so.1(GCC_3.0)(64bit)",
-          "libgcc_s.so.1(GCC_3.3.1)(64bit)",
+          "dbus >= 1.2.4",
+          "glib2 >= 2.68",
+          "gobject-introspection",
+          "libc.so.6(GLIBC_2.33)(64bit)",
+          "libgio-2.0.so.0()(64bit)",
           "libglib-2.0.so.0()(64bit)",
-          "libreport = 2.15.2-6.el9.rocky.0.2",
-          "libreport-web = 2.15.2-6.el9.rocky.0.2",
-          "libreport-web.so.2()(64bit)",
-          "libreport-web.so.2(LIBREPORT_WEB_2.13.1)(64bit)",
-          "libreport.so.2()(64bit)",
-          "libreport.so.2(LIBREPORT_2.13.1)(64bit)",
-          "libxmlrpc.so.3()(64bit)",
-          "libxmlrpc_client.so.3()(64bit)",
-          "libxmlrpc_util.so.4()(64bit)",
+          "libgobject-2.0.so.0()(64bit)",
           "rtld(GNU_HASH)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "config(libreport-plugin-bugzilla) = 2.15.2-6.el9.rocky.0.2",
-          "libreport-plugin-bugzilla = 2.15.2-6.el9.rocky.0.2",
-          "libreport-plugin-bugzilla(x86-64) = 2.15.2-6.el9.rocky.0.2"
+          "ibus-libs = 1.5.25-6.el9",
+          "ibus-libs(x86-64) = 1.5.25-6.el9",
+          "libibus-1.0.so.5()(64bit)"
         ],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "861e6fe5f6c6cc096792",
-      "name": "python3-setuptools-wheel",
+      "id": "863704c63afc1b2d8701",
+      "name": "usbguard-selinux",
       "epoch": "0",
-      "version": "53.0.0",
-      "release": "15.el9",
-      "architecture": "noarch",
-      "summary": "The setuptools wheel",
-      "description": "A Python wheel of setuptools to use with venv.",
-      "homepage": "https://pypi.python.org/pypi/setuptools",
-      "license": "MIT and (BSD or ASL 2.0)",
-      "sourcePackage": "python-setuptools-53.0.0-15.el9.src.rpm",
-      "repository": "baseos",
-      "installedSize": 562657,
-      "downloadSize": 478127,
-      "dependencies": {
-        "requires": [],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "bundled(python3dist(appdirs)) = 1.4.3",
-          "bundled(python3dist(ordered-set)) = 3.1.1",
-          "bundled(python3dist(packaging)) = 20.4",
-          "bundled(python3dist(pyparsing)) = 2.2.1",
-          "python-setuptools-wheel = 53.0.0-15.el9",
-          "python3-setuptools-wheel = 53.0.0-15.el9",
-          "python3.9-setuptools-wheel = 53.0.0-15.el9"
-        ],
-        "conflicts": [
-          "python3-libs < 3.9.9-2"
-        ],
-        "replaces": [
-          "python-setuptools-wheel < 53.0.0-15.el9",
-          "python39-setuptools-wheel < 53.0.0-15.el9"
-        ]
-      }
-    },
-    {
-      "id": "86260c9e0780cdb3b23c",
-      "name": "gcc-toolset-14-dwz",
-      "epoch": "0",
-      "version": "0.14",
-      "release": "1.el9",
-      "architecture": "amd64",
-      "summary": "DWARF optimization and duplicate removal tool",
-      "description": "The dwz package contains a program that attempts to optimize DWARF\ndebugging information contained in ELF shared libraries and ELF executables\nfor size, by replacing DWARF information representation with equivalent\nsmaller representation where possible and by reducing the amount of\nduplication using techniques from DWARF standard appendix E - creating\nDW_TAG_partial_unit compilation units (CUs) for duplicated information\nand using DW_TAG_imported_unit to import it into each CU that needs it.",
-      "homepage": "(none)",
-      "license": "GPLv2+ and GPLv3+",
-      "sourcePackage": "gcc-toolset-14-dwz-0.14-1.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 280601,
-      "downloadSize": 130107,
-      "dependencies": {
-        "requires": [
-          "gcc-toolset-14-runtime",
-          "libc.so.6(GLIBC_2.34)(64bit)",
-          "libelf.so.1()(64bit)",
-          "libelf.so.1(ELFUTILS_1.0)(64bit)",
-          "rtld(GNU_HASH)"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "gcc-toolset-14-dwz = 0.14-1.el9",
-          "gcc-toolset-14-dwz(x86-64) = 0.14-1.el9",
-          "scl-package(gcc-toolset-14)"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "8637cbda5a890dca7b93",
-      "name": "glibc-utils",
-      "epoch": "0",
-      "version": "2.34",
-      "release": "266.el9_8",
-      "architecture": "amd64",
-      "summary": "Development utilities from GNU C library",
-      "description": "The glibc-utils package contains memusage, a memory usage profiler,\nmtrace, a memory leak tracer and xtrace, a function call tracer\nwhich can be helpful during program debugging.\n\nIf unsure if you need this, don't install this package.",
-      "homepage": "http://www.gnu.org/software/glibc/",
-      "license": "LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception",
-      "sourcePackage": "glibc-2.34-266.el9_8.src.rpm",
-      "repository": "appstream",
-      "installedSize": 58963,
-      "downloadSize": 45551,
-      "dependencies": {
-        "requires": [
-          "/usr/bin/bash",
-          "/usr/bin/perl",
-          "glibc = 2.34-266.el9_8",
-          "libc.so.6(GLIBC_2.34)(64bit)",
-          "libgd.so.3()(64bit)",
-          "libm.so.6()(64bit)",
-          "libpng16.so.16()(64bit)",
-          "libz.so.1()(64bit)"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "glibc-utils = 2.34-266.el9_8",
-          "glibc-utils(x86-64) = 2.34-266.el9_8"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "863a9e1302148e014c60",
-      "name": "python3-ethtool",
-      "epoch": "0",
-      "version": "0.15",
+      "version": "1.1.4",
       "release": "2.el9",
-      "architecture": "amd64",
-      "summary": "Python module to interface with ethtool",
-      "description": "Python 3 bindings for the ethtool kernel interface, that allows querying and\nchanging of Ethernet card settings, such as speed, port, auto-negotiation, and\nPCI locations.",
-      "homepage": "https://github.com/fedora-python/python-ethtool",
-      "license": "GPLv2",
-      "sourcePackage": "python-ethtool-0.15-2.el9.src.rpm",
-      "repository": "baseos",
-      "installedSize": 96668,
-      "downloadSize": 40808,
+      "architecture": "noarch",
+      "summary": "USBGuard selinux",
+      "description": "The usbguard-selinux package contains selinux policy for the USBGuard\ndaemon.",
+      "homepage": "https://usbguard.github.io/",
+      "license": "GPLv2+",
+      "sourcePackage": "usbguard-1.1.4-2.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 13626,
+      "downloadSize": 22390,
       "dependencies": {
         "requires": [
-          "/usr/bin/python3",
-          "libc.so.6(GLIBC_2.28)(64bit)",
-          "libnl-3.so.200()(64bit)",
-          "libnl-3.so.200(libnl_3)(64bit)",
-          "libnl-route-3.so.200()(64bit)",
-          "libnl-route-3.so.200(libnl_3)(64bit)",
-          "python(abi) = 3.9",
-          "rtld(GNU_HASH)"
+          "/bin/sh",
+          "libselinux-utils",
+          "policycoreutils",
+          "policycoreutils-python-utils",
+          "selinux-policy >= 38.1.70-1.el9",
+          "selinux-policy-base >= 38.1.70-1.el9",
+          "selinux-policy-targeted"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "python-ethtool = 0.15-2.el9",
-          "python3-ethtool = 0.15-2.el9",
-          "python3-ethtool(x86-64) = 0.15-2.el9",
-          "python3.9-ethtool = 0.15-2.el9",
-          "python3.9dist(ethtool) = 0.15",
-          "python3dist(ethtool) = 0.15"
+          "usbguard-selinux = 1.1.4-2.el9"
         ],
         "conflicts": [],
-        "replaces": [
-          "python-ethtool < 0.15-2.el9",
-          "python39-ethtool < 0.15-2.el9"
-        ]
+        "replaces": []
       }
     },
     {
-      "id": "8645f8ca87f1dca3be5b",
-      "name": "libmpeg2",
+      "id": "86372cf286de91b54833",
+      "name": "libexttextcat",
       "epoch": "0",
-      "version": "0.5.1",
-      "release": "24.el9.0.1",
+      "version": "3.4.5",
+      "release": "12.el9",
       "architecture": "i686",
-      "summary": "MPEG-2 decoder libraries",
-      "description": "libmpeg2 is a free library for decoding mpeg-2 and mpeg-1 video\nstreams. It is released under the terms of the GPL license.",
-      "homepage": "http://libmpeg2.sourceforge.net",
-      "license": "GPLv2+",
-      "sourcePackage": "libmpeg2-0.5.1-24.el9.0.1.src.rpm",
+      "summary": "Text categorization library",
+      "description": "libexttextcat is an N-Gram-Based Text Categorization library primarily\nintended for language guessing.",
+      "homepage": "https://wiki.documentfoundation.org/Libexttextcat",
+      "license": "BSD",
+      "sourcePackage": "libexttextcat-3.4.5-12.el9.src.rpm",
       "repository": "appstream",
-      "installedSize": 185129,
-      "downloadSize": 76961,
+      "installedSize": 435358,
+      "downloadSize": 214451,
       "dependencies": {
         "requires": [
           "libc.so.6(GLIBC_2.4)",
@@ -383,658 +340,96 @@
         "recommends": [],
         "suggests": [],
         "provides": [
-          "libmpeg2 = 0.5.1-24.el9.0.1",
-          "libmpeg2(x86-32) = 0.5.1-24.el9.0.1",
-          "libmpeg2.so.0",
-          "libmpeg2convert.so.0"
+          "libexttextcat = 3.4.5-12.el9",
+          "libexttextcat(x86-32) = 3.4.5-12.el9",
+          "libexttextcat-2.0.so.0"
         ],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "864f34fe1902b24cf377",
-      "name": "isns-utils",
+      "id": "864221c1213fd65f50c7",
+      "name": "python3-tkinter",
       "epoch": "0",
-      "version": "0.101",
-      "release": "4.el9",
+      "version": "3.9.25",
+      "release": "16.el9_9",
       "architecture": "amd64",
-      "summary": "The iSNS daemon and utility programs",
-      "description": "The iSNS package contains the daemon and tools to setup a iSNS server,\nand iSNS client tools. The Internet Storage Name Service (iSNS) protocol\nallows automated discovery, management and configuration of iSCSI and\nFibre Channel devices (using iFCP gateways) on a TCP/IP network.",
-      "homepage": "https://github.com/open-iscsi/open-isns",
-      "license": "LGPLv2+",
-      "sourcePackage": "isns-utils-0.101-4.el9.src.rpm",
-      "repository": "baseos",
-      "installedSize": 153655,
-      "downloadSize": 66381,
-      "dependencies": {
-        "requires": [
-          "/bin/sh",
-          "libc.so.6(GLIBC_2.34)(64bit)",
-          "libisns.so.0()(64bit)",
-          "libisns.so.0(LIBISNS_0.96)(64bit)",
-          "libisns.so.0(LIBISNS_PRIVATE)(64bit)",
-          "rtld(GNU_HASH)",
-          "systemd-units"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "config(isns-utils) = 0.101-4.el9",
-          "isns-utils = 0.101-4.el9",
-          "isns-utils(x86-64) = 0.101-4.el9"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "8656f59e83dac0eb6c17",
-      "name": "qt5-qtmultimedia-doc",
-      "epoch": "0",
-      "version": "5.15.9",
-      "release": "1.el9",
-      "architecture": "noarch",
-      "summary": "Documentation for qtmultimedia",
-      "description": "Documentation for qtmultimedia.",
-      "homepage": "http://qt-project.org/",
-      "license": "GFDL",
-      "sourcePackage": "qt5-doc-5.15.9-1.el9.src.rpm",
+      "summary": "A GUI toolkit for Python",
+      "description": "The Tkinter (Tk interface) library is a graphical user interface toolkit for\nthe Python programming language.",
+      "homepage": "https://www.python.org/",
+      "license": "Python",
+      "sourcePackage": "python3.9-3.9.25-16.el9_9.src.rpm",
       "repository": "appstream",
-      "installedSize": 14943171,
-      "downloadSize": 2765824,
-      "dependencies": {
-        "requires": [],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "qt5-qtmultimedia-doc = 5.15.9-1.el9"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "865bc1dea1052962008a",
-      "name": "libreoffice-emailmerge",
-      "epoch": "1",
-      "version": "7.1.8.1",
-      "release": "15.el9_5",
-      "architecture": "amd64",
-      "summary": "Email mail-merge component for LibreOffice",
-      "description": "Enables the LibreOffice writer module to mail-merge to email.",
-      "homepage": "http://www.libreoffice.org/",
-      "license": "(MPLv1.1 or LGPLv3+) and LGPLv3 and LGPLv2+ and BSD and (MPLv1.1 or GPLv2 or LGPLv2 or Netscape) and Public Domain and ASL 2.0 and MPLv2.0 and CC0",
-      "sourcePackage": "libreoffice-7.1.8.1-15.el9_5.src.rpm",
-      "repository": "appstream",
-      "installedSize": 25637,
-      "downloadSize": 14299,
+      "installedSize": 1726662,
+      "downloadSize": 314273,
       "dependencies": {
         "requires": [
-          "libreoffice-pyuno(x86-64) = 1:7.1.8.1-15.el9_5",
-          "libreoffice-writer(x86-64) = 1:7.1.8.1-15.el9_5"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "libreoffice-emailmerge = 1:7.1.8.1-15.el9_5",
-          "libreoffice-emailmerge(x86-64) = 1:7.1.8.1-15.el9_5"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "865e19094d256b988427",
-      "name": "glibc-langpack-mni",
-      "epoch": "0",
-      "version": "2.34",
-      "release": "266.el9_8",
-      "architecture": "amd64",
-      "summary": "Locale data for Manipuri",
-      "description": "The glibc-langpack-mni package includes the basic information required\nto support the Manipuri language in your applications.",
-      "homepage": "http://www.gnu.org/software/glibc/",
-      "license": "LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception",
-      "sourcePackage": "glibc-2.34-266.el9_8.src.rpm",
-      "repository": "baseos",
-      "installedSize": 2940967,
-      "downloadSize": 494843,
-      "dependencies": {
-        "requires": [
-          "glibc = 2.34-266.el9_8",
-          "glibc-common = 2.34-266.el9_8"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "glibc-langpack = 2.34-266.el9_8",
-          "glibc-langpack-mni = 2.34-266.el9_8",
-          "glibc-langpack-mni(x86-64) = 2.34-266.el9_8"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86635ce68e57b3bb9e52",
-      "name": "openslp",
-      "epoch": "0",
-      "version": "2.0.0",
-      "release": "30.el9",
-      "architecture": "i686",
-      "summary": "Open implementation of Service Location Protocol V2",
-      "description": "Service Location Protocol is an IETF standards track protocol that\nprovides a framework to allow networking applications to discover the\nexistence, location, and configuration of networked services in\nenterprise networks.\n\nOpenSLP is an open source implementation of the SLPv2 protocol as defined\nby RFC 2608 and RFC 2614.",
-      "homepage": "http://sourceforge.net/projects/openslp/",
-      "license": "BSD",
-      "sourcePackage": "openslp-2.0.0-30.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 178977,
-      "downloadSize": 78831,
-      "dependencies": {
-        "requires": [
-          "libc.so.6(GLIBC_2.34)",
-          "libm.so.6",
-          "libresolv.so.2",
+          "libc.so.6(GLIBC_2.4)(64bit)",
+          "libtcl8.6.so()(64bit)",
+          "libtk8.6.so()(64bit)",
+          "python3 = 3.9.25-16.el9_9",
           "rtld(GNU_HASH)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "config(openslp) = 2.0.0-30.el9",
-          "libslp.so.1",
-          "openslp = 2.0.0-30.el9",
-          "openslp(x86-32) = 2.0.0-30.el9"
+          "python-tkinter = 3.9.25-16.el9_9",
+          "python3-tkinter = 3.9.25-16.el9_9",
+          "python3-tkinter(x86-64) = 3.9.25-16.el9_9",
+          "python3.9-tkinter = 3.9.25-16.el9_9"
         ],
         "conflicts": [],
-        "replaces": []
+        "replaces": [
+          "python39-tkinter < 3.9.25-16.el9_9"
+        ]
       }
     },
     {
-      "id": "866dd318c2ae64cca1c2",
-      "name": "glibc-langpack-af",
+      "id": "864a80523ae0f6f1fb4a",
+      "name": "langpacks-ms",
       "epoch": "0",
-      "version": "2.34",
-      "release": "266.el9_8",
-      "architecture": "amd64",
-      "summary": "Locale data for Afrikaans",
-      "description": "The glibc-langpack-af package includes the basic information required\nto support the Afrikaans language in your applications.",
-      "homepage": "http://www.gnu.org/software/glibc/",
-      "license": "LGPL-2.1-or-later AND SunPro AND LGPL-2.1-or-later WITH GCC-exception-2.0 AND BSD-3-Clause AND GPL-2.0-or-later AND LGPL-2.1-or-later WITH GNU-compiler-exception AND GPL-2.0-only AND ISC AND LicenseRef-Fedora-Public-Domain AND HPND AND CMU-Mach AND LGPL-2.0-or-later AND Unicode-3.0 AND GFDL-1.1-or-later AND GPL-1.0-or-later AND FSFUL AND MIT AND Inner-Net-2.0 AND X11 AND GPL-2.0-or-later WITH GCC-exception-2.0 AND GFDL-1.3-only AND GFDL-1.1-only AND GPL-3.0-or-later AND GPL-3.0-or-later WITH Autoconf-exception-generic-3.0 AND GPL-3.0-or-later WITH Texinfo-exception",
-      "sourcePackage": "glibc-2.34-266.el9_8.src.rpm",
-      "repository": "baseos",
-      "installedSize": 2912004,
-      "downloadSize": 492694,
-      "dependencies": {
-        "requires": [
-          "glibc = 2.34-266.el9_8",
-          "glibc-common = 2.34-266.el9_8"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "glibc-langpack = 2.34-266.el9_8",
-          "glibc-langpack-af = 2.34-266.el9_8",
-          "glibc-langpack-af(x86-64) = 2.34-266.el9_8"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "8674cbbd53eb831aa342",
-      "name": "libreport-filesystem",
-      "epoch": "0",
-      "version": "2.15.2",
-      "release": "6.el9.rocky.0.2",
+      "version": "3.0",
+      "release": "16.el9",
       "architecture": "noarch",
-      "summary": "Filesystem layout for libreport",
-      "description": "Filesystem layout for libreport",
-      "homepage": "https://abrt.readthedocs.org/",
+      "summary": "Malay langpacks meta-package",
+      "description": "This package provides Malay langpacks meta-package.",
+      "homepage": "(none)",
       "license": "GPLv2+",
-      "sourcePackage": "libreport-2.15.2-6.el9.rocky.0.2.src.rpm",
-      "repository": "baseos",
-      "installedSize": 0,
-      "downloadSize": 11036,
-      "dependencies": {
-        "requires": [],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "libreport-filesystem = 2.15.2-6.el9.rocky.0.2"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "8674e852ef4fc9f28c92",
-      "name": "libreoffice-xsltfilter",
-      "epoch": "1",
-      "version": "7.1.8.1",
-      "release": "15.el9_5",
-      "architecture": "amd64",
-      "summary": "Optional xsltfilter module for LibreOffice",
-      "description": "The xsltfilter module for LibreOffice, provides additional docbook and\nxhtml export transforms. Install this to enable docbook export.",
-      "homepage": "http://www.libreoffice.org/",
-      "license": "(MPLv1.1 or LGPLv3+) and LGPLv3 and LGPLv2+ and BSD and (MPLv1.1 or GPLv2 or LGPLv2 or Netscape) and Public Domain and ASL 2.0 and MPLv2.0 and CC0",
-      "sourcePackage": "libreoffice-7.1.8.1-15.el9_5.src.rpm",
+      "sourcePackage": "langpacks-3.0-16.el9.src.rpm",
       "repository": "appstream",
-      "installedSize": 4497482,
-      "downloadSize": 305136,
+      "installedSize": 396,
+      "downloadSize": 9667,
       "dependencies": {
         "requires": [
-          "libreoffice-core(x86-64) = 1:7.1.8.1-15.el9_5"
+          "langpacks-core-ms"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "application()",
-          "application(libreoffice-xsltfilter.desktop)",
-          "libreoffice-xsltfilter = 1:7.1.8.1-15.el9_5",
-          "libreoffice-xsltfilter(x86-64) = 1:7.1.8.1-15.el9_5",
-          "mimehandler(application/vnd.oasis.opendocument.graphics-flat-xml)",
-          "mimehandler(application/vnd.oasis.opendocument.presentation-flat-xml)",
-          "mimehandler(application/vnd.oasis.opendocument.spreadsheet-flat-xml)",
-          "mimehandler(application/vnd.oasis.opendocument.text-flat-xml)"
+          "langpacks-ms = 3.0-16.el9",
+          "metainfo()",
+          "metainfo(org.fedoraproject.LangPack-ms.metainfo.xml)"
         ],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "8683d53c6aa8fd2319d0",
-      "name": "perl-NTLM",
+      "id": "8663fe72ab0c0018f8a5",
+      "name": "hunspell-lb",
       "epoch": "0",
-      "version": "1.09",
-      "release": "30.el9.0.1",
+      "version": "0.20121128",
+      "release": "17.el9.0.1",
       "architecture": "noarch",
-      "summary": "NTLM Perl module",
-      "description": "This module provides methods to use NTLM authentication.  It can be used\nas an authenticate method with the Mail::IMAPClient module to perform\nthe challenge/response mechanism for NTLM connections or it can be used\non its own for NTLM authentication with other protocols (eg. HTTP).",
-      "homepage": "https://metacpan.org/release/NTLM",
-      "license": "GPL+ or Artistic",
-      "sourcePackage": "perl-NTLM-1.09-30.el9.0.1.src.rpm",
+      "summary": "Luxembourgish hunspell dictionaries",
+      "description": "Luxembourgish hunspell dictionaries.",
+      "homepage": "http://spellchecker.lu",
+      "license": "EUPL 1.1",
+      "sourcePackage": "hunspell-lb-0.20121128-17.el9.0.1.src.rpm",
       "repository": "appstream",
-      "installedSize": 32180,
-      "downloadSize": 22470,
-      "dependencies": {
-        "requires": [
-          "perl(:MODULE_COMPAT_5.32.1)",
-          "perl(Authen::NTLM::DES)",
-          "perl(Authen::NTLM::MD4)",
-          "perl(Digest::HMAC_MD5)",
-          "perl(Exporter)",
-          "perl(MIME::Base64)",
-          "perl(constant)",
-          "perl(strict)",
-          "perl(vars)"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "perl(Authen::NTLM) = 1.09",
-          "perl(Authen::NTLM::DES) = 1.02",
-          "perl(Authen::NTLM::MD4) = 1.02",
-          "perl-NTLM = 1.09-30.el9.0.1"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "868b52019bbac88f1e24",
-      "name": "jakarta-activation",
-      "epoch": "0",
-      "version": "1.2.2",
-      "release": "8.el9",
-      "architecture": "noarch",
-      "summary": "Jakarta Activation Specification and Implementation",
-      "description": "Jakarta Activation lets you take advantage of standard services to:\ndetermine the type of an arbitrary piece of data; encapsulate access to\nit; discover the operations available on it; and instantiate the\nappropriate bean to perform the operation(s).",
-      "homepage": "https://eclipse-ee4j.github.io/jaf/",
-      "license": "BSD",
-      "sourcePackage": "jakarta-activation-1.2.2-8.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 140104,
-      "downloadSize": 79115,
-      "dependencies": {
-        "requires": [
-          "javapackages-filesystem"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "jakarta-activation = 1.2.2-8.el9",
-          "mvn(com.sun.activation:all:pom:) = 1.2.2",
-          "mvn(com.sun.activation:jakarta.activation) = 1.2.2",
-          "mvn(com.sun.activation:jakarta.activation:pom:) = 1.2.2",
-          "mvn(jakarta.activation:jakarta.activation-api) = 1.2.2",
-          "mvn(jakarta.activation:jakarta.activation-api:pom:) = 1.2.2",
-          "osgi(com.sun.activation.jakarta.activation) = 1.2.2",
-          "osgi(jakarta.activation-api) = 1.2.2"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86925341b392a760d950",
-      "name": "slang",
-      "epoch": "0",
-      "version": "2.3.2",
-      "release": "11.el9",
-      "architecture": "amd64",
-      "summary": "Shared library for the S-Lang extension language",
-      "description": "S-Lang is an interpreted language and a programming library.  The\nS-Lang language was designed so that it can be easily embedded into\na program to provide the program with a powerful extension language.\nThe S-Lang library, provided in this package, provides the S-Lang\nextension language.  S-Lang's syntax resembles C, which makes it easy\nto recode S-Lang procedures in C if you need to.",
-      "homepage": "https://www.jedsoft.org/slang/",
-      "license": "GPLv2+",
-      "sourcePackage": "slang-2.3.2-11.el9.src.rpm",
-      "repository": "baseos",
-      "installedSize": 1326178,
-      "downloadSize": 382399,
-      "dependencies": {
-        "requires": [
-          "libc.so.6(GLIBC_2.34)(64bit)",
-          "libm.so.6()(64bit)",
-          "libm.so.6(GLIBC_2.2.5)(64bit)",
-          "libm.so.6(GLIBC_2.29)(64bit)",
-          "rtld(GNU_HASH)"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "libslang.so.2()(64bit)",
-          "libslang.so.2(SLANG2)(64bit)",
-          "libslang.so.2(SLANG2.1.0)(64bit)",
-          "libslang.so.2(SLANG2.1.1)(64bit)",
-          "libslang.so.2(SLANG2.2.0)(64bit)",
-          "libslang.so.2(SLANG2.2.1)(64bit)",
-          "libslang.so.2(SLANG2.2.3)(64bit)",
-          "libslang.so.2(SLANG2.3.0)(64bit)",
-          "slang = 2.3.2-11.el9",
-          "slang(x86-64) = 2.3.2-11.el9"
-        ],
-        "conflicts": [],
-        "replaces": [
-          "slang-static < 2.3.1a-3"
-        ]
-      }
-    },
-    {
-      "id": "86934d138cfabd2b0a73",
-      "name": "fence-agents-nutanix-ahv",
-      "epoch": "0",
-      "version": "4.10.0",
-      "release": "110.el9",
-      "architecture": "noarch",
-      "summary": "Fence agent for Nutanix AHV",
-      "description": "Fence agent for Nutanix AHV clusters.",
-      "homepage": "https://github.com/ClusterLabs/fence-agents",
-      "license": "GPL-2.0-or-later AND LGPL-2.0-or-later",
-      "sourcePackage": "fence-agents-4.10.0-110.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 21753,
-      "downloadSize": 18548,
-      "dependencies": {
-        "requires": [
-          "/usr/bin/python3",
-          "fence-agents-common = 4.10.0-110.el9",
-          "python3-requests"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "fence-agents-nutanix-ahv = 4.10.0-110.el9"
-        ],
-        "conflicts": [],
-        "replaces": [
-          "fence-agents < 3.1.13"
-        ]
-      }
-    },
-    {
-      "id": "86a561cf0bc7c55ad87e",
-      "name": "webkit2gtk3-devel",
-      "epoch": "0",
-      "version": "2.52.3",
-      "release": "1.el9_8",
-      "architecture": "amd64",
-      "summary": "Development files for webkit2gtk3",
-      "description": "The webkit2gtk3-devel package contains libraries, build data, and header\nfiles for developing applications that use webkit2gtk3.",
-      "homepage": "https://www.webkitgtk.org/",
-      "license": "LGPLv2",
-      "sourcePackage": "webkit2gtk3-2.52.3-1.el9_8.src.rpm",
-      "repository": "appstream",
-      "installedSize": 5405265,
-      "downloadSize": 332275,
-      "dependencies": {
-        "requires": [
-          "/usr/bin/pkg-config",
-          "libc.so.6(GLIBC_2.34)(64bit)",
-          "libcairo.so.2()(64bit)",
-          "libgdk-3.so.0()(64bit)",
-          "libgio-2.0.so.0()(64bit)",
-          "libglib-2.0.so.0()(64bit)",
-          "libgobject-2.0.so.0()(64bit)",
-          "libgstreamer-1.0.so.0()(64bit)",
-          "libgtk-3.so.0()(64bit)",
-          "libjavascriptcoregtk-4.0.so.18()(64bit)",
-          "libsoup-2.4.so.1()(64bit)",
-          "libwebkit2gtk-4.0.so.37()(64bit)",
-          "pkgconfig(glib-2.0)",
-          "pkgconfig(gtk+-3.0)",
-          "pkgconfig(javascriptcoregtk-4.0)",
-          "pkgconfig(libsoup-2.4)",
-          "rtld(GNU_HASH)",
-          "webkit2gtk3(x86-64) = 2.52.3-1.el9_8",
-          "webkit2gtk3-jsc(x86-64) = 2.52.3-1.el9_8",
-          "webkit2gtk3-jsc-devel(x86-64) = 2.52.3-1.el9_8"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "pkgconfig(webkit2gtk-4.0) = 2.52.3",
-          "pkgconfig(webkit2gtk-web-extension-4.0) = 2.52.3",
-          "webkit2gtk3-devel = 2.52.3-1.el9_8",
-          "webkit2gtk3-devel(x86-64) = 2.52.3-1.el9_8",
-          "webkitgtk4-devel = 2.52.3-1.el9_8"
-        ],
-        "conflicts": [],
-        "replaces": [
-          "webkitgtk4-devel < 2.52.3-1.el9_8"
-        ]
-      }
-    },
-    {
-      "id": "86a7526bbe854420ab18",
-      "name": "info",
-      "epoch": "0",
-      "version": "6.7",
-      "release": "15.el9",
-      "architecture": "amd64",
-      "summary": "A stand-alone TTY-based reader for GNU texinfo documentation",
-      "description": "The GNU project uses the texinfo file format for much of its\ndocumentation. The info package provides a standalone TTY-based\nbrowser program for viewing texinfo files.",
-      "homepage": "http://www.gnu.org/software/texinfo/",
-      "license": "GPLv3+",
-      "sourcePackage": "texinfo-6.7-15.el9.src.rpm",
-      "repository": "baseos",
-      "installedSize": 508027,
-      "downloadSize": 229049,
-      "dependencies": {
-        "requires": [
-          "/bin/sh",
-          "/usr/bin/sh",
-          "libc.so.6(GLIBC_2.34)(64bit)",
-          "libtinfo.so.6()(64bit)",
-          "libz.so.1()(64bit)",
-          "rtld(GNU_HASH)"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "info = 6.7-15.el9",
-          "info(x86-64) = 6.7-15.el9"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86b229b6f663c847cae5",
-      "name": "python3.14-PyMySQL",
-      "epoch": "0",
-      "version": "1.1.2",
-      "release": "1.el9",
-      "architecture": "noarch",
-      "summary": "Pure-Python MySQL client library",
-      "description": "This package contains a pure-Python MySQL client library. The goal of PyMySQL is\nto be a drop-in replacement for MySQLdb and work on CPython, PyPy, IronPython\nand Jython.",
-      "homepage": "https://pypi.org/project/pymysql/",
-      "license": "MIT",
-      "sourcePackage": "python3.14-PyMySQL-1.1.2-1.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 414626,
-      "downloadSize": 110521,
-      "dependencies": {
-        "requires": [
-          "python(abi) = 3.14"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "python3.14-PyMySQL = 1.1.2-1.el9",
-          "python3.14dist(pymysql) = 1.1.2"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86b735dea36e17ce2538",
-      "name": "mkfontscale",
-      "epoch": "0",
-      "version": "1.2.1",
-      "release": "3.el9",
-      "architecture": "amd64",
-      "summary": "Tool to generate legacy X11 font system index files",
-      "description": "mkfontscale creates the fonts.scale and fonts.dir index files used by the\nlegacy X11 font system.  It now includes the mkfontdir script previously\ndistributed separately for compatibility with older X11 versions.",
-      "homepage": "https://www.x.org",
-      "license": "MIT",
-      "sourcePackage": "mkfontscale-1.2.1-3.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 54919,
-      "downloadSize": 31926,
-      "dependencies": {
-        "requires": [
-          "/usr/bin/sh",
-          "libc.so.6(GLIBC_2.34)(64bit)",
-          "libfontenc.so.1()(64bit)",
-          "libfreetype.so.6()(64bit)",
-          "libz.so.1()(64bit)",
-          "rtld(GNU_HASH)"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "mkfontdir = 1.2.1",
-          "mkfontscale = 1.2.1-3.el9",
-          "mkfontscale(x86-64) = 1.2.1-3.el9"
-        ],
-        "conflicts": [
-          "xorg-x11-font-utils <= 7.5-50"
-        ],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86b9f9cc0c96e7a5fcaa",
-      "name": "rust-lldb",
-      "epoch": "0",
-      "version": "1.92.0",
-      "release": "1.el9",
-      "architecture": "noarch",
-      "summary": "LLDB pretty printers for Rust",
-      "description": "This package includes the rust-lldb script, which allows easier debugging of Rust\nprograms.",
-      "homepage": "https://www.rust-lang.org",
-      "license": "(Apache-2.0 OR MIT) AND (Artistic-2.0 AND BSD-3-Clause AND ISC AND MIT AND MPL-2.0 AND Unicode-3.0)",
-      "sourcePackage": "rust-1.92.0-1.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 57264,
-      "downloadSize": 19056,
-      "dependencies": {
-        "requires": [
-          "/usr/bin/sh",
-          "lldb",
-          "python3-lldb",
-          "rust = 1.92.0-1.el9",
-          "rust-debugger-common = 1.92.0-1.el9"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "rust-lldb = 1.92.0-1.el9"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86c060162f92413e550b",
-      "name": "totem-pl-parser",
-      "epoch": "0",
-      "version": "3.26.6",
-      "release": "2.el9",
-      "architecture": "i686",
-      "summary": "Totem Playlist Parser library",
-      "description": "A library to parse and save playlists, as used in music and movie players.",
-      "homepage": "https://wiki.gnome.org/Apps/Videos",
-      "license": "LGPLv2+",
-      "sourcePackage": "totem-pl-parser-3.26.6-2.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 348316,
-      "downloadSize": 138734,
-      "dependencies": {
-        "requires": [
-          "libarchive.so.13",
-          "libc.so.6(GLIBC_2.33)",
-          "libgcc_s.so.1",
-          "libgcc_s.so.1(GCC_3.0)",
-          "libgcc_s.so.1(GCC_3.3.1)",
-          "libgcrypt.so.20",
-          "libgcrypt.so.20(GCRYPT_1.6)",
-          "libgio-2.0.so.0",
-          "libglib-2.0.so.0",
-          "libgobject-2.0.so.0",
-          "libxml2.so.2",
-          "libxml2.so.2(LIBXML2_2.4.30)",
-          "rtld(GNU_HASH)"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "libtotem-plparser-mini.so.18",
-          "libtotem-plparser-mini.so.18(LIBTOTEM_PL_PARSER_MINI_1.0)",
-          "libtotem-plparser.so.18",
-          "libtotem-plparser.so.18(LIBTOTEM_PL_PARSER_MINI_1.0)",
-          "totem-pl-parser = 3.26.6-2.el9",
-          "totem-pl-parser(x86-32) = 3.26.6-2.el9"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86c6aeeb4ef4c63b429a",
-      "name": "hunspell-sk",
-      "epoch": "1",
-      "version": "0.20110228",
-      "release": "20.el9",
-      "architecture": "noarch",
-      "summary": "Slovak hunspell dictionaries",
-      "description": "Slovak hunspell dictionaries.",
-      "homepage": "http://www.sk-spell.sk.cx/",
-      "license": "LGPLv2 or GPLv2 or MPLv1.1",
-      "sourcePackage": "hunspell-sk-0.20110228-20.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 3675942,
-      "downloadSize": 763492,
+      "installedSize": 870114,
+      "downloadSize": 239253,
       "dependencies": {
         "requires": [
           "hunspell"
@@ -1042,230 +437,766 @@
         "recommends": [],
         "suggests": [],
         "provides": [
-          "hunspell-sk = 1:0.20110228-20.el9"
+          "hunspell-lb = 0.20121128-17.el9.0.1"
         ],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "86cd4026b5b31031d555",
-      "name": "texlive-garuda-c90",
-      "epoch": "9",
-      "version": "20200406",
-      "release": "26.el9_2",
-      "architecture": "noarch",
-      "summary": "TeX support (from CJK) for the garuda font",
-      "description": "garuda-c90 package",
-      "homepage": "http://tug.org/texlive/",
-      "license": "LPPL",
-      "sourcePackage": "texlive-20200406-26.el9_2.src.rpm",
-      "repository": "appstream",
-      "installedSize": 15291,
-      "downloadSize": 12784,
-      "dependencies": {
-        "requires": [
-          "tex-fonts-tlwg",
-          "tex-kpathsea",
-          "texlive-base"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "tex(fgdb8z.tfm) = 9:20200406-26.el9_2",
-          "tex(fgdbo8z.tfm) = 9:20200406-26.el9_2",
-          "tex(fgdo8z.tfm) = 9:20200406-26.el9_2",
-          "tex(fgdr8z.tfm) = 9:20200406-26.el9_2",
-          "tex(garuda-c90.map) = 9:20200406-26.el9_2",
-          "tex-garuda-c90 = 9:20200406-26.el9_2",
-          "texlive-garuda-c90 = 9:20200406-26.el9_2"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86d113a7bed51878d718",
-      "name": "cups-ipptool",
-      "epoch": "1",
-      "version": "2.3.3op2",
-      "release": "38.el9_8",
-      "architecture": "amd64",
-      "summary": "CUPS printing system - tool for performing IPP requests",
-      "description": "Sends IPP requests to the specified URI and tests and/or displays the results.",
-      "homepage": "http://www.cups.org/",
-      "license": "ASL 2.0",
-      "sourcePackage": "cups-2.3.3op2-38.el9_8.src.rpm",
-      "repository": "appstream",
-      "installedSize": 4566504,
-      "downloadSize": 4036366,
-      "dependencies": {
-        "requires": [
-          "avahi",
-          "cups-libs(x86-64) = 1:2.3.3op2-38.el9_8",
-          "libavahi-client.so.3()(64bit)",
-          "libavahi-common.so.3()(64bit)",
-          "libc.so.6(GLIBC_2.34)(64bit)",
-          "libcups.so.2()(64bit)",
-          "rtld(GNU_HASH)"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "cups-ipptool = 1:2.3.3op2-38.el9_8",
-          "cups-ipptool(x86-64) = 1:2.3.3op2-38.el9_8"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86d9c68fa03db424df1b",
-      "name": "sqlite-devel",
+      "id": "866ba22f2eee51a79029",
+      "name": "ipcalc",
       "epoch": "0",
-      "version": "3.34.1",
-      "release": "10.el9_8",
-      "architecture": "amd64",
-      "summary": "Development tools for the sqlite3 embeddable SQL database engine",
-      "description": "This package contains the header files and development documentation\nfor sqlite. If you like to develop programs using sqlite, you will need\nto install sqlite-devel.",
-      "homepage": "http://www.sqlite.org/",
-      "license": "Public Domain",
-      "sourcePackage": "sqlite-3.34.1-10.el9_8.src.rpm",
-      "repository": "appstream",
-      "installedSize": 618909,
-      "downloadSize": 136449,
-      "dependencies": {
-        "requires": [
-          "/usr/bin/pkg-config",
-          "libsqlite3.so.0()(64bit)",
-          "pkgconfig",
-          "sqlite(x86-64) = 3.34.1-10.el9_8"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "pkgconfig(sqlite3) = 3.34.1",
-          "sqlite-devel = 3.34.1-10.el9_8",
-          "sqlite-devel(x86-64) = 3.34.1-10.el9_8"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86ddbc3fc13d24b56aa4",
-      "name": "udftools",
-      "epoch": "0",
-      "version": "2.2",
+      "version": "1.0.0",
       "release": "5.el9",
       "architecture": "amd64",
-      "summary": "Linux UDF Filesystem userspace utilities",
-      "description": "Linux UDF Filesystem userspace utilities.",
-      "homepage": "http://sourceforge.net/projects/linux-udf/",
+      "summary": "IP network address calculator",
+      "description": "ipcalc provides a simple way to calculate IP information for a host\nor network. Depending on the options specified, it may be used to provide\nIP network information in human readable format, in a format suitable for\nparsing in scripts, generate random private addresses, resolve an IP address,\nor check the validity of an address.",
+      "homepage": "https://gitlab.com/ipcalc/ipcalc",
       "license": "GPLv2+",
-      "sourcePackage": "udftools-2.2-5.el9.src.rpm",
-      "repository": "appstream",
-      "installedSize": 402477,
-      "downloadSize": 147029,
+      "sourcePackage": "ipcalc-1.0.0-5.el9.src.rpm",
+      "repository": "baseos",
+      "installedSize": 84055,
+      "downloadSize": 41950,
       "dependencies": {
         "requires": [
           "libc.so.6(GLIBC_2.34)(64bit)",
-          "libreadline.so.8()(64bit)",
-          "rtld(GNU_HASH)",
-          "udev"
+          "rtld(GNU_HASH)"
         ],
-        "recommends": [],
+        "recommends": [
+          "geolite2-city",
+          "geolite2-country",
+          "libmaxminddb"
+        ],
         "suggests": [],
         "provides": [
-          "udftools = 2.2-5.el9",
-          "udftools(x86-64) = 2.2-5.el9"
+          "ipcalc = 1.0.0-5.el9",
+          "ipcalc(x86-64) = 1.0.0-5.el9"
         ],
-        "conflicts": [],
-        "replaces": []
+        "conflicts": [
+          "initscripts < 9.63"
+        ],
+        "replaces": [
+          "ipcalculator < 0.41-20"
+        ]
       }
     },
     {
-      "id": "86e21583057ebfa67ffc",
-      "name": "perl-Error",
-      "epoch": "1",
-      "version": "0.17029",
-      "release": "7.el9.0.1",
-      "architecture": "noarch",
-      "summary": "Error/exception handling in an OO-ish way",
-      "description": "The Error package provides two interfaces. Firstly Error provides a\nprocedural interface to exception handling. Secondly Error is a base class\nfor errors/exceptions that can either be thrown, for subsequent catch, or\ncan simply be recorded.",
-      "homepage": "https://metacpan.org/release/Error",
-      "license": "(GPL+ or Artistic) and MIT",
-      "sourcePackage": "perl-Error-0.17029-7.el9.0.1.src.rpm",
-      "repository": "appstream",
-      "installedSize": 79692,
-      "downloadSize": 42045,
-      "dependencies": {
-        "requires": [
-          "perl(:MODULE_COMPAT_5.32.1)",
-          "perl(:VERSION) >= 5.4.0",
-          "perl(Carp)",
-          "perl(Error)",
-          "perl(Exporter)",
-          "perl(Scalar::Util)",
-          "perl(overload)",
-          "perl(strict)",
-          "perl(vars)",
-          "perl(warnings)"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "perl(Error) = 0.17029",
-          "perl(Error::Simple) = 0.17029",
-          "perl(Error::WarnDie) = 0.17029",
-          "perl(Error::subs) = 0.17029",
-          "perl-Error = 1:0.17029-7.el9.0.1"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "86ee3087e73bc84719bc",
-      "name": "gcc-toolset-14-gcc-gfortran",
+      "id": "866d6f47555e461780f3",
+      "name": "gcc-toolset-16",
       "epoch": "0",
-      "version": "14.2.1",
-      "release": "13.el9",
+      "version": "16.0",
+      "release": "0.el9",
       "architecture": "amd64",
-      "summary": "Fortran support for GCC 14",
-      "description": "The gcc-toolset-14-gcc-gfortran package provides support for compiling Fortran\nprograms with the GNU Compiler Collection.",
-      "homepage": "http://gcc.gnu.org",
-      "license": "GPL-3.0-or-later AND LGPL-3.0-or-later AND (GPL-3.0-or-later WITH GCC-exception-3.1) AND (GPL-3.0-or-later WITH Texinfo-exception) AND (LGPL-2.1-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH GNU-compiler-exception) AND BSL-1.0 AND GFDL-1.3-or-later AND Linux-man-pages-copyleft-2-para AND SunPro AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND BSD-4-Clause AND BSD-Source-Code AND Zlib AND MIT AND Apache-2.0 AND (Apache-2.0 WITH LLVM-Exception) AND ZPL-2.1 AND ISC AND LicenseRef-Fedora-Public-Domain AND HP-1986 AND curl AND Martin-Birgmeier AND HPND-Markus-Kuhn AND dtoa AND SMLNJ AND AMD-newlib AND OAR AND HPND-merchantability-variant AND HPND-Intel",
-      "sourcePackage": "gcc-toolset-14-gcc-14.2.1-13.el9.src.rpm",
+      "summary": "Package that installs gcc-toolset-16",
+      "description": "This is the main package for gcc-toolset-16 Software Collection.",
+      "homepage": "(none)",
+      "license": "GPLv2+",
+      "sourcePackage": "gcc-toolset-16-16.0-0.el9.src.rpm",
       "repository": "appstream",
-      "installedSize": 49843129,
-      "downloadSize": 16286763,
+      "installedSize": 1794,
+      "downloadSize": 9062,
       "dependencies": {
         "requires": [
-          "/bin/sh",
-          "/sbin/install-info",
-          "gcc-toolset-14-gcc = 14.2.1-13.el9",
-          "gcc-toolset-14-libquadmath-devel = 14.2.1-13.el9",
-          "gcc-toolset-14-runtime",
+          "gcc-toolset-16-binutils",
+          "gcc-toolset-16-gcc",
+          "gcc-toolset-16-gcc-c++",
+          "gcc-toolset-16-gcc-gfortran",
+          "gcc-toolset-16-runtime",
+          "gcc-toolset-16-runtime = 16.0-0.el9"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "gcc-toolset-16 = 16.0-0.el9",
+          "gcc-toolset-16(x86-64) = 16.0-0.el9",
+          "scl-package(gcc-toolset-16)"
+        ],
+        "conflicts": [],
+        "replaces": [
+          "gcc-toolset-16 < 16.0-0.el9",
+          "gcc-toolset-16-dockerfiles < 16.0-0.el9"
+        ]
+      }
+    },
+    {
+      "id": "8674b3d86c5dc8f31d27",
+      "name": "dotnet-runtime-11.0",
+      "epoch": "0",
+      "version": "11.0.0",
+      "release": "1.el9_9",
+      "architecture": "amd64",
+      "summary": ".NET 11.0 runtime",
+      "description": "The .NET runtime contains everything needed to run .NET applications.\nIt includes a high performance Virtual Machine as well as the framework\nlibraries used by .NET applications.\n\n.NET is a fast, lightweight and modular platform for creating\ncross platform applications that work on Linux, Mac and Windows.\n\nIt particularly focuses on creating console applications, web\napplications and micro-services.",
+      "homepage": "https://github.com/dotnet/",
+      "license": "0BSD AND Apache-2.0 AND (Apache-2.0 WITH LLVM-exception) AND APSL-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-4-Clause AND BSL-1.0 AND bzip2-1.0.6 AND CC0-1.0 AND CC-BY-3.0 AND CC-BY-4.0 AND CC-PDDC AND CNRI-Python AND EPL-1.0 AND GPL-2.0-only AND (GPL-2.0-only WITH GCC-exception-2.0) AND GPL-2.0-or-later AND GPL-3.0-only AND ICU AND ISC AND LGPL-2.1-only AND LGPL-2.1-or-later AND LicenseRef-Fedora-Public-Domain AND LicenseRef-ISO-8879 AND MIT AND MIT-Wu AND MS-PL AND MS-RL AND NCSA AND OFL-1.1 AND OpenSSL AND Unicode-DFS-2015 AND Unicode-DFS-2016 AND W3C-19980720 AND X11 AND Zlib",
+      "sourcePackage": "dotnet11.0-11.0.100-1.el9_9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 76697394,
+      "downloadSize": 27018866,
+      "dependencies": {
+        "requires": [
+          "dotnet-hostfxr-11.0(x86-64) >= 11.0.0-1.el9_9",
           "ld-linux-x86-64.so.2()(64bit)",
           "ld-linux-x86-64.so.2(GLIBC_2.3)(64bit)",
-          "libc.so.6(GLIBC_2.35)(64bit)",
-          "libgfortran >= 8.1.1",
-          "libgmp.so.10()(64bit)",
+          "libbrotlidec.so.1()(64bit)",
+          "libbrotlienc.so.1()(64bit)",
+          "libc.so.6(GLIBC_2.34)(64bit)",
+          "libcrypto.so.3()(64bit)",
+          "libcrypto.so.3(OPENSSL_3.0.0)(64bit)",
+          "libcrypto.so.3(OPENSSL_3.3.0)(64bit)",
+          "libcrypto.so.3(OPENSSL_3.4.0)(64bit)",
+          "libgcc_s.so.1()(64bit)",
+          "libgcc_s.so.1(GCC_3.0)(64bit)",
+          "libicu(x86-64)",
           "libm.so.6()(64bit)",
           "libm.so.6(GLIBC_2.2.5)(64bit)",
-          "libmpc.so.3()(64bit)",
-          "libmpfr.so.6()(64bit)",
+          "libm.so.6(GLIBC_2.27)(64bit)",
+          "libm.so.6(GLIBC_2.29)(64bit)",
+          "libssl.so.3()(64bit)",
+          "libssl.so.3(OPENSSL_3.0.0)(64bit)",
+          "libstdc++.so.6()(64bit)",
+          "libstdc++.so.6(CXXABI_1.3)(64bit)",
+          "libstdc++.so.6(CXXABI_1.3.5)(64bit)",
+          "libstdc++.so.6(CXXABI_1.3.7)(64bit)",
+          "libstdc++.so.6(CXXABI_1.3.9)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.11)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.14)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.15)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.18)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.20)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.21)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.22)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.26)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.29)(64bit)",
           "libz.so.1()(64bit)",
+          "libz.so.1(ZLIB_1.2.0)(64bit)",
+          "libz.so.1(ZLIB_1.2.3.4)(64bit)",
           "libzstd.so.1()(64bit)",
           "rtld(GNU_HASH)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "gcc-toolset-14-gcc-gfortran = 14.2.1-13.el9",
-          "gcc-toolset-14-gcc-gfortran(x86-64) = 14.2.1-13.el9",
-          "scl-package(gcc-toolset-14)"
+          "bundled(libunwind) = 1.8.0",
+          "bundled(llvm-libunwind) = 22.1.1",
+          "bundled(rapidjson) = 24b5e7a8b27f42fa16b96fc70aade9106cf7102f",
+          "dotnet-runtime-11.0 = 11.0.0-1.el9_9",
+          "dotnet-runtime-11.0(x86-64) = 11.0.0-1.el9_9"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "8674e15cf9240907e422",
+      "name": "opa-fm",
+      "epoch": "1",
+      "version": "10.12.1.0.6",
+      "release": "1.el9",
+      "architecture": "amd64",
+      "summary": "Intel Omni-Path Fabric Management Software",
+      "description": "opa-fm contains Intel Omni-Path fabric management applications. This\nincludes: the Subnet Manager, Baseboard Manager, Performance Manager,\nFabric Executive, and some fabric management tools.",
+      "homepage": "https://github.com/cornelisnetworks/opa-fm",
+      "license": "GPLv2 or BSD",
+      "sourcePackage": "opa-fm-10.12.1.0.6-1.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 6053417,
+      "downloadSize": 1441048,
+      "dependencies": {
+        "requires": [
+          "/bin/sh",
+          "/usr/bin/bash",
+          "/usr/bin/sh",
+          "libc.so.6(GLIBC_2.34)(64bit)",
+          "libcrypto.so.3()(64bit)",
+          "libcrypto.so.3(OPENSSL_3.0.0)(64bit)",
+          "libexpat.so.1()(64bit)",
+          "libgcc_s.so.1()(64bit)",
+          "libgcc_s.so.1(GCC_3.0)(64bit)",
+          "libgcc_s.so.1(GCC_3.3.1)(64bit)",
+          "libgomp.so.1()(64bit)",
+          "libgomp.so.1(GOMP_4.0)(64bit)",
+          "libgomp.so.1(OMP_1.0)(64bit)",
+          "libhfi1",
+          "libibumad.so.3()(64bit)",
+          "libibumad.so.3(IBUMAD_1.0)(64bit)",
+          "libibverbs.so.1()(64bit)",
+          "libibverbs.so.1(IBVERBS_1.0)(64bit)",
+          "libibverbs.so.1(IBVERBS_1.1)(64bit)",
+          "libssl.so.3()(64bit)",
+          "libssl.so.3(OPENSSL_3.0.0)(64bit)",
+          "libz.so.1()(64bit)",
+          "libz.so.1(ZLIB_1.2.0)(64bit)",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "config(opa-fm) = 1:10.12.1.0.6-1.el9",
+          "opa-fm = 1:10.12.1.0.6-1.el9",
+          "opa-fm(x86-64) = 1:10.12.1.0.6-1.el9"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "867d6097c273de89c8be",
+      "name": "libvoikko",
+      "epoch": "0",
+      "version": "4.3",
+      "release": "7.el9",
+      "architecture": "amd64",
+      "summary": "Voikko is a library for spellcheckers and hyphenators",
+      "description": "This is libvoikko, library for spellcheckers and hyphenators using Malaga\nnatural language grammar development tool. The library is written in C.\n\nCurrently only Finnish is supported, but the API of the library has been\ndesigned to allow adding support for other languages later. Note however that\nMalaga is rather low level tool that requires implementing the whole morphology\nof a language as a left associative grammar. Therefore languages that have\nsimple or even moderately complex morphologies and do not require morphological\nanalysis in their hyphenators should be implemented using other tools such as\nHunspell.",
+      "homepage": "https://voikko.puimula.org",
+      "license": "GPLv2+",
+      "sourcePackage": "libvoikko-4.3-7.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 400507,
+      "downloadSize": 146075,
+      "dependencies": {
+        "requires": [
+          "libc.so.6(GLIBC_2.33)(64bit)",
+          "libgcc_s.so.1()(64bit)",
+          "libgcc_s.so.1(GCC_3.0)(64bit)",
+          "libgcc_s.so.1(GCC_3.3.1)(64bit)",
+          "libm.so.6()(64bit)",
+          "libm.so.6(GLIBC_2.29)(64bit)",
+          "libstdc++.so.6()(64bit)",
+          "libstdc++.so.6(CXXABI_1.3)(64bit)",
+          "libstdc++.so.6(CXXABI_1.3.8)(64bit)",
+          "libstdc++.so.6(CXXABI_1.3.9)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.11)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.15)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.20)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.21)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.29)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.9)(64bit)",
+          "rtld(GNU_HASH)",
+          "voikko-fi"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "libvoikko = 4.3-7.el9",
+          "libvoikko(x86-64) = 4.3-7.el9",
+          "libvoikko.so.1()(64bit)"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "8681bdde8962987384b2",
+      "name": "libipt",
+      "epoch": "0",
+      "version": "2.0.4",
+      "release": "5.el9",
+      "architecture": "amd64",
+      "summary": "Intel Processor Trace Decoder Library",
+      "description": "The Intel Processor Trace (Intel PT) Decoder Library is Intel's reference\nimplementation for decoding Intel PT.  It can be used as a standalone library\nor it can be partially or fully integrated into your tool.",
+      "homepage": "https://github.com/intel/libipt",
+      "license": "BSD",
+      "sourcePackage": "libipt-2.0.4-5.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 118145,
+      "downloadSize": 56377,
+      "dependencies": {
+        "requires": [
+          "libc.so.6(GLIBC_2.33)(64bit)",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "libipt = 2.0.4-5.el9",
+          "libipt(x86-64) = 2.0.4-5.el9",
+          "libipt.so.2()(64bit)"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "868e42366ec34c019e29",
+      "name": "libguestfs-rsync",
+      "epoch": "1",
+      "version": "1.54.0",
+      "release": "11.el9",
+      "architecture": "amd64",
+      "summary": "rsync support for libguestfs",
+      "description": "This adds rsync support to libguestfs.  Install it if you want to use\nrsync to upload or download files into disk images.",
+      "homepage": "http://libguestfs.org/",
+      "license": "GPL-2.0-or-later",
+      "sourcePackage": "libguestfs-1.54.0-11.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 6,
+      "downloadSize": 9078,
+      "dependencies": {
+        "requires": [
+          "libguestfs(x86-64) = 1:1.54.0-11.el9",
+          "rsync"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "libguestfs-rsync = 1:1.54.0-11.el9",
+          "libguestfs-rsync(x86-64) = 1:1.54.0-11.el9"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "86a15f733388cd9e994d",
+      "name": "texlive-pst-math",
+      "epoch": "9",
+      "version": "20200406",
+      "release": "26.el9_2",
+      "architecture": "noarch",
+      "summary": "Enhancement of PostScript math operators to use with pstricks",
+      "description": "PostScript lacks a lot of basic operators such as tan, acos,\nasin, cosh, sinh, tanh, acosh, asinh, atanh, exp (with e base).\nAlso (oddly) cos and sin use arguments in degrees. Pst-math\nprovides all those operators in a header file pst-math.pro with\nwrappers pst-math.sty and pst-math.tex. In addition, sinc,\ngauss, gammaln and bessel are implemented (only partially for\nthe latter). pst-math is designed essentially to work with pst-\nplot but can be used in whatever PS code (such as pstricks\nSpecialCoor \"!\", which is useful for placing labels). The\npackage also provides a routine SIMPSON for numerical\nintegration and a solver of linear equation systems.",
+      "homepage": "http://tug.org/texlive/",
+      "license": "LPPL",
+      "sourcePackage": "texlive-20200406-26.el9_2.src.rpm",
+      "repository": "appstream",
+      "installedSize": 271251,
+      "downloadSize": 192747,
+      "dependencies": {
+        "requires": [
+          "tex-kpathsea",
+          "texlive-base"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "tex(pst-math.sty) = 9:20200406-26.el9_2",
+          "tex(pst-math.tex) = 9:20200406-26.el9_2",
+          "tex-pst-math = 9:20200406-26.el9_2",
+          "tex-pst-math-doc = 9:20200406-26.el9_2",
+          "texlive-pst-math = 9:20200406-26.el9_2",
+          "texlive-pst-math-doc = 9:20200406-26.el9_2"
+        ],
+        "conflicts": [],
+        "replaces": [
+          "texlive-pst-math-doc < 9:20200406"
+        ]
+      }
+    },
+    {
+      "id": "86a4a80c8e6f02b77f04",
+      "name": "libijs",
+      "epoch": "0",
+      "version": "0.35",
+      "release": "15.el9",
+      "architecture": "i686",
+      "summary": "IJS Raster Image Transport Protocol Library",
+      "description": "The IJS (InkJet Server) Raster Image Transport Protocol is a library, which\nis no longer actively developed, and often other alternatives are used instead.\n\nThis library, however, still seem to be useful for Ghostscript application\nto be able to connect to the HP IJS server to print on an HP printer.",
+      "homepage": "https://ghostscript.com/",
+      "license": "AGPLv3+",
+      "sourcePackage": "libijs-0.35-15.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 62590,
+      "downloadSize": 30420,
+      "dependencies": {
+        "requires": [
+          "libc.so.6(GLIBC_2.4)",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "libijs = 0.35-15.el9",
+          "libijs(x86-32) = 0.35-15.el9",
+          "libijs-0.35.so"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "86ae12a5b522222e9ca3",
+      "name": "papi-devel",
+      "epoch": "0",
+      "version": "7.2.0",
+      "release": "1.el9_8.1",
+      "architecture": "amd64",
+      "summary": "Header files for the compiling programs with PAPI",
+      "description": "PAPI-devel includes the C header files that specify the PAPI user-space\nlibraries and interfaces. This is required for rebuilding any program\nthat uses PAPI.",
+      "homepage": "http://icl.cs.utk.edu/papi/",
+      "license": "BSD-3-Clause",
+      "sourcePackage": "papi-7.2.0-1.el9_8.1.src.rpm",
+      "repository": "appstream",
+      "installedSize": 271785,
+      "downloadSize": 178866,
+      "dependencies": {
+        "requires": [
+          "/usr/bin/pkg-config",
+          "libpapi.so.7.2()(64bit)",
+          "libsde.so()(64bit)",
+          "papi = 7.2.0-1.el9_8.1",
+          "papi-libs = 7.2.0-1.el9_8.1",
+          "pkgconfig"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "papi-devel = 7.2.0-1.el9_8.1",
+          "papi-devel(x86-64) = 7.2.0-1.el9_8.1",
+          "pkgconfig(papi) = 7.2.0.0",
+          "pkgconfig(papi-7.2) = 7.2.0.0",
+          "pkgconfig(papi-7.2.0.0) = 7.2.0.0"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "86b88abf6470bd04d2fa",
+      "name": "perl-XML-TokeParser",
+      "epoch": "0",
+      "version": "0.05",
+      "release": "36.el9.0.1",
+      "architecture": "noarch",
+      "summary": "Simplified interface to XML::Parser",
+      "description": "XML::TokeParser provides a procedural (\"pull mode\") interface to\nXML::Parser in much the same way that Gisle Aas' HTML::TokeParser provides\na procedural interface to HTML::Parser. XML::TokeParser splits its XML\ninput up into \"tokens,\" each corresponding to an XML::Parser event.",
+      "homepage": "https://metacpan.org/release/XML-TokeParser",
+      "license": "GPL+ or Artistic",
+      "sourcePackage": "perl-XML-TokeParser-0.05-36.el9.0.1.src.rpm",
+      "repository": "appstream",
+      "installedSize": 47986,
+      "downloadSize": 23754,
+      "dependencies": {
+        "requires": [
+          "perl(:MODULE_COMPAT_5.32.1)",
+          "perl(Carp)",
+          "perl(IO::File)",
+          "perl(XML::Catalog)",
+          "perl(XML::Parser)",
+          "perl(XML::Parser) >= 2",
+          "perl(strict)",
+          "perl(vars)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "perl(XML::TokeParser) = 0.05",
+          "perl(XML::TokeParser::Token)",
+          "perl-XML-TokeParser = 0.05-36.el9.0.1"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "86bae7e52b8fe8ceddb9",
+      "name": "perl-Date-Calc",
+      "epoch": "0",
+      "version": "6.4",
+      "release": "20.el9",
+      "architecture": "noarch",
+      "summary": "Gregorian calendar date calculations",
+      "description": "The library provides all sorts of date calculations based on the\nGregorian calendar (the one used in all western countries today),\nthereby complying with all relevant norms and standards: ISO/R\n2015-1971, DIN 1355 and, to some extent, ISO 8601 (where applicable).",
+      "homepage": "https://metacpan.org/release/Date-Calc",
+      "license": "GPL+ or Artistic",
+      "sourcePackage": "perl-Date-Calc-6.4-20.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 702856,
+      "downloadSize": 205605,
+      "dependencies": {
+        "requires": [
+          "perl(:MODULE_COMPAT_5.32.1)",
+          "perl(Bit::Vector) >= 7.1",
+          "perl(Carp::Clan) >= 6.04",
+          "perl(Date::Calc)",
+          "perl(Date::Calc::Object)",
+          "perl(Date::Calendar::Year)",
+          "perl(Exporter)",
+          "perl(POSIX)",
+          "perl(overload)",
+          "perl(strict)",
+          "perl(vars)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "perl(Date::Calc) = 6.4",
+          "perl(Date::Calc::Object) = 6.4",
+          "perl(Date::Calc::PP) = 6.4",
+          "perl(Date::Calendar) = 6.4",
+          "perl(Date::Calendar::Profiles) = 6.4",
+          "perl(Date::Calendar::Year) = 6.4",
+          "perl-Date-Calc = 6.4-20.el9"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "86c86ad72ce17d86c0d2",
+      "name": "oci-seccomp-bpf-hook",
+      "epoch": "0",
+      "version": "1.3.0",
+      "release": "1.el9",
+      "architecture": "amd64",
+      "summary": "OCI Hook to generate seccomp json files based on EBF syscalls used by container",
+      "description": "OCI Hook to generate seccomp json files based on EBF syscalls used by container\noci-seccomp-bpf-hook provides a library for applications looking to use\nthe Container Pod concept popularized by Kubernetes.",
+      "homepage": "https://github.com/containers/oci-seccomp-bpf-hook",
+      "license": "Apache-2.0 and BSD-2-Clause and BSD-3-Clause and ISC and MIT",
+      "sourcePackage": "oci-seccomp-bpf-hook-1.3.0-1.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 3941872,
+      "downloadSize": 1381239,
+      "dependencies": {
+        "requires": [
+          "bcc",
+          "libbcc.so.0()(64bit)",
+          "libc.so.6(GLIBC_2.34)(64bit)",
+          "libresolv.so.2()(64bit)",
+          "libseccomp.so.2()(64bit)",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "bundled(golang(github.com/iovisor/gobpf)) = v0.2.0",
+          "bundled(golang(github.com/opencontainers/runtime_spec)) = v1.0.3_0.20200728170252_4d89ac9fbff6",
+          "bundled(golang(github.com/seccomp/containers_golang)) = v0.6.0",
+          "bundled(golang(github.com/seccomp/libseccomp_golang)) = v0.9.1",
+          "bundled(golang(github.com/sirupsen/logrus)) = v1.8.1",
+          "bundled(golang(github.com/stretchr/testify)) = v1.4.0",
+          "oci-seccomp-bpf-hook = 1.3.0-1.el9",
+          "oci-seccomp-bpf-hook(x86-64) = 1.3.0-1.el9"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "86de842439bda95c7b7b",
+      "name": "libpfm",
+      "epoch": "0",
+      "version": "4.13.0",
+      "release": "5.el9",
+      "architecture": "amd64",
+      "summary": "Library to encode performance events for use by perf tool",
+      "description": "\nlibpfm4 is a library to help encode events for use with operating system\nkernels performance monitoring interfaces. The current version provides support\nfor the perf_events interface available in upstream Linux kernels since v2.6.31.",
+      "homepage": "http://perfmon2.sourceforge.net/",
+      "license": "MIT",
+      "sourcePackage": "libpfm-4.13.0-5.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 2776246,
+      "downloadSize": 348874,
+      "dependencies": {
+        "requires": [
+          "libc.so.6(GLIBC_2.14)(64bit)",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "libpfm = 4.13.0-5.el9",
+          "libpfm(x86-64) = 4.13.0-5.el9",
+          "libpfm.so.4()(64bit)"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "86e40e1f01f0ef45a0de",
+      "name": "nbdkit-tmpdisk-plugin",
+      "epoch": "0",
+      "version": "1.38.5",
+      "release": "12.el9",
+      "architecture": "amd64",
+      "summary": "Remote temporary filesystem disk plugin for nbdkit",
+      "description": "This package is a remote temporary filesystem disk plugin for nbdkit.",
+      "homepage": "https://gitlab.com/nbdkit/nbdkit",
+      "license": "BSD-3-Clause",
+      "sourcePackage": "nbdkit-1.38.5-12.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 41499,
+      "downloadSize": 28031,
+      "dependencies": {
+        "requires": [
+          "e2fsprogs",
+          "libc.so.6(GLIBC_2.33)(64bit)",
+          "libgcc_s.so.1()(64bit)",
+          "libgcc_s.so.1(GCC_3.0)(64bit)",
+          "libgcc_s.so.1(GCC_3.3.1)(64bit)",
+          "nbdkit-server(x86-64) = 1.38.5-12.el9",
+          "rtld(GNU_HASH)",
+          "util-linux"
+        ],
+        "recommends": [],
+        "suggests": [
+          "xfsprogs"
+        ],
+        "provides": [
+          "Provides:",
+          "nbdkit-tmpdisk-plugin = 1.38.5-12.el9",
+          "nbdkit-tmpdisk-plugin(x86-64) = 1.38.5-12.el9"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "86f155a10319e89486f6",
+      "name": "texlive-luatexbase",
+      "epoch": "9",
+      "version": "20200406",
+      "release": "26.el9_2",
+      "architecture": "noarch",
+      "summary": "Basic resource management for LuaTeX code",
+      "description": "The bundle provides basic facilities for LuaTeX macro\nprogrammers, mostly resource allocation and convenience\npackages. Provided are: luatexbase-attr: attribute allocation;\nluatexbase-cctb: catcode table allocation; luatexbase-compat:\ncompatibility helpers; luatexbase-loader: Lua module loading;\nluatexbase-modutils: Lua module declaration; luatexbase-mcb:\ncallbacks extension; and luatexbase-regs: allocation of\nregisters and the like. In addition, the (unadorned) luatexbase\npackage loads all the above in one fell swoop.",
+      "homepage": "http://tug.org/texlive/",
+      "license": "Public Domain",
+      "sourcePackage": "texlive-20200406-26.el9_2.src.rpm",
+      "repository": "appstream",
+      "installedSize": 276455,
+      "downloadSize": 275187,
+      "dependencies": {
+        "requires": [
+          "tex(etex.sty)",
+          "tex(ifluatex.sty)",
+          "tex(luatexbase-loader.sty)",
+          "tex-kpathsea",
+          "texlive-base"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "tex(luatexbase-attr.sty) = 9:20200406-26.el9_2",
+          "tex(luatexbase-cctb.sty) = 9:20200406-26.el9_2",
+          "tex(luatexbase-compat.sty) = 9:20200406-26.el9_2",
+          "tex(luatexbase-loader.sty) = 9:20200406-26.el9_2",
+          "tex(luatexbase-mcb.sty) = 9:20200406-26.el9_2",
+          "tex(luatexbase-modutils.sty) = 9:20200406-26.el9_2",
+          "tex(luatexbase-regs.sty) = 9:20200406-26.el9_2",
+          "tex(luatexbase.sty) = 9:20200406-26.el9_2",
+          "tex-luatexbase = 9:20200406-26.el9_2",
+          "tex-luatexbase-doc = 9:20200406-26.el9_2",
+          "texlive-luatexbase = 9:20200406-26.el9_2",
+          "texlive-luatexbase-doc = 9:20200406-26.el9_2"
+        ],
+        "conflicts": [],
+        "replaces": [
+          "texlive-luatexbase-doc < 9:20200406"
+        ]
+      }
+    },
+    {
+      "id": "86f5055b8c6832d2122f",
+      "name": "accel-config",
+      "epoch": "0",
+      "version": "4.1.8",
+      "release": "2.el9",
+      "architecture": "amd64",
+      "summary": "Configure accelerator subsystem devices",
+      "description": "Utility library for configuring the accelerator subsystem.",
+      "homepage": "https://github.com/intel/idxd-config",
+      "license": "GPL-2.0-only",
+      "sourcePackage": "accel-config-4.1.8-2.el9.src.rpm",
+      "repository": "baseos",
+      "installedSize": 218943,
+      "downloadSize": 82409,
+      "dependencies": {
+        "requires": [
+          "accel-config-libs(x86-64) = 4.1.8-2.el9",
+          "libaccel-config.so.1()(64bit)",
+          "libaccel-config.so.1(LIBACCFG_1)(64bit)",
+          "libaccel-config.so.1(LIBACCFG_10)(64bit)",
+          "libaccel-config.so.1(LIBACCFG_12)(64bit)",
+          "libaccel-config.so.1(LIBACCFG_13)(64bit)",
+          "libaccel-config.so.1(LIBACCFG_14)(64bit)",
+          "libaccel-config.so.1(LIBACCFG_3)(64bit)",
+          "libaccel-config.so.1(LIBACCFG_4)(64bit)",
+          "libaccel-config.so.1(LIBACCFG_5)(64bit)",
+          "libaccel-config.so.1(LIBACCFG_7)(64bit)",
+          "libaccel-config.so.1(LIBACCFG_9)(64bit)",
+          "libc.so.6(GLIBC_2.34)(64bit)",
+          "libjson-c.so.5()(64bit)",
+          "libjson-c.so.5(JSONC_0.14)(64bit)",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "accel-config = 4.1.8-2.el9",
+          "accel-config(x86-64) = 4.1.8-2.el9"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "86f8308bb6fd434ef7bc",
+      "name": "flex",
+      "epoch": "0",
+      "version": "2.6.4",
+      "release": "9.el9",
+      "architecture": "amd64",
+      "summary": "A tool for generating scanners (text pattern recognizers)",
+      "description": "The flex program generates scanners.  Scanners are programs which can\nrecognize lexical patterns in text.  Flex takes pairs of regular\nexpressions and C code as input and generates a C source file as\noutput.  The output file is compiled and linked with a library to\nproduce an executable.  The executable searches through its input for\noccurrences of the regular expressions.  When a match is found, it\nexecutes the corresponding C code.  Flex was designed to work with\nboth Yacc and Bison, and is used by many programs as part of their\nbuild process.\n\nYou should install flex if you are going to use your system for\napplication development.",
+      "homepage": "https://github.com/westes/flex",
+      "license": "BSD and LGPLv2+",
+      "sourcePackage": "flex-2.6.4-9.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 923716,
+      "downloadSize": 315043,
+      "dependencies": {
+        "requires": [
+          "libc.so.6(GLIBC_2.34)(64bit)",
+          "libm.so.6()(64bit)",
+          "libm.so.6(GLIBC_2.2.5)(64bit)",
+          "m4",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "flex = 2.6.4-9.el9",
+          "flex(x86-64) = 2.6.4-9.el9"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "86ff877fc42c1870a51f",
+      "name": "orca",
+      "epoch": "0",
+      "version": "40.3",
+      "release": "1.el9",
+      "architecture": "noarch",
+      "summary": "Assistive technology for people with visual impairments",
+      "description": "Orca is a screen reader that provides access to the graphical desktop via\nuser-customizable combinations of speech and/or braille. Orca works with\napplications and toolkits that support the assistive technology service\nprovider interface (AT-SPI), e.g. the GNOME desktop.",
+      "homepage": "https://wiki.gnome.org/Projects/Orca",
+      "license": "LGPLv2+",
+      "sourcePackage": "orca-40.3-1.el9.src.rpm",
+      "repository": "appstream",
+      "installedSize": 14683556,
+      "downloadSize": 2457482,
+      "dependencies": {
+        "requires": [
+          "/usr/bin/python3",
+          "libwnck3",
+          "python(abi) = 3.9",
+          "python3-brlapi",
+          "python3-louis",
+          "python3-pyatspi",
+          "python3-speechd"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "orca = 40.3-1.el9"
         ],
         "conflicts": [],
         "replaces": []

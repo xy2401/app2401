@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "debian-stable",
   "shard": "92",
   "items": [
@@ -990,7 +990,7 @@
     {
       "id": "9223c496e729374ee3e4",
       "name": "libnet-dns-perl",
-      "version": "1.56",
+      "version": "1.57",
       "release": "0+deb13u1",
       "architecture": "all",
       "summary": "module to perform DNS queries",
@@ -999,7 +999,7 @@
       "maintainer": "Debian Perl Group <pkg-perl-maintainers@lists.alioth.debian.org>",
       "category": "perl",
       "repository": "official",
-      "installedSize": 1064960,
+      "installedSize": 1067008,
       "dependencies": {
         "requires": [
           "libdigest-hmac-perl",
@@ -2300,8 +2300,8 @@
       "id": "924d61b6cdae3a887232",
       "name": "libreoffice-l10n-ta",
       "epoch": "4",
-      "version": "25.2.3",
-      "release": "2+deb13u8",
+      "version": "26.8.3.1",
+      "release": "0+deb13u1",
       "architecture": "all",
       "summary": "office productivity suite -- Tamil language package",
       "description": "office productivity suite -- Tamil language package",
@@ -2310,14 +2310,15 @@
       "sourcePackage": "libreoffice",
       "category": "localization",
       "repository": "official",
-      "installedSize": 3418112,
+      "installedSize": 3317760,
       "dependencies": {
         "requires": [
+          "libreoffice-common (>= 1:7.0.0~alpha~)",
           "locales | locales-all"
         ],
         "recommends": [
           "fonts-taml",
-          "libreoffice-core (>> 4:25.2.3)"
+          "libreoffice-core (>> 4:26.8.3.1)"
         ],
         "suggests": [
           "hunspell-dictionary-ta | myspell-dictionary-ta | libreoffice-spellcheck-ta",
@@ -2327,7 +2328,7 @@
           "mythes-ta"
         ],
         "provides": [
-          "libreoffice-l10n (= 25.2)"
+          "libreoffice-l10n (= 26.8)"
         ],
         "conflicts": [],
         "replaces": []
@@ -3451,8 +3452,8 @@
     {
       "id": "9273eeef02d984e4ed8b",
       "name": "dnsdist",
-      "version": "1.9.16",
-      "release": "0+deb13u1",
+      "version": "2.1.4",
+      "release": "1~deb13u1",
       "architecture": "amd64",
       "summary": "DNS loadbalancer",
       "description": "DNS loadbalancer",
@@ -3460,19 +3461,19 @@
       "maintainer": "dnsdist packagers <dnsdist@packages.debian.org>",
       "category": "net",
       "repository": "official",
-      "installedSize": 10714112,
+      "installedSize": 15696896,
       "dependencies": {
         "requires": [
-          "adduser",
           "libbpf1 (>= 1:0.7.0)",
-          "libc6 (>= 2.38)",
+          "libc6 (>= 2.39)",
           "libcap2 (>= 1:2.10)",
           "libcdb1 (>= 0.76)",
           "libedit2 (>= 2.11-20080614-0)",
           "libfstrm0 (>= 0.4.0)",
-          "libgcc-s1 (>= 3.0)",
+          "libgcc-s1 (>= 4.2)",
+          "libgnutls30t64 (>= 3.8.1)",
           "liblmdb0 (>= 0.9.7)",
-          "libluajit-5.1-2 (>= 2.1.0~beta3+dfsg-5.3) | libluajit-5.1-2 (>= 2.1.0+openresty)",
+          "libluajit-5.1-2 (>= 2.0.4) | libluajit-5.1-2 (>= 2.1.0+openresty)",
           "libnghttp2-14 (>= 1.49.0)",
           "libre2-11-absl20240722",
           "libsnmp40t64 (>= 5.9.4+dfsg)",
@@ -3480,9 +3481,12 @@
           "libssl3t64 (>= 3.0.0)",
           "libstdc++6 (>= 14)",
           "libsystemd0",
-          "libxdp1 (>= 1.2.0)"
+          "libxdp1 (>= 1.2.0)",
+          "systemd | systemd-standalone-sysusers | systemd-sysusers"
         ],
-        "recommends": [],
+        "recommends": [
+          "ca-certificates"
+        ],
         "suggests": [],
         "provides": [],
         "conflicts": [],

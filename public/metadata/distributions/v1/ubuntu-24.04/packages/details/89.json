@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "89",
   "items": [
@@ -629,19 +629,19 @@
     {
       "id": "890cddb5f2eaa12b0593",
       "name": "linux-modules-iwlwifi-oem-24.04c",
-      "version": "6.17.0",
-      "release": "1033.33",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "Extra drivers for iwlwifi for the oem flavour (transitional package)",
-      "description": "Extra drivers for iwlwifi for the oem flavour (transitional package)",
-      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-meta-oem-6.17",
+      "summary": "Extra drivers for iwlwifi for the oem-24.04c flavour (transitional package)",
+      "description": "Extra drivers for iwlwifi for the oem-24.04c flavour (transitional package)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-main-signed-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 10240,
+      "installedSize": 8192,
       "dependencies": {
         "requires": [
-          "linux-modules-iwlwifi-oem-24.04d"
+          "linux-modules-iwlwifi-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
@@ -743,7 +743,7 @@
       "id": "8912180f4499902cf3e3",
       "name": "linux-modules-nvidia-590-server-open-generic-6.8",
       "version": "6.8.0",
-      "release": "147.147+1",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-server-open for the generic flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-server-open for the generic flavour (dummy transitional package)",
@@ -767,7 +767,7 @@
       "id": "89128550c65cbbb0d191",
       "name": "linux-modules-nvidia-590-azure-fde-lts-24.04",
       "version": "6.8.0",
-      "release": "1069.76+2",
+      "release": "1072.79",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590 for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590 for the azure-fde flavour (dummy transitional package)",
@@ -858,6 +858,37 @@
         "recommends": [],
         "suggests": [],
         "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "891436819f04d9e34260",
+      "name": "linux-headers-6.8.0-1069-aws",
+      "version": "6.8.0",
+      "release": "1069.74",
+      "architecture": "amd64",
+      "summary": "Linux kernel headers for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Linux kernel headers for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-aws",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 28801024,
+      "dependencies": {
+        "requires": [
+          "libc6 (>= 2.38)",
+          "libelf1t64 (>= 0.144)",
+          "libssl3t64 (>= 3.0.0)",
+          "linux-aws-headers-6.8.0-1069",
+          "zlib1g (>= 1:1.2.3.3)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "linux-headers",
+          "linux-headers-3.0"
+        ],
         "conflicts": [],
         "replaces": []
       }
@@ -1011,7 +1042,7 @@
       "id": "8917c32c14d42b31150e",
       "name": "linux-tools-nvidia-7.0",
       "version": "7.0.0",
-      "release": "1024.25~24.04.1",
+      "release": "1025.26~24.04.1",
       "architecture": "amd64",
       "summary": "NVIDIA Linux kernel tools",
       "description": "NVIDIA Linux kernel tools",
@@ -1019,10 +1050,10 @@
       "sourcePackage": "linux-meta-nvidia-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 9216,
+      "installedSize": 10240,
       "dependencies": {
         "requires": [
-          "linux-tools-7.0.0-1024-nvidia"
+          "linux-tools-7.0.0-1025-nvidia"
         ],
         "recommends": [],
         "suggests": [],
@@ -1242,6 +1273,32 @@
         "replaces": [
           "libgphobos68-riscv64-cross"
         ]
+      }
+    },
+    {
+      "id": "891dd9dfe421ae2ca013",
+      "name": "linux-modules-7.0.0-43-generic",
+      "version": "7.0.0",
+      "release": "43.43~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel modules for version 7.0.0",
+      "description": "Linux kernel modules for version 7.0.0",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-hwe-7.0",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 164608000,
+      "dependencies": {
+        "requires": [
+          "linux-main-modules-v4l2loopback-7.0.0-43-generic",
+          "linux-main-modules-zfs-7.0.0-43-generic",
+          "wireless-regdb"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
       }
     },
     {
@@ -1484,7 +1541,7 @@
       "id": "89230b4e40499d01b7f7",
       "name": "linux-modules-nvidia-fs-nvidia-lowlatency",
       "version": "6.8.0",
-      "release": "1064.67.1",
+      "release": "1068.71.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-fs for the nvidia-lowlatency flavour",
       "description": "Extra drivers for nvidia-fs for the nvidia-lowlatency flavour",
@@ -1495,7 +1552,7 @@
       "installedSize": 17408,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-fs-6.8.0-1064-nvidia-lowlatency"
+          "linux-modules-nvidia-fs-6.8.0-1068-nvidia-lowlatency"
         ],
         "recommends": [],
         "suggests": [],
@@ -2942,7 +2999,7 @@
       "id": "8944be827c1e44a2abfa",
       "name": "linux-modules-nvidia-595-server-open-nvidia",
       "version": "6.8.0",
-      "release": "1064.67+1",
+      "release": "1068.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-server-open for the nvidia flavour",
       "description": "Extra drivers for nvidia-595-server-open for the nvidia flavour",
@@ -2953,7 +3010,7 @@
       "installedSize": 27648,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-server-open-6.8.0-1064-nvidia (= 6.8.0-1064.67+1)",
+          "linux-modules-nvidia-595-server-open-6.8.0-1068-nvidia (= 6.8.0-1068.71)",
           "nvidia-kernel-common-595-server (>= 595.91.07)"
         ],
         "recommends": [],
@@ -3001,7 +3058,7 @@
       "id": "8945bc0c9b76f54072ed",
       "name": "linux-modules-nvidia-580-nvidia-6.8",
       "version": "6.8.0",
-      "release": "1064.67+1",
+      "release": "1068.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580 for the nvidia-6.8 flavour",
       "description": "Extra drivers for nvidia-580 for the nvidia-6.8 flavour",
@@ -3012,7 +3069,7 @@
       "installedSize": 27648,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-6.8.0-1064-nvidia (= 6.8.0-1064.67+1)",
+          "linux-modules-nvidia-580-6.8.0-1068-nvidia (= 6.8.0-1068.71)",
           "nvidia-kernel-common-580 (>= 580.178.04)"
         ],
         "recommends": [],
@@ -3262,7 +3319,7 @@
       "id": "89509cfc175315178628",
       "name": "linux-modules-nvidia-595-open-gcp-6.8",
       "version": "6.8.0",
-      "release": "1071.79+2",
+      "release": "1074.82",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595-open for the gcp-6.8 flavour",
       "description": "Extra drivers for nvidia-595-open for the gcp-6.8 flavour",
@@ -3273,7 +3330,7 @@
       "installedSize": 25600,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-open-6.8.0-1071-gcp (= 6.8.0-1071.79+2)",
+          "linux-modules-nvidia-595-open-6.8.0-1074-gcp (= 6.8.0-1074.82)",
           "nvidia-kernel-common-595 (>= 595.99.02)"
         ],
         "recommends": [],
@@ -3771,7 +3828,7 @@
       "id": "895a4d0cd691c37126c4",
       "name": "linux-modules-nvidia-590-gke-6.8",
       "version": "6.8.0",
-      "release": "1066.74+2",
+      "release": "1069.78",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590 for the gke flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590 for the gke flavour (dummy transitional package)",
@@ -4062,7 +4119,7 @@
       "id": "8960da5366bc0abf731a",
       "name": "linux-modules-nvidia-535-server-gke-6.8",
       "version": "6.8.0",
-      "release": "1066.74+2",
+      "release": "1069.78",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-server for the gke flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-server for the gke flavour (dummy transitional package)",
@@ -5058,6 +5115,32 @@
       }
     },
     {
+      "id": "897b4cd22df2428d043e",
+      "name": "linux-modules-nvidia-580-open-6.8.0-1070-ibm",
+      "version": "6.8.0",
+      "release": "1070.71",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1070",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1070",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-ibm",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26263552,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1070-ibm | linux-image-unsigned-6.8.0-1070-ibm",
+          "nvidia-kernel-common-580 (<= 580.178.04-1)",
+          "nvidia-kernel-common-580 (>= 580.178.04)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "897b80017bffb9e3dacb",
       "name": "golang-github-kr-logfmt-dev",
       "version": "0.0~git20210122.19f9bcb",
@@ -6030,6 +6113,30 @@
       }
     },
     {
+      "id": "899664935819cefcad3e",
+      "name": "linux-gcp-headers-6.8.0-1073",
+      "version": "6.8.0",
+      "release": "1073.81",
+      "architecture": "amd64",
+      "summary": "Header files related to Linux kernel version 6.8.0",
+      "description": "Header files related to Linux kernel version 6.8.0",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-gcp",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 87036928,
+      "dependencies": {
+        "requires": [
+          "coreutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "8997b3d0cf52d0a3a7b0",
       "name": "linux-modules-nvidia-595-open-6.8.0-1060-aws",
       "version": "6.8.0",
@@ -6935,7 +7042,7 @@
       "id": "89b42e1bb0ba6c2158d2",
       "name": "linux-modules-evdi-unsigned-generic-7.0",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for evdi for the generic flavour",
       "description": "Extra drivers for evdi for the generic flavour",
@@ -6947,7 +7054,7 @@
       "dependencies": {
         "requires": [
           "kmod",
-          "linux-main-modules-evdi-unsigned-7.0.0-42-generic"
+          "linux-main-modules-evdi-unsigned-7.0.0-44-generic"
         ],
         "recommends": [],
         "suggests": [],
@@ -7061,7 +7168,7 @@
       "id": "89b9ecbb6270b09e5fed",
       "name": "linux-modules-nvidia-535-open-azure-fde",
       "version": "7.0.0",
-      "release": "1016.16~24.04.1+1",
+      "release": "1020.20~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-open for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-open for the azure-fde flavour (dummy transitional package)",
@@ -7273,7 +7380,7 @@
       "id": "89be6a9fb85bb4255f4e",
       "name": "linux-modules-nvidia-580-server-aws-edge",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580-server for the aws-edge flavour",
       "description": "Extra drivers for nvidia-580-server for the aws-edge flavour",
@@ -7284,7 +7391,7 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-server-7.0.0-1014-aws (= 7.0.0-1014.14~24.04.1+1)",
+          "linux-modules-nvidia-580-server-7.0.0-1018-aws (= 7.0.0-1018.19~24.04.1)",
           "nvidia-kernel-common-580-server (>= 580.178.04)"
         ],
         "recommends": [],
@@ -8237,7 +8344,7 @@
       "id": "89d51ebc5936da07af37",
       "name": "linux-source-6.8.0",
       "version": "6.8.0",
-      "release": "147.147",
+      "release": "151.151",
       "architecture": "all",
       "summary": "Linux kernel source for version 6.8.0 with Ubuntu patches",
       "description": "Linux kernel source for version 6.8.0 with Ubuntu patches",
@@ -8245,7 +8352,7 @@
       "sourcePackage": "linux",
       "category": "devel",
       "repository": "official",
-      "installedSize": 360691712,
+      "installedSize": 361619456,
       "dependencies": {
         "requires": [
           "binutils",
@@ -8291,6 +8398,48 @@
         "suggests": [],
         "provides": [],
         "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "89d61de3a9f2ce8d1c5a",
+      "name": "linux-image-7.0.0-1018-gcp",
+      "version": "7.0.0",
+      "release": "1018.20~24.04.1",
+      "architecture": "amd64",
+      "summary": "Signed kernel image gcp",
+      "description": "Signed kernel image gcp",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-signed-gcp-7.0",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 17250304,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-7.0.0-1018-gcp"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo"
+        ],
+        "suggests": [
+          "bpftool",
+          "linux-gcp-7.0-tools",
+          "linux-headers-7.0.0-1018-gcp",
+          "linux-perf"
+        ],
+        "provides": [
+          "fuse-module",
+          "linux-image",
+          "spl-dkms",
+          "spl-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-unsigned-7.0.0-1018-gcp"
+        ],
         "replaces": []
       }
     },
@@ -10062,6 +10211,30 @@
         "provides": [
           "libkpim5textedit5-23.08"
         ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "89feb4a5ba0d1057625d",
+      "name": "linux-tools-7.0.0-1025-nvidia",
+      "version": "7.0.0",
+      "release": "1025.26~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel version specific tools for version 7.0.0-1025",
+      "description": "Linux kernel version specific tools for version 7.0.0-1025",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-nvidia-7.0",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 226304,
+      "dependencies": {
+        "requires": [
+          "linux-nvidia-7.0-tools-7.0.0-1025"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }

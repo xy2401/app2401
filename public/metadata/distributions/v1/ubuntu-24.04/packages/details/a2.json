@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "a2",
   "items": [
@@ -899,7 +899,7 @@
       "id": "a218928895c4b2cba763",
       "name": "linux-modules-nvidia-595-generic-7.0",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595 for the generic-7.0 flavour",
       "description": "Extra drivers for nvidia-595 for the generic-7.0 flavour",
@@ -910,7 +910,7 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-7.0.0-42-generic (= 7.0.0-42.42~24.04.1)",
+          "linux-modules-nvidia-595-7.0.0-44-generic (= 7.0.0-44.44~24.04.1)",
           "nvidia-kernel-common-595 (>= 595.99.02)"
         ],
         "recommends": [],
@@ -1079,27 +1079,23 @@
     {
       "id": "a21e1169e43b97a0fded",
       "name": "linux-modules-usbio-oem-24.04d",
-      "version": "6.17.0",
-      "release": "1033.33",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "Extra drivers for usbio for the oem flavour",
-      "description": "Extra drivers for usbio for the oem flavour",
-      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-meta-oem-6.17",
+      "summary": "Extra drivers for usbio for the oem-24.04d flavour (transitional package)",
+      "description": "Extra drivers for usbio for the oem-24.04d flavour (transitional package)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-main-signed-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 10240,
+      "installedSize": 8192,
       "dependencies": {
         "requires": [
-          "linux-modules-usbio-6.17.0-1033-oem"
+          "linux-modules-usbio-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [
-          "intel-usbio-dkms (= 0~git202510282139.ee221eca-0ubuntu1)",
-          "usbio-modules (= 0~git202510282139.ee221eca-0ubuntu1)",
-          "usbio-prebuilt-kernel (= 0~git202510282139.ee221eca-0ubuntu1)"
-        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -1457,7 +1453,7 @@
       "id": "a228cc1a1e8c2e2ed8b4",
       "name": "linux-cloud-tools-azure-edge",
       "version": "7.0.0",
-      "release": "1017.17~24.04.1",
+      "release": "1020.21~24.04.2",
       "architecture": "amd64",
       "summary": "Linux kernel versioned cloud tools for Azure systems.",
       "description": "Linux kernel versioned cloud tools for Azure systems.",
@@ -1468,7 +1464,7 @@
       "installedSize": 9216,
       "dependencies": {
         "requires": [
-          "linux-cloud-tools-7.0.0-1017-azure"
+          "linux-cloud-tools-7.0.0-1020-azure"
         ],
         "recommends": [],
         "suggests": [],
@@ -2723,6 +2719,34 @@
       }
     },
     {
+      "id": "a248601820d6c2cb20a3",
+      "name": "linux-main-modules-ipu6-7.0.0-44-generic",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
+      "architecture": "amd64",
+      "summary": "Signed ipu6 module for 7.0.0-44",
+      "description": "Signed ipu6 module for 7.0.0-44",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-main-signed-hwe-7.0",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 239616,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-image-7.0.0-44-generic | linux-image-unsigned-7.0.0-44-generic"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "intel-ipu6-dkms",
+          "ipu6-modules"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "a249cad27020f72a0be0",
       "name": "linux-azure-fde-tools-6.8.0-1069",
       "version": "6.8.0",
@@ -2797,7 +2821,7 @@
       "id": "a24b58f0b6d2e40b57d4",
       "name": "sssd-ad-common",
       "version": "2.9.4",
-      "release": "1.1ubuntu6.8",
+      "release": "1.1ubuntu6.9",
       "architecture": "amd64",
       "summary": "System Security Services Daemon -- PAC responder",
       "description": "System Security Services Daemon -- PAC responder",
@@ -2819,8 +2843,8 @@
           "libtalloc2 (>= 2.0.4~git20101213)",
           "libtdb1 (>= 1.2.7+git20101214)",
           "libtevent0t64 (>= 0.15.0)",
-          "samba-libs (>> 2:4.19.5+dfsg-4ubuntu9.7~)",
-          "sssd-common (= 2.9.4-1.1ubuntu6.8)"
+          "samba-libs (>> 2:4.19.5+dfsg-4ubuntu9.8~)",
+          "sssd-common (= 2.9.4-1.1ubuntu6.9)"
         ],
         "recommends": [],
         "suggests": [],
@@ -3146,7 +3170,7 @@
       "id": "a256ba2bd576a0d7fd50",
       "name": "libboost1.83-all-dev",
       "version": "1.83.0",
-      "release": "2.1ubuntu3.2",
+      "release": "2.1ubuntu3.3",
       "architecture": "amd64",
       "summary": "Boost C++ Libraries development files (ALL)",
       "description": "Boost C++ Libraries development files (ALL)",
@@ -3755,6 +3779,30 @@
         "provides": [
           "libghc-postgresql-libpq-prof-0.9.5.0-196e2"
         ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "a26a1969f439ecbf62c4",
+      "name": "linux-tools-7.0.0-1017-aws",
+      "version": "7.0.0",
+      "release": "1017.18~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel version specific tools for version 7.0.0-1017",
+      "description": "Linux kernel version specific tools for version 7.0.0-1017",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-aws-7.0",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 773120,
+      "dependencies": {
+        "requires": [
+          "linux-aws-7.0-tools-7.0.0-1017"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -5018,6 +5066,30 @@
       }
     },
     {
+      "id": "a28b3637ec547b5d9deb",
+      "name": "linux-objects-nvidia-595-server-6.8.0-1069-ibm",
+      "version": "6.8.0",
+      "release": "1069.70",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1069 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1069 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-ibm",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 185126912,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "a28d59df616724b5a7a3",
       "name": "librocfft0",
       "version": "5.7.1",
@@ -5038,6 +5110,32 @@
           "libgcc-s1 (>= 3.0)",
           "libsqlite3-0 (>= 3.36.0)",
           "libstdc++6 (>= 13.1)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "a28df158351e46b28983",
+      "name": "linux-modules-nvidia-595-open-6.8.0-1074-gcp",
+      "version": "6.8.0",
+      "release": "1074.82",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1074",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1074",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-gcp",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26366976,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1074-gcp | linux-image-unsigned-6.8.0-1074-gcp",
+          "nvidia-kernel-common-595 (<= 595.99.02-1)",
+          "nvidia-kernel-common-595 (>= 595.99.02)"
         ],
         "recommends": [],
         "suggests": [],
@@ -5983,7 +6081,7 @@
       "id": "a2a7b22019b15b72cbf4",
       "name": "linux-oem-20.04d",
       "version": "6.8.0",
-      "release": "147.147",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Complete OEM Linux kernel and headers (dummy transitional package)",
       "description": "Complete OEM Linux kernel and headers (dummy transitional package)",
@@ -6778,7 +6876,7 @@
       "id": "a2bde486d66af3ac417a",
       "name": "linux-modules-nvidia-595-azure-edge",
       "version": "7.0.0",
-      "release": "1017.17~24.04.1+1",
+      "release": "1020.21~24.04.2",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-595 for the azure-edge flavour",
       "description": "Extra drivers for nvidia-595 for the azure-edge flavour",
@@ -6789,7 +6887,7 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-595-7.0.0-1017-azure (= 7.0.0-1017.17~24.04.1+1)",
+          "linux-modules-nvidia-595-7.0.0-1020-azure (= 7.0.0-1020.21~24.04.2)",
           "nvidia-kernel-common-595 (>= 595.99.02)"
         ],
         "recommends": [],
@@ -7150,7 +7248,7 @@
       "id": "a2c5433fc4d430bea508",
       "name": "linux-tools-intel-iotg",
       "version": "6.8.0",
-      "release": "147.147",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Intel-Iotg Linux kernel tools (transitional package)",
       "description": "Intel-Iotg Linux kernel tools (transitional package)",
@@ -7442,7 +7540,7 @@
       "id": "a2d0e1439b2b826a27ef",
       "name": "linux-cloud-tools-azure-fde",
       "version": "7.0.0",
-      "release": "1016.16~24.04.1",
+      "release": "1020.20~24.04.1",
       "architecture": "amd64",
       "summary": "Linux kernel versioned cloud tools for Azure systems.",
       "description": "Linux kernel versioned cloud tools for Azure systems.",
@@ -7453,7 +7551,7 @@
       "installedSize": 9216,
       "dependencies": {
         "requires": [
-          "linux-cloud-tools-7.0.0-1016-azure-fde"
+          "linux-cloud-tools-7.0.0-1020-azure-fde"
         ],
         "recommends": [],
         "suggests": [],
@@ -8132,6 +8230,51 @@
       }
     },
     {
+      "id": "a2e4267d833e450a1003",
+      "name": "linux-image-unsigned-6.8.0-1069-gke",
+      "version": "6.8.0",
+      "release": "1069.78",
+      "architecture": "amd64",
+      "summary": "Linux kernel image for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Linux kernel image for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-gke",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 16288768,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-6.8.0-1069-gke"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo"
+        ],
+        "suggests": [
+          "fdutils",
+          "initramfs-tools | linux-initramfs-tool",
+          "linux-gke-doc-6.8.0 | linux-gke-source-6.8.0",
+          "linux-gke-tools",
+          "linux-headers-6.8.0-1069-gke"
+        ],
+        "provides": [
+          "fuse-module",
+          "linux-image",
+          "spl-dkms",
+          "spl-modules",
+          "v4l2loopback-dkms",
+          "v4l2loopback-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-6.8.0-1069-gke"
+        ],
+        "replaces": []
+      }
+    },
+    {
       "id": "a2e462c6361adc52ed5b",
       "name": "libnamespace-autoclean-perl",
       "version": "0.29",
@@ -8604,7 +8747,7 @@
       "id": "a2f2db37c7bafbdef1fb",
       "name": "linux-modules-nvidia-610-aws",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-610 for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-610 for the aws flavour (dummy transitional package)",
@@ -8777,6 +8920,28 @@
           "libc6 (>= 2.38)",
           "libcupsfilters2t64 (>= 2.0~b4-0ubuntu1)"
         ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "a2f923a539361afe7e13",
+      "name": "linux-buildinfo-6.8.0-1067-nvidia-lowlatency",
+      "version": "6.8.0",
+      "release": "1067.70.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel buildinfo for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Linux kernel buildinfo for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-nvidia-lowlatency",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 3607552,
+      "dependencies": {
+        "requires": [],
         "recommends": [],
         "suggests": [],
         "provides": [],

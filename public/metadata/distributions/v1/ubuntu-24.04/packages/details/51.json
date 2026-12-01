@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "51",
   "items": [
@@ -129,7 +129,7 @@
       "id": "5102a88f64c5aa3e124b",
       "name": "linux-tools-gcp-lts-24.04",
       "version": "6.8.0",
-      "release": "1071.79",
+      "release": "1074.82",
       "architecture": "amd64",
       "summary": "Google Cloud Platform (GCP) Linux kernel tools",
       "description": "Google Cloud Platform (GCP) Linux kernel tools",
@@ -140,7 +140,7 @@
       "installedSize": 14336,
       "dependencies": {
         "requires": [
-          "linux-tools-6.8.0-1071-gcp"
+          "linux-tools-6.8.0-1074-gcp"
         ],
         "recommends": [],
         "suggests": [],
@@ -758,7 +758,7 @@
       "id": "511231f4fe983b9cbfd2",
       "name": "libicu74",
       "version": "74.2",
-      "release": "1ubuntu3.1",
+      "release": "1ubuntu3.2",
       "architecture": "amd64",
       "summary": "International Components for Unicode",
       "description": "International Components for Unicode",
@@ -2033,7 +2033,7 @@
       "id": "5130b292c0c02e037f23",
       "name": "linux-modules-evdi-unsigned-generic-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for evdi for the generic flavour",
       "description": "Extra drivers for evdi for the generic flavour",
@@ -2045,7 +2045,7 @@
       "dependencies": {
         "requires": [
           "kmod",
-          "linux-main-modules-evdi-unsigned-7.0.0-42-generic"
+          "linux-main-modules-evdi-unsigned-7.0.0-44-generic"
         ],
         "recommends": [],
         "suggests": [],
@@ -2890,6 +2890,37 @@
       }
     },
     {
+      "id": "5144730de624b4b16604",
+      "name": "rust-1.97-doc",
+      "version": "1.97.1+dfsg~24.04",
+      "release": "0ubuntu1~24.04.1",
+      "architecture": "all",
+      "summary": "Rust systems programming language - Documentation",
+      "description": "Rust systems programming language - Documentation",
+      "homepage": "http://www.rust-lang.org/",
+      "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+      "sourcePackage": "rustc-1.97",
+      "category": "universe/doc",
+      "repository": "official",
+      "installedSize": 730071040,
+      "dependencies": {
+        "requires": [
+          "fonts-font-awesome",
+          "fonts-open-sans",
+          "libjs-highlight.js",
+          "libjs-jquery",
+          "libjs-mathjax"
+        ],
+        "recommends": [
+          "cargo-1.97-doc"
+        ],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "5144ba008f8a51754b8d",
       "name": "linux-objects-nvidia-535-6.17.0-35-generic",
       "version": "6.17.0",
@@ -3378,19 +3409,19 @@
     {
       "id": "5150f33913652873e07a",
       "name": "linux-oem-24.04b",
-      "version": "6.17.0",
-      "release": "1033.33",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Complete OEM Linux kernel and headers (transitional package)",
       "description": "Complete OEM Linux kernel and headers (transitional package)",
       "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-meta-oem-6.17",
+      "sourcePackage": "linux-meta-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 10240,
+      "installedSize": 9216,
       "dependencies": {
         "requires": [
-          "linux-oem-24.04d"
+          "linux-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
@@ -4530,7 +4561,7 @@
       "id": "516f093f17112b3a81c6",
       "name": "rsyslog-relp",
       "version": "8.2312.0",
-      "release": "3ubuntu9.4",
+      "release": "3ubuntu9.5",
       "architecture": "amd64",
       "summary": "RELP protocol support for rsyslog",
       "description": "RELP protocol support for rsyslog",
@@ -4544,7 +4575,7 @@
         "requires": [
           "libc6 (>= 2.32)",
           "librelp0 (>= 1.5.0)",
-          "rsyslog (= 8.2312.0-3ubuntu9.4)"
+          "rsyslog (= 8.2312.0-3ubuntu9.5)"
         ],
         "recommends": [],
         "suggests": [],
@@ -6563,6 +6594,34 @@
       }
     },
     {
+      "id": "51a8e64dbd75a55f4394",
+      "name": "linux-modules-nvidia-580-server-6.8.0-1069-aws",
+      "version": "6.8.0",
+      "release": "1069.74",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1069",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1069",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-aws",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 34816,
+      "dependencies": {
+        "requires": [
+          "debconf (>= 0.5) | debconf-2.0",
+          "linux-image-6.8.0-1069-aws | linux-image-unsigned-6.8.0-1069-aws",
+          "linux-objects-nvidia-580-server-6.8.0-1069-aws (= 6.8.0-1069.74)",
+          "linux-signatures-nvidia-6.8.0-1069-aws (= 6.8.0-1069.74)",
+          "nvidia-kernel-common-580-server (>= 580.178.04)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "51a94d5d982a2521e5dc",
       "name": "xserver-xorg-video-nvidia-590",
       "version": "590.48.01",
@@ -6590,12 +6649,12 @@
     {
       "id": "51a98109c97bf426cf28",
       "name": "openjdk-11-demo",
-      "version": "11.0.32.1+1",
-      "release": "1ubuntu1~24.04",
+      "version": "11.0.33.1+1",
+      "release": "1ubuntu1~24.04.1",
       "architecture": "amd64",
       "summary": "Java runtime based on OpenJDK (demos and examples)",
       "description": "Java runtime based on OpenJDK (demos and examples)",
-      "homepage": "https://openjdk.java.net/",
+      "homepage": "https://openjdk.org/",
       "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
       "sourcePackage": "openjdk-lts",
       "category": "universe/java",
@@ -6603,7 +6662,7 @@
       "installedSize": 5979136,
       "dependencies": {
         "requires": [
-          "openjdk-11-jre (= 11.0.32.1+1-1ubuntu1~24.04)"
+          "openjdk-11-jre (= 11.0.33.1+1-1ubuntu1~24.04.1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -6668,6 +6727,34 @@
           "libc6 (>= 2.34)",
           "libcap2 (>= 1:2.10)",
           "libltdl7 (>= 2.4.7)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "51acc77d57b812c62688",
+      "name": "linux-modules-nvidia-580-server-7.0.0-1017-aws",
+      "version": "7.0.0",
+      "release": "1017.18~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1017",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1017",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-aws-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27648,
+      "dependencies": {
+        "requires": [
+          "debconf (>= 0.5) | debconf-2.0",
+          "linux-image-7.0.0-1017-aws | linux-image-unsigned-7.0.0-1017-aws",
+          "linux-objects-nvidia-580-server-7.0.0-1017-aws (= 7.0.0-1017.18~24.04.1)",
+          "linux-signatures-nvidia-7.0.0-1017-aws (= 7.0.0-1017.18~24.04.1)",
+          "nvidia-kernel-common-580-server (>= 580.178.04)"
         ],
         "recommends": [],
         "suggests": [],
@@ -7091,7 +7178,7 @@
       "id": "51b97d2b2ac6cde689b2",
       "name": "linux-headers-nvidia-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "1024.25~24.04.1",
+      "release": "1025.26~24.04.1",
       "architecture": "amd64",
       "summary": "NVIDIA Linux kernel headers",
       "description": "NVIDIA Linux kernel headers",
@@ -7099,10 +7186,10 @@
       "sourcePackage": "linux-meta-nvidia-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 9216,
+      "installedSize": 10240,
       "dependencies": {
         "requires": [
-          "linux-headers-7.0.0-1024-nvidia"
+          "linux-headers-7.0.0-1025-nvidia"
         ],
         "recommends": [],
         "suggests": [],
@@ -7539,6 +7626,34 @@
         "recommends": [],
         "suggests": [],
         "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "51c93d7ed896cda938b3",
+      "name": "linux-main-modules-vision-7.0.0-44-generic",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
+      "architecture": "amd64",
+      "summary": "Signed vision module for 7.0.0-44",
+      "description": "Signed vision module for 7.0.0-44",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-main-signed-hwe-7.0",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 37888,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-image-7.0.0-44-generic | linux-image-unsigned-7.0.0-44-generic"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "intel-vision-dkms",
+          "vision-modules"
+        ],
         "conflicts": [],
         "replaces": []
       }
@@ -8020,10 +8135,39 @@
       }
     },
     {
+      "id": "51d740a97263cf4c1287",
+      "name": "rustfmt-1.97",
+      "version": "1.97.1+dfsg~24.04",
+      "release": "0ubuntu1~24.04.1",
+      "architecture": "amd64",
+      "summary": "Rust formatting helper",
+      "description": "Rust formatting helper",
+      "homepage": "http://www.rust-lang.org/",
+      "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+      "sourcePackage": "rustc-1.97",
+      "category": "universe/devel",
+      "repository": "official",
+      "installedSize": 6970368,
+      "dependencies": {
+        "requires": [
+          "libc6 (>= 2.39)",
+          "libgcc-s1 (>= 4.2)",
+          "libstd-rust-1.97 (= 1.97.1+dfsg~24.04-0ubuntu1~24.04.1)"
+        ],
+        "recommends": [
+          "cargo-1.97"
+        ],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "51d7c3440ef4e12305af",
       "name": "linux-modules-nvidia-610-open-gcp-edge",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+2",
+      "release": "1018.20~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-610-open for the gcp flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-610-open for the gcp flavour (dummy transitional package)",
@@ -8249,7 +8393,7 @@
       "id": "51de007ea8492635a8b9",
       "name": "linux-modules-nvidia-575-open-azure-fde",
       "version": "7.0.0",
-      "release": "1016.16~24.04.1+1",
+      "release": "1020.20~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-open for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-open for the azure-fde flavour (dummy transitional package)",
@@ -9574,7 +9718,7 @@
       "id": "51f7436ae16271ecb3c2",
       "name": "linux-modules-nvidia-580-server-open-nvidia-6.8",
       "version": "6.8.0",
-      "release": "1064.67+1",
+      "release": "1068.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580-server-open for the nvidia-6.8 flavour",
       "description": "Extra drivers for nvidia-580-server-open for the nvidia-6.8 flavour",
@@ -9585,7 +9729,7 @@
       "installedSize": 27648,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-server-open-6.8.0-1064-nvidia (= 6.8.0-1064.67+1)",
+          "linux-modules-nvidia-580-server-open-6.8.0-1068-nvidia (= 6.8.0-1068.71)",
           "nvidia-kernel-common-580-server (>= 580.178.04)"
         ],
         "recommends": [],
@@ -9837,7 +9981,7 @@
       "id": "51fbe4e4f5a85b23a64d",
       "name": "exim4-config",
       "version": "4.97",
-      "release": "4ubuntu4.8",
+      "release": "4ubuntu4.10",
       "architecture": "all",
       "summary": "configuration for the Exim MTA (v4)",
       "description": "configuration for the Exim MTA (v4)",
@@ -9846,7 +9990,7 @@
       "sourcePackage": "exim4",
       "category": "mail",
       "repository": "official",
-      "installedSize": 931840,
+      "installedSize": 932864,
       "dependencies": {
         "requires": [
           "adduser",

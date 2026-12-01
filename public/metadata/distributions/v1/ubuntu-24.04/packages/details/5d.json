@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "5d",
   "items": [
@@ -545,7 +545,7 @@
       "id": "5d09c24013eb3e578f7a",
       "name": "libsasl2-2",
       "version": "2.1.28+dfsg1",
-      "release": "5ubuntu3.1",
+      "release": "5ubuntu3.2",
       "architecture": "amd64",
       "summary": "Cyrus SASL - authentication abstraction library",
       "description": "Cyrus SASL - authentication abstraction library",
@@ -558,11 +558,11 @@
       "dependencies": {
         "requires": [
           "libc6 (>= 2.38)",
-          "libsasl2-modules-db (>= 2.1.28+dfsg1-5ubuntu3.1)",
+          "libsasl2-modules-db (>= 2.1.28+dfsg1-5ubuntu3.2)",
           "libssl3t64 (>= 3.0.0)"
         ],
         "recommends": [
-          "libsasl2-modules (>= 2.1.28+dfsg1-5ubuntu3.1)"
+          "libsasl2-modules (>= 2.1.28+dfsg1-5ubuntu3.2)"
         ],
         "suggests": [],
         "provides": [],
@@ -1523,7 +1523,7 @@
       "id": "5d2335fd1e96ed6f9cdf",
       "name": "frr",
       "version": "8.4.4",
-      "release": "1.1ubuntu6.7",
+      "release": "1.1ubuntu6.8",
       "architecture": "amd64",
       "summary": "FRRouting suite of internet protocols (BGP, OSPF, IS-IS, ...)",
       "description": "FRRouting suite of internet protocols (BGP, OSPF, IS-IS, ...)",
@@ -3698,7 +3698,7 @@
       "id": "5d59b024b39113c10c3e",
       "name": "linux-azure-fde-6.8",
       "version": "6.8.0",
-      "release": "1069.76",
+      "release": "1072.79",
       "architecture": "amd64",
       "summary": "Complete Linux kernel for Azure systems (kernel.efi).",
       "description": "Complete Linux kernel for Azure systems (kernel.efi).",
@@ -3709,10 +3709,10 @@
       "installedSize": 10240,
       "dependencies": {
         "requires": [
-          "linux-cloud-tools-azure-fde-6.8 (= 6.8.0-1069.76)",
-          "linux-headers-azure-fde-6.8 (= 6.8.0-1069.76)",
-          "linux-image-azure-fde-6.8 (= 6.8.0-1069.76)",
-          "linux-tools-azure-fde-6.8 (= 6.8.0-1069.76)"
+          "linux-cloud-tools-azure-fde-6.8 (= 6.8.0-1072.79)",
+          "linux-headers-azure-fde-6.8 (= 6.8.0-1072.79)",
+          "linux-image-azure-fde-6.8 (= 6.8.0-1072.79)",
+          "linux-tools-azure-fde-6.8 (= 6.8.0-1072.79)"
         ],
         "recommends": [],
         "suggests": [],
@@ -4077,6 +4077,30 @@
       }
     },
     {
+      "id": "5d660d6e04c8f1d06a90",
+      "name": "linux-objects-nvidia-580-server-7.0.0-1018-aws",
+      "version": "7.0.0",
+      "release": "1018.19~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1018 (objects)",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1018 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-aws-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 198407168,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "5d67073e07f8b0c08151",
       "name": "linux-objects-nvidia-595-open-7.0.0-42-generic",
       "version": "7.0.0",
@@ -4321,7 +4345,7 @@
       "id": "5d6b624e2ae47faad2ac",
       "name": "libc-bin",
       "version": "2.39",
-      "release": "0ubuntu8.9",
+      "release": "0ubuntu8.12",
       "architecture": "amd64",
       "summary": "GNU C Library: Binaries",
       "description": "GNU C Library: Binaries",
@@ -4330,7 +4354,7 @@
       "sourcePackage": "glibc",
       "category": "libs",
       "repository": "official",
-      "installedSize": 2236416,
+      "installedSize": 2237440,
       "dependencies": {
         "requires": [
           "libc6 (<< 2.40)",
@@ -6287,7 +6311,7 @@
       "id": "5d968cb3683519bb2184",
       "name": "libnvidia-decode-470-server",
       "version": "470.256.02",
-      "release": "0ubuntu0.24.04.5",
+      "release": "0ubuntu0.24.04.6",
       "architecture": "amd64",
       "summary": "NVIDIA Video Decoding runtime libraries",
       "description": "NVIDIA Video Decoding runtime libraries",
@@ -6296,16 +6320,25 @@
       "sourcePackage": "nvidia-graphics-drivers-470-server",
       "category": "restricted/libs",
       "repository": "official",
-      "installedSize": 19456,
+      "installedSize": 6253568,
       "dependencies": {
         "requires": [
-          "libnvidia-decode-535"
+          "libc6 (>= 2.34)",
+          "libnvidia-compute-470-server (= 470.256.02-0ubuntu0.24.04.6)",
+          "libx11-6",
+          "libxext6"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
+        "provides": [
+          "libnvidia-decode"
+        ],
+        "conflicts": [
+          "libnvidia-decode"
+        ],
+        "replaces": [
+          "libnvidia-decode"
+        ]
       }
     },
     {
@@ -6678,7 +6711,7 @@
       "id": "5daa2c029841cc5cab4d",
       "name": "linux-modules-nvidia-570-server-open-generic-6.8",
       "version": "6.8.0",
-      "release": "147.147+1",
+      "release": "151.151",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-server-open for the generic flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-server-open for the generic flavour (dummy transitional package)",
@@ -7091,6 +7124,30 @@
           "linux-image-6.8.0-1056-azure | linux-image-unsigned-6.8.0-1056-azure",
           "nvidia-kernel-common-580 (<= 580.159.03-1)",
           "nvidia-kernel-common-580 (>= 580.159.03)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "5dae9d454da6ac335b78",
+      "name": "linux-objects-nvidia-595-server-open-6.8.0-1070-ibm",
+      "version": "6.8.0",
+      "release": "1070.71",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1070 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1070 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-ibm",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26355712,
+      "dependencies": {
+        "requires": [
+          "binutils"
         ],
         "recommends": [],
         "suggests": [],
@@ -8145,6 +8202,56 @@
       }
     },
     {
+      "id": "5dcdb416079156f2114b",
+      "name": "linux-objects-nvidia-595-server-7.0.0-1018-aws",
+      "version": "7.0.0",
+      "release": "1018.19~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1018 (objects)",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1018 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-aws-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 185928704,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "5dce81530f0759e6b3c4",
+      "name": "linux-modules-nvidia-615-server-open-6.8.0-1073-azure",
+      "version": "6.8.0",
+      "release": "1073.82",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1073",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1073",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-azure",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27838464,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1073-azure | linux-image-unsigned-6.8.0-1073-azure",
+          "nvidia-kernel-common-615-server (<= 615.71.09-1)",
+          "nvidia-kernel-common-615-server (>= 615.71.09)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "5dcfba04ad52164c068a",
       "name": "golang-github-vmihailenco-tagparser.v2-dev",
       "version": "2.0.0",
@@ -8726,6 +8833,32 @@
         "provides": [
           "libmedimportcxx-dev"
         ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "5de0462347a95d7523b0",
+      "name": "linux-modules-nvidia-580-open-6.8.0-1072-azure-fde",
+      "version": "6.8.0",
+      "release": "1072.79",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1072",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1072",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-azure-fde",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26263552,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1072-azure-fde | linux-image-unsigned-6.8.0-1072-azure-fde",
+          "nvidia-kernel-common-580 (<= 580.178.04-1)",
+          "nvidia-kernel-common-580 (>= 580.178.04)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }

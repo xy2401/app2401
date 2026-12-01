@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-01T11:20:15.000Z",
+  "generatedAt": "2026-12-01T22:47:09.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "52",
   "items": [
@@ -321,7 +321,7 @@
       "id": "5208bbe4d028bb178825",
       "name": "linux-modules-nvidia-570-server-open-aws-edge",
       "version": "7.0.0",
-      "release": "1014.14~24.04.1+1",
+      "release": "1018.19~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-server-open for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-server-open for the aws flavour (dummy transitional package)",
@@ -432,7 +432,7 @@
       "id": "520c32ea14b2d9697314",
       "name": "linux-modules-evdi-unsigned-generic-hwe-24.04",
       "version": "7.0.0",
-      "release": "42.42~24.04.1",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for evdi for the generic flavour",
       "description": "Extra drivers for evdi for the generic flavour",
@@ -444,7 +444,7 @@
       "dependencies": {
         "requires": [
           "kmod",
-          "linux-main-modules-evdi-unsigned-7.0.0-42-generic"
+          "linux-main-modules-evdi-unsigned-7.0.0-44-generic"
         ],
         "recommends": [],
         "suggests": [],
@@ -1135,7 +1135,7 @@
       "id": "521e7240192c1b45d068",
       "name": "libjq1",
       "version": "1.7.1",
-      "release": "3ubuntu0.24.04.2",
+      "release": "3ubuntu0.24.04.3",
       "architecture": "amd64",
       "summary": "lightweight and flexible command-line JSON processor - shared library",
       "description": "lightweight and flexible command-line JSON processor - shared library",
@@ -1144,7 +1144,7 @@
       "sourcePackage": "jq",
       "category": "utils",
       "repository": "official",
-      "installedSize": 367616,
+      "installedSize": 371712,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.39)",
@@ -1792,6 +1792,32 @@
       }
     },
     {
+      "id": "522f4b8b0ae66a666ffb",
+      "name": "linux-modules-nvidia-615-open-6.8.0-1074-azure",
+      "version": "6.8.0",
+      "release": "1074.83",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1074",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1074",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-azure",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27838464,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1074-azure | linux-image-unsigned-6.8.0-1074-azure",
+          "nvidia-kernel-common-615 (<= 615.71.09-1)",
+          "nvidia-kernel-common-615 (>= 615.71.09)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "523055a60378eb7aff3b",
       "name": "bwidget",
       "version": "1.9.16",
@@ -2206,7 +2232,7 @@
       "id": "523c61433926e2da38a0",
       "name": "linux-modules-nvidia-580-server-open-nvidia-hwe-24.04",
       "version": "7.0.0",
-      "release": "1024.25~24.04.1",
+      "release": "1025.26~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580-server-open for the nvidia-hwe-24.04 flavour",
       "description": "Extra drivers for nvidia-580-server-open for the nvidia-hwe-24.04 flavour",
@@ -2217,7 +2243,7 @@
       "installedSize": 19456,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-server-open-7.0.0-1024-nvidia (= 7.0.0-1024.25~24.04.1)",
+          "linux-modules-nvidia-580-server-open-7.0.0-1025-nvidia (= 7.0.0-1025.26~24.04.1)",
           "nvidia-kernel-common-580-server (>= 580.178.04)"
         ],
         "recommends": [],
@@ -3173,7 +3199,7 @@
       "id": "5253a07f52c2d662c02d",
       "name": "libnvidia-fbc1-470-server",
       "version": "470.256.02",
-      "release": "0ubuntu0.24.04.5",
+      "release": "0ubuntu0.24.04.6",
       "architecture": "amd64",
       "summary": "NVIDIA OpenGL-based Framebuffer Capture runtime library",
       "description": "NVIDIA OpenGL-based Framebuffer Capture runtime library",
@@ -3182,16 +3208,25 @@
       "sourcePackage": "nvidia-graphics-drivers-470-server",
       "category": "restricted/libs",
       "repository": "official",
-      "installedSize": 19456,
+      "installedSize": 155648,
       "dependencies": {
         "requires": [
-          "libnvidia-fbc1-535"
+          "libc6 (>= 2.34)",
+          "libgl1",
+          "libx11-6",
+          "libxext6"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
+        "provides": [
+          "libnvidia-fbc1"
+        ],
+        "conflicts": [
+          "libnvidia-fbc1"
+        ],
+        "replaces": [
+          "libnvidia-fbc1"
+        ]
       }
     },
     {
@@ -3663,27 +3698,23 @@
     {
       "id": "526002c3de9c660c2fe3",
       "name": "linux-modules-ipu6-oem-24.04",
-      "version": "6.17.0",
-      "release": "1033.33",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "Extra drivers for ipu6 for the oem flavour",
-      "description": "Extra drivers for ipu6 for the oem flavour",
-      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-meta-oem-6.17",
+      "summary": "Extra drivers for ipu6 for the oem-24.04 flavour (transitional package)",
+      "description": "Extra drivers for ipu6 for the oem-24.04 flavour (transitional package)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-main-signed-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 10240,
+      "installedSize": 8192,
       "dependencies": {
         "requires": [
-          "linux-modules-ipu6-6.17.0-1033-oem"
+          "linux-modules-ipu6-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [
-          "intel-ipu6-dkms (= 0~git202603270946.51fe7248-0ubuntu1)",
-          "ipu6-modules (= 0~git202603270946.51fe7248-0ubuntu1)",
-          "ipu6-prebuilt-kernel (= 0~git202603270946.51fe7248-0ubuntu1)"
-        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -3882,7 +3913,7 @@
       "id": "5267b838788d1f9a02bf",
       "name": "libnma-gtk4-0",
       "version": "1.10.6",
-      "release": "3build2",
+      "release": "3ubuntu0.1",
       "architecture": "amd64",
       "summary": "NetworkManager GUI GTK4 library",
       "description": "NetworkManager GUI GTK4 library",
@@ -3898,10 +3929,10 @@
           "libcairo2 (>= 1.2.4)",
           "libgck-2-2 (>= 4.0.0)",
           "libgcr-4-4 (>= 3.8.0)",
-          "libglib2.0-0 (>= 2.38.0)",
+          "libglib2.0-0t64 (>= 2.38.0)",
           "libgtk-4-1 (>= 4.0.0)",
           "libnm0 (>= 1.8.0)",
-          "libnma-common (= 1.10.6-3build2)"
+          "libnma-common (= 1.10.6-3ubuntu0.1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -4955,6 +4986,30 @@
       }
     },
     {
+      "id": "527ff3ca411f1e3630c6",
+      "name": "linux-cloud-tools-6.8.0-1073-azure",
+      "version": "6.8.0",
+      "release": "1073.82",
+      "architecture": "amd64",
+      "summary": "Linux kernel version specific cloud tools for version 6.8.0-1073",
+      "description": "Linux kernel version specific cloud tools for version 6.8.0-1073",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-azure",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 973824,
+      "dependencies": {
+        "requires": [
+          "linux-azure-cloud-tools-6.8.0-1073"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "5281bdee270bef832cfd",
       "name": "libactivemq-java",
       "version": "5.17.6+dfsg",
@@ -5139,7 +5194,7 @@
       "id": "5288cef9ba78d04e18b6",
       "name": "linux-modules-nvidia-590-ibm-classic",
       "version": "6.8.0",
-      "release": "1067.68+2",
+      "release": "1070.71",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590 for the ibm flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590 for the ibm flavour (dummy transitional package)",
@@ -6178,7 +6233,7 @@
       "id": "52aa41dfea896374623d",
       "name": "libboost-program-options1.83-dev",
       "version": "1.83.0",
-      "release": "2.1ubuntu3.2",
+      "release": "2.1ubuntu3.3",
       "architecture": "amd64",
       "summary": "program options library for C++",
       "description": "program options library for C++",
@@ -6190,8 +6245,8 @@
       "installedSize": 3369984,
       "dependencies": {
         "requires": [
-          "libboost-program-options1.83.0 (= 1.83.0-2.1ubuntu3.2)",
-          "libboost1.83-dev (= 1.83.0-2.1ubuntu3.2)"
+          "libboost-program-options1.83.0 (= 1.83.0-2.1ubuntu3.3)",
+          "libboost1.83-dev (= 1.83.0-2.1ubuntu3.3)"
         ],
         "recommends": [],
         "suggests": [],
@@ -6513,7 +6568,7 @@
       "id": "52b498b16ec6733f4642",
       "name": "linux-cloud-tools-azure-fde-6.8",
       "version": "6.8.0",
-      "release": "1069.76",
+      "release": "1072.79",
       "architecture": "amd64",
       "summary": "Linux kernel versioned cloud tools for Azure systems.",
       "description": "Linux kernel versioned cloud tools for Azure systems.",
@@ -6524,7 +6579,7 @@
       "installedSize": 10240,
       "dependencies": {
         "requires": [
-          "linux-cloud-tools-6.8.0-1069-azure-fde"
+          "linux-cloud-tools-6.8.0-1072-azure-fde"
         ],
         "recommends": [],
         "suggests": [],
@@ -7536,7 +7591,7 @@
       "id": "52ce23be6daa86294d2b",
       "name": "linux-image-nvidia-lowlatency",
       "version": "6.8.0",
-      "release": "1064.67.1",
+      "release": "1068.71.1",
       "architecture": "amd64",
       "summary": "Nvidia Low Latency Linux kernel image",
       "description": "Nvidia Low Latency Linux kernel image",
@@ -7550,9 +7605,9 @@
           "amd64-microcode",
           "intel-microcode",
           "linux-firmware",
-          "linux-image-6.8.0-1064-nvidia-lowlatency",
-          "linux-modules-extra-6.8.0-1064-nvidia-lowlatency",
-          "linux-modules-nvidia-fs-6.8.0-1064-nvidia-lowlatency"
+          "linux-image-6.8.0-1068-nvidia-lowlatency",
+          "linux-modules-extra-6.8.0-1068-nvidia-lowlatency",
+          "linux-modules-nvidia-fs-6.8.0-1068-nvidia-lowlatency"
         ],
         "recommends": [
           "thermald"
@@ -7560,8 +7615,8 @@
         "suggests": [],
         "provides": [
           "spl-modules (= 2.2.2-0ubuntu9.5)",
-          "v4l2loopback-modules (= 0.12.7-2ubuntu5.1)",
-          "virtualbox-guest-modules (= 6.8.0-1064)",
+          "v4l2loopback-modules (= 0.12.7-2ubuntu5.2)",
+          "virtualbox-guest-modules (= 6.8.0-1068)",
           "wireguard-modules (= 1.0.0)",
           "zfs-modules (= 2.2.2-0ubuntu9.5)"
         ],
@@ -8355,27 +8410,23 @@
     {
       "id": "52e665f8fe4ab64ba1a6",
       "name": "linux-modules-vision-oem-24.04d",
-      "version": "6.17.0",
-      "release": "1033.33",
+      "version": "7.0.0",
+      "release": "44.44~24.04.1",
       "architecture": "amd64",
-      "summary": "Extra drivers for vision for the oem flavour",
-      "description": "Extra drivers for vision for the oem flavour",
-      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
-      "sourcePackage": "linux-meta-oem-6.17",
+      "summary": "Extra drivers for vision for the oem-24.04d flavour (transitional package)",
+      "description": "Extra drivers for vision for the oem-24.04d flavour (transitional package)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-main-signed-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 10240,
+      "installedSize": 8192,
       "dependencies": {
         "requires": [
-          "linux-modules-vision-6.17.0-1033-oem"
+          "linux-modules-vision-generic-hwe-24.04"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [
-          "intel-vision-dkms (= 0~git202511121832.a8d772f2-0ubuntu1)",
-          "vision-modules (= 0~git202511121832.a8d772f2-0ubuntu1)",
-          "vision-prebuilt-kernel (= 0~git202511121832.a8d772f2-0ubuntu1)"
-        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -8832,6 +8883,32 @@
       "dependencies": {
         "requires": [
           "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "52f596034d5077527075",
+      "name": "linux-modules-nvidia-580-server-open-7.0.0-1016-oracle",
+      "version": "7.0.0",
+      "release": "1016.18~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1016",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1016",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-oracle-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 25714688,
+      "dependencies": {
+        "requires": [
+          "linux-image-7.0.0-1016-oracle | linux-image-unsigned-7.0.0-1016-oracle",
+          "nvidia-kernel-common-580-server (<= 580.178.04-1)",
+          "nvidia-kernel-common-580-server (>= 580.178.04)"
         ],
         "recommends": [],
         "suggests": [],
