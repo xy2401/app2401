@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "8a",
   "items": [
@@ -319,6 +319,52 @@
       }
     },
     {
+      "id": "8a058f7904e9cb436058",
+      "name": "linux-image-7.0.0-1021-aws",
+      "version": "7.0.0",
+      "release": "1021.22~24.04.1",
+      "architecture": "amd64",
+      "summary": "Signed kernel image aws",
+      "description": "Signed kernel image aws",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-signed-aws-7.0",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 17044480,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-7.0.0-1021-aws"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo",
+          "initramfs-tools | linux-initramfs-tool"
+        ],
+        "suggests": [
+          "bpftool",
+          "linux-aws-7.0-doc-7.0.0 | linux-aws-7.0-source-7.0.0",
+          "linux-aws-7.0-tools",
+          "linux-headers-7.0.0-1021-aws",
+          "linux-perf"
+        ],
+        "provides": [
+          "fuse-module",
+          "linux-image",
+          "spl-dkms",
+          "spl-modules",
+          "v4l2loopback-dkms",
+          "v4l2loopback-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-unsigned-7.0.0-1021-aws"
+        ],
+        "replaces": []
+      }
+    },
+    {
       "id": "8a06a25909aa092ef19e",
       "name": "lua-mpack",
       "version": "1.0.7",
@@ -380,7 +426,7 @@
       "id": "8a084f733097223c0235",
       "name": "libgo21-ppc64el-cross",
       "version": "12.4.0",
-      "release": "2ubuntu1~24.04.1cross1",
+      "release": "2ubuntu1~24.04.2cross1",
       "architecture": "all",
       "summary": "Runtime library for GNU Go applications",
       "description": "Runtime library for GNU Go applications",
@@ -392,7 +438,7 @@
       "installedSize": 60555264,
       "dependencies": {
         "requires": [
-          "gcc-12-cross-base (>= 12.4.0-2ubuntu1~24.04.1)",
+          "gcc-12-cross-base (>= 12.4.0-2ubuntu1~24.04.2)",
           "libc6-ppc64el-cross (>= 2.39)",
           "libgcc-s1-ppc64el-cross"
         ],
@@ -1027,7 +1073,7 @@
       "id": "8a145b7c3622bf14bf06",
       "name": "binutils-x86-64-kfreebsd-gnu-dbg",
       "version": "2.42",
-      "release": "4ubuntu2.11",
+      "release": "4ubuntu2.12",
       "architecture": "amd64",
       "summary": "GNU binary utilities, for x86-64-kfreebsd-gnu target (debug symbols)",
       "description": "GNU binary utilities, for x86-64-kfreebsd-gnu target (debug symbols)",
@@ -1036,10 +1082,10 @@
       "sourcePackage": "binutils",
       "category": "debug",
       "repository": "official",
-      "installedSize": 64919552,
+      "installedSize": 64918528,
       "dependencies": {
         "requires": [
-          "binutils-x86-64-kfreebsd-gnu (= 2.42-4ubuntu2.11)"
+          "binutils-x86-64-kfreebsd-gnu (= 2.42-4ubuntu2.12)"
         ],
         "recommends": [],
         "suggests": [],
@@ -1051,8 +1097,8 @@
     {
       "id": "8a15958864afbe453d0d",
       "name": "libtomcat10-embed-java",
-      "version": "10.1.61~us1",
-      "release": "0ubuntu1~24.04.2",
+      "version": "10.1.63~us1",
+      "release": "0ubuntu1~24.04.1",
       "architecture": "all",
       "summary": "Apache Tomcat 10 - Servlet and JSP engine -- embed libraries",
       "description": "Apache Tomcat 10 - Servlet and JSP engine -- embed libraries",
@@ -1061,7 +1107,7 @@
       "sourcePackage": "tomcat10",
       "category": "universe/java",
       "repository": "official",
-      "installedSize": 5037056,
+      "installedSize": 5130240,
       "dependencies": {
         "requires": [
           "libeclipse-jdt-core-java (>= 3.26.0)"
@@ -1192,7 +1238,7 @@
       "id": "8a1b447580c6d10effcb",
       "name": "linux-modules-nvidia-575-oem-24.04b",
       "version": "7.0.0",
-      "release": "44.44~24.04.1",
+      "release": "56.56~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-oem-24.04b (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-oem-24.04b (dummy transitional package)",
@@ -1200,7 +1246,7 @@
       "sourcePackage": "linux-restricted-modules-hwe-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 18432,
+      "installedSize": 19456,
       "dependencies": {
         "requires": [
           "linux-modules-nvidia-575-generic-hwe-24.04"
@@ -1581,6 +1627,37 @@
       }
     },
     {
+      "id": "8a2659fad9f294311df3",
+      "name": "linux-headers-6.8.0-1081-gcp",
+      "version": "6.8.0",
+      "release": "1081.88",
+      "architecture": "amd64",
+      "summary": "Linux kernel headers for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Linux kernel headers for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-gcp",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 29632512,
+      "dependencies": {
+        "requires": [
+          "libc6 (>= 2.38)",
+          "libelf1t64 (>= 0.144)",
+          "libssl3t64 (>= 3.0.0)",
+          "linux-gcp-headers-6.8.0-1081",
+          "zlib1g (>= 1:1.2.3.3)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "linux-headers",
+          "linux-headers-3.0"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "8a26848236be56a25bed",
       "name": "linux-objects-nvidia-595-server-open-6.8.0-1068-azure",
       "version": "6.8.0",
@@ -1780,6 +1857,34 @@
       }
     },
     {
+      "id": "8a2db4f564ecc1d8a3d8",
+      "name": "linux-modules-nvidia-620-open-azure",
+      "version": "7.0.0",
+      "release": "1027.28~24.04.1+1",
+      "architecture": "amd64",
+      "summary": "Extra drivers for nvidia-620-open for the azure flavour",
+      "description": "Extra drivers for nvidia-620-open for the azure flavour",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-azure-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 18432,
+      "dependencies": {
+        "requires": [
+          "linux-modules-nvidia-620-open-7.0.0-1027-azure (= 7.0.0-1027.28~24.04.1+1)",
+          "nvidia-kernel-common-620 (>= 620.85.02)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "nvidia-dkms-620-open (= 620.85.02-0ubuntu0.24.04.1)",
+          "nvidia-prebuilt-kernel"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "8a2eb03197d483f8d85e",
       "name": "php-symfony-html-sanitizer",
       "version": "6.4.5+dfsg",
@@ -1888,7 +1993,7 @@
       "id": "8a326ba46b446a25d202",
       "name": "libgphobos-11-dev",
       "version": "11.5.0",
-      "release": "1ubuntu1~24.04.1",
+      "release": "1ubuntu1~24.04.3",
       "architecture": "amd64",
       "summary": "Phobos D standard library",
       "description": "Phobos D standard library",
@@ -1900,8 +2005,8 @@
       "installedSize": 68911104,
       "dependencies": {
         "requires": [
-          "gcc-11-base (= 11.5.0-1ubuntu1~24.04.1)",
-          "libgphobos2 (>= 11.5.0-1ubuntu1~24.04.1)",
+          "gcc-11-base (= 11.5.0-1ubuntu1~24.04.3)",
+          "libgphobos2 (>= 11.5.0-1ubuntu1~24.04.3)",
           "zlib1g-dev"
         ],
         "recommends": [],
@@ -2226,7 +2331,7 @@
       "id": "8a393e12266a2888cd14",
       "name": "linux-modules-nvidia-580-azure-fde-edge",
       "version": "7.0.0",
-      "release": "1020.20~24.04.1",
+      "release": "1026.26~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580 for the azure-fde-edge flavour",
       "description": "Extra drivers for nvidia-580 for the azure-fde-edge flavour",
@@ -2237,13 +2342,13 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-7.0.0-1020-azure-fde (= 7.0.0-1020.20~24.04.1)",
-          "nvidia-kernel-common-580 (>= 580.178.04)"
+          "linux-modules-nvidia-580-7.0.0-1026-azure-fde (= 7.0.0-1026.26~24.04.1+1)",
+          "nvidia-kernel-common-580 (>= 580.196.11)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "nvidia-dkms-580 (= 580.178.04-0ubuntu0.24.04.1)",
+          "nvidia-dkms-580 (= 580.196.11-0ubuntu0.24.04.1)",
           "nvidia-prebuilt-kernel"
         ],
         "conflicts": [],
@@ -2334,7 +2439,7 @@
       "id": "8a3d6f8cd0da31007ac7",
       "name": "g++-13-i686-linux-gnu",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1cross1",
+      "release": "6ubuntu2~24.04.2cross1",
       "architecture": "amd64",
       "summary": "GNU C++ compiler for i686-linux-gnu architecture",
       "description": "GNU C++ compiler for i686-linux-gnu architecture",
@@ -2346,8 +2451,8 @@
       "installedSize": 39179264,
       "dependencies": {
         "requires": [
-          "gcc-13-i686-linux-gnu (= 13.3.0-6ubuntu2~24.04.1cross1)",
-          "gcc-13-i686-linux-gnu-base (= 13.3.0-6ubuntu2~24.04.1cross1)",
+          "gcc-13-i686-linux-gnu (= 13.3.0-6ubuntu2~24.04.2cross1)",
+          "gcc-13-i686-linux-gnu-base (= 13.3.0-6ubuntu2~24.04.2cross1)",
           "libc6 (>= 2.38)",
           "libgmp10 (>= 2:6.3.0+dfsg)",
           "libisl23 (>= 0.15)",
@@ -2754,7 +2859,7 @@
       "id": "8a4c53cd537b9fbfac66",
       "name": "linux-modules-nvidia-580-6.8.0-1070-ibm",
       "version": "6.8.0",
-      "release": "1070.71",
+      "release": "1070.71+1",
       "architecture": "amd64",
       "summary": "Linux kernel nvidia modules for version 6.8.0-1070",
       "description": "Linux kernel nvidia modules for version 6.8.0-1070",
@@ -2767,9 +2872,9 @@
         "requires": [
           "debconf (>= 0.5) | debconf-2.0",
           "linux-image-6.8.0-1070-ibm | linux-image-unsigned-6.8.0-1070-ibm",
-          "linux-objects-nvidia-580-6.8.0-1070-ibm (= 6.8.0-1070.71)",
-          "linux-signatures-nvidia-6.8.0-1070-ibm (= 6.8.0-1070.71)",
-          "nvidia-kernel-common-580 (>= 580.178.04)"
+          "linux-objects-nvidia-580-6.8.0-1070-ibm (= 6.8.0-1070.71+1)",
+          "linux-signatures-nvidia-6.8.0-1070-ibm (= 6.8.0-1070.71+1)",
+          "nvidia-kernel-common-580 (>= 580.196.07)"
         ],
         "recommends": [],
         "suggests": [],
@@ -3110,7 +3215,7 @@
       "id": "8a563b86a5f47d280e25",
       "name": "linux-modules-nvidia-575-oem-24.04d",
       "version": "7.0.0",
-      "release": "44.44~24.04.1",
+      "release": "56.56~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-oem-24.04d (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-oem-24.04d (dummy transitional package)",
@@ -3118,7 +3223,7 @@
       "sourcePackage": "linux-restricted-modules-hwe-7.0",
       "category": "restricted/oldlibs",
       "repository": "official",
-      "installedSize": 18432,
+      "installedSize": 19456,
       "dependencies": {
         "requires": [
           "linux-modules-nvidia-575-generic-hwe-24.04"
@@ -3981,6 +4086,30 @@
       }
     },
     {
+      "id": "8a6ae20d32201368ece9",
+      "name": "linux-tools-7.0.0-1021-aws",
+      "version": "7.0.0",
+      "release": "1021.22~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel version specific tools for version 7.0.0-1021",
+      "description": "Linux kernel version specific tools for version 7.0.0-1021",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-aws-7.0",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 833536,
+      "dependencies": {
+        "requires": [
+          "linux-aws-7.0-tools-7.0.0-1021"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "8a6c45ee8b131fd2d468",
       "name": "deepin-screen-recorder",
       "version": "5.8.0.46",
@@ -4265,7 +4394,7 @@
       "id": "8a704812e611fa479a9c",
       "name": "linux-cloud-tools-nvidia-lowlatency-6.8",
       "version": "6.8.0",
-      "release": "1068.71.1",
+      "release": "1073.78.1",
       "architecture": "amd64",
       "summary": "Nvidia Low Latency Linux kernel cloud tools",
       "description": "Nvidia Low Latency Linux kernel cloud tools",
@@ -4276,7 +4405,7 @@
       "installedSize": 17408,
       "dependencies": {
         "requires": [
-          "linux-cloud-tools-6.8.0-1068-nvidia-lowlatency"
+          "linux-cloud-tools-6.8.0-1073-nvidia-lowlatency"
         ],
         "recommends": [],
         "suggests": [],
@@ -4317,7 +4446,7 @@
       "id": "8a71c1de422178347c27",
       "name": "libtiff5-dev",
       "version": "4.5.1+git230720",
-      "release": "4ubuntu2.6",
+      "release": "4ubuntu2.7",
       "architecture": "amd64",
       "summary": "Tag Image File Format library (TIFF), development files (transitional package)",
       "description": "Tag Image File Format library (TIFF), development files (transitional package)",
@@ -5375,6 +5504,34 @@
       }
     },
     {
+      "id": "8a8bae773970c66cbc98",
+      "name": "linux-modules-nvidia-620-server-open-nvidia-7.0",
+      "version": "7.0.0",
+      "release": "1028.29~24.04.1+1",
+      "architecture": "amd64",
+      "summary": "Extra drivers for nvidia-620-server-open for the nvidia-7.0 flavour",
+      "description": "Extra drivers for nvidia-620-server-open for the nvidia-7.0 flavour",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-nvidia-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 19456,
+      "dependencies": {
+        "requires": [
+          "linux-modules-nvidia-620-server-open-7.0.0-1028-nvidia (= 7.0.0-1028.29~24.04.1+1)",
+          "nvidia-kernel-common-620-server (>= 620.70.10)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "nvidia-dkms-620-server-open (= 620.70.10-0ubuntu0.24.04.1)",
+          "nvidia-prebuilt-kernel"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "8a8cc5d3878b07fd1c6a",
       "name": "freespace2",
       "version": "3.7.4+repack",
@@ -5422,7 +5579,7 @@
       "id": "8a8daf473ecb4b7fec37",
       "name": "libasan8",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1",
+      "release": "4ubuntu2~24.04.2",
       "architecture": "amd64",
       "summary": "AddressSanitizer -- a fast memory error detector",
       "description": "AddressSanitizer -- a fast memory error detector",
@@ -5434,7 +5591,7 @@
       "installedSize": 11049984,
       "dependencies": {
         "requires": [
-          "gcc-14-base (= 14.2.0-4ubuntu2~24.04.1)",
+          "gcc-14-base (= 14.2.0-4ubuntu2~24.04.2)",
           "libc6 (>= 2.34)",
           "libgcc-s1 (>= 3.3)"
         ],
@@ -5449,7 +5606,7 @@
       "id": "8a8e1333311cf3eef8a7",
       "name": "binutils-aarch64-linux-gnu",
       "version": "2.42",
-      "release": "4ubuntu2.11",
+      "release": "4ubuntu2.12",
       "architecture": "amd64",
       "summary": "GNU binary utilities, for aarch64-linux-gnu target",
       "description": "GNU binary utilities, for aarch64-linux-gnu target",
@@ -5461,7 +5618,7 @@
       "installedSize": 20977664,
       "dependencies": {
         "requires": [
-          "binutils-common (= 2.42-4ubuntu2.11)",
+          "binutils-common (= 2.42-4ubuntu2.12)",
           "libc6 (>= 2.38)",
           "libgcc-s1 (>= 4.2)",
           "libjansson4 (>= 2.14)",
@@ -5471,7 +5628,7 @@
         ],
         "recommends": [],
         "suggests": [
-          "binutils-doc (= 2.42-4ubuntu2.11)"
+          "binutils-doc (= 2.42-4ubuntu2.12)"
         ],
         "provides": [],
         "conflicts": [],
@@ -5557,6 +5714,31 @@
         "provides": [],
         "conflicts": [],
         "replaces": []
+      }
+    },
+    {
+      "id": "8a909350b965d553ed4f",
+      "name": "nvidia-firmware-595-595.112.07",
+      "version": "595.112.07",
+      "release": "0ubuntu0.24.04.1",
+      "architecture": "amd64",
+      "summary": "Firmware files used by the kernel module",
+      "description": "Firmware files used by the kernel module",
+      "homepage": "http://www.nvidia.com",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "nvidia-graphics-drivers-595",
+      "category": "restricted/libs",
+      "repository": "official",
+      "installedSize": 102980608,
+      "dependencies": {
+        "requires": [],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": [
+          "nvidia-firmware-595-server-595.112.07"
+        ]
       }
     },
     {
@@ -5707,7 +5889,7 @@
       "id": "8a93bcf9cd078ca86c56",
       "name": "libx32asan6-i386-cross",
       "version": "11.5.0",
-      "release": "1ubuntu1~24.04.1cross1",
+      "release": "1ubuntu1~24.04.2cross1",
       "architecture": "all",
       "summary": "AddressSanitizer -- a fast memory error detector (x32)",
       "description": "AddressSanitizer -- a fast memory error detector (x32)",
@@ -5719,7 +5901,7 @@
       "installedSize": 6716416,
       "dependencies": {
         "requires": [
-          "gcc-11-cross-base (>= 11.5.0-1ubuntu1~24.04.1)",
+          "gcc-11-cross-base (>= 11.5.0-1ubuntu1~24.04.2)",
           "libc6-x32-i386-cross (>= 2.39)",
           "libx32gcc-s1-i386-cross"
         ],
@@ -6608,7 +6790,7 @@
       "id": "8aaf8a12b7819a06fe7b",
       "name": "gcc-13-plugin-dev",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1",
+      "release": "6ubuntu2~24.04.2",
       "architecture": "amd64",
       "summary": "Files for GNU GCC plugin development.",
       "description": "Files for GNU GCC plugin development.",
@@ -6620,8 +6802,8 @@
       "installedSize": 10181632,
       "dependencies": {
         "requires": [
-          "gcc-13 (= 13.3.0-6ubuntu2~24.04.1)",
-          "gcc-13-base (= 13.3.0-6ubuntu2~24.04.1)",
+          "gcc-13 (= 13.3.0-6ubuntu2~24.04.2)",
+          "gcc-13-base (= 13.3.0-6ubuntu2~24.04.2)",
           "libc6 (>= 2.38)",
           "libgmp-dev (>= 2:5.0.1~)",
           "libmpc-dev (>= 1.0)"
@@ -6794,6 +6976,30 @@
       }
     },
     {
+      "id": "8ab2f52795881517511a",
+      "name": "linux-objects-nvidia-580-open-6.8.0-1073-aws",
+      "version": "6.8.0",
+      "release": "1073.79",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1073 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1073 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-aws",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26290176,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "8ab38698db6bad26bfc6",
       "name": "python3-securestring",
       "version": "0.2",
@@ -6825,7 +7031,7 @@
       "id": "8ab3afc57017a5511572",
       "name": "libgm2-14-dev-amd64-cross",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1cross1",
+      "release": "4ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "GNU Modula-2 standard library",
       "description": "GNU Modula-2 standard library",
@@ -6837,8 +7043,8 @@
       "installedSize": 4332544,
       "dependencies": {
         "requires": [
-          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.1)",
-          "libgm2-19-amd64-cross (>= 14.2.0-4ubuntu2~24.04.1cross1)"
+          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.2)",
+          "libgm2-19-amd64-cross (>= 14.2.0-4ubuntu2~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -7257,7 +7463,7 @@
       "id": "8abeeb4a159fd9f61f36",
       "name": "linux-modules-nvidia-595-open-6.8.0-1068-nvidia-lowlatency",
       "version": "6.8.0",
-      "release": "1068.71.1",
+      "release": "1068.71.1+1",
       "architecture": "amd64",
       "summary": "Linux kernel nvidia modules for version 6.8.0-1068",
       "description": "Linux kernel nvidia modules for version 6.8.0-1068",
@@ -7265,12 +7471,12 @@
       "sourcePackage": "linux-restricted-signatures-nvidia-lowlatency",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 26397696,
+      "installedSize": 26424320,
       "dependencies": {
         "requires": [
           "linux-image-6.8.0-1068-nvidia-lowlatency | linux-image-unsigned-6.8.0-1068-nvidia-lowlatency",
-          "nvidia-kernel-common-595 (<= 595.99.02-1)",
-          "nvidia-kernel-common-595 (>= 595.99.02)"
+          "nvidia-kernel-common-595 (<= 595.112.07-1)",
+          "nvidia-kernel-common-595 (>= 595.112.07)"
         ],
         "recommends": [],
         "suggests": [],
@@ -7411,7 +7617,7 @@
       "id": "8ac247ca9acfbc6dd0c3",
       "name": "gm2-11-s390x-linux-gnu",
       "version": "11.5.0",
-      "release": "1ubuntu1~24.04.1cross1",
+      "release": "1ubuntu1~24.04.2cross1",
       "architecture": "amd64",
       "summary": "GNU Modula-2 compiler (cross compiler for s390x architecture)",
       "description": "GNU Modula-2 compiler (cross compiler for s390x architecture)",
@@ -7574,7 +7780,7 @@
       "id": "8ac43e0adb99fb3e4d80",
       "name": "libasan8-amd64-cross",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1cross1",
+      "release": "4ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "AddressSanitizer -- a fast memory error detector",
       "description": "AddressSanitizer -- a fast memory error detector",
@@ -7586,7 +7792,7 @@
       "installedSize": 2608128,
       "dependencies": {
         "requires": [
-          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.1)",
+          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.2)",
           "libc6 (>= 2.34)",
           "libgcc-s1-amd64-cross (>= 3.3)"
         ],
@@ -7634,7 +7840,7 @@
       "id": "8ac5b05c80b5c1f329a2",
       "name": "libavahi-client-dev",
       "version": "0.8",
-      "release": "13ubuntu6.2",
+      "release": "13ubuntu6.3",
       "architecture": "amd64",
       "summary": "Development files for the Avahi client library",
       "description": "Development files for the Avahi client library",
@@ -7646,8 +7852,8 @@
       "installedSize": 217088,
       "dependencies": {
         "requires": [
-          "libavahi-client3 (= 0.8-13ubuntu6.2)",
-          "libavahi-common-dev (= 0.8-13ubuntu6.2)",
+          "libavahi-client3 (= 0.8-13ubuntu6.3)",
+          "libavahi-common-dev (= 0.8-13ubuntu6.3)",
           "libdbus-1-dev"
         ],
         "recommends": [],
@@ -8601,6 +8807,30 @@
         "requires": [
           "libc6 (>= 2.7)",
           "lsb-base"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "8adacda7ff7919b0d956",
+      "name": "linux-tools-6.8.0-1060-gkeop",
+      "version": "6.8.0",
+      "release": "1060.64",
+      "architecture": "amd64",
+      "summary": "Linux kernel version specific tools for version 6.8.0-1060",
+      "description": "Linux kernel version specific tools for version 6.8.0-1060",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-gkeop",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 1300480,
+      "dependencies": {
+        "requires": [
+          "linux-gkeop-tools-6.8.0-1060"
         ],
         "recommends": [],
         "suggests": [],
@@ -9673,7 +9903,7 @@
       "id": "8af2d62fff529fabd648",
       "name": "linux-modules-nvidia-550-open-azure-fde-lts-24.04",
       "version": "6.8.0",
-      "release": "1072.79",
+      "release": "1076.83+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-550-open for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-550-open for the azure-fde flavour (dummy transitional package)",
@@ -9931,7 +10161,7 @@
       "id": "8af6b0d6cc35d7018fcd",
       "name": "krb5-kdc-ldap",
       "version": "1.20.1",
-      "release": "6ubuntu2.12",
+      "release": "6ubuntu2.13",
       "architecture": "amd64",
       "summary": "MIT Kerberos key server (KDC) LDAP plugin",
       "description": "MIT Kerberos key server (KDC) LDAP plugin",
@@ -9940,10 +10170,10 @@
       "sourcePackage": "krb5",
       "category": "universe/net",
       "repository": "official",
-      "installedSize": 301056,
+      "installedSize": 302080,
       "dependencies": {
         "requires": [
-          "krb5-kdc (= 1.20.1-6ubuntu2.12)",
+          "krb5-kdc (= 1.20.1-6ubuntu2.13)",
           "libc6 (>= 2.38)",
           "libcom-err2 (>= 1.43.9)",
           "libgssrpc4t64 (>= 1.6.dfsg.2)",
@@ -9951,7 +10181,7 @@
           "libkadm5srv-mit12 (>= 1.18.2)",
           "libkdb5-10t64 (>= 1.20.1)",
           "libkrb5-3 (>= 1.14+dfsg)",
-          "libkrb5support0 (= 1.20.1-6ubuntu2.12)",
+          "libkrb5support0 (= 1.20.1-6ubuntu2.13)",
           "libldap2 (>= 2.6.2)"
         ],
         "recommends": [],
@@ -10109,7 +10339,7 @@
       "id": "8af96373b2f169ff7759",
       "name": "lib32go19",
       "version": "11.5.0",
-      "release": "1ubuntu1~24.04.1",
+      "release": "1ubuntu1~24.04.3",
       "architecture": "amd64",
       "summary": "Runtime library for GNU Go applications (32bit)",
       "description": "Runtime library for GNU Go applications (32bit)",
@@ -10121,7 +10351,7 @@
       "installedSize": 42425344,
       "dependencies": {
         "requires": [
-          "gcc-11-base (= 11.5.0-1ubuntu1~24.04.1)",
+          "gcc-11-base (= 11.5.0-1ubuntu1~24.04.3)",
           "lib32gcc-s1",
           "libc6-i386 (>= 2.34)"
         ],
@@ -10412,7 +10642,7 @@
       "id": "8aff4a1718f92e826cf2",
       "name": "libgphobos3-armhf-cross",
       "version": "12.4.0",
-      "release": "2ubuntu1~24.04.1cross1",
+      "release": "2ubuntu1~24.04.2cross1",
       "architecture": "all",
       "summary": "Phobos D standard library (runtime library)",
       "description": "Phobos D standard library (runtime library)",
@@ -10424,7 +10654,7 @@
       "installedSize": 9160704,
       "dependencies": {
         "requires": [
-          "gcc-12-cross-base (>= 12.4.0-2ubuntu1~24.04.1)",
+          "gcc-12-cross-base (>= 12.4.0-2ubuntu1~24.04.2)",
           "libc6-armhf-cross (>= 2.39)",
           "libgcc-s1-armhf-cross"
         ],

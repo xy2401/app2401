@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "3a",
   "items": [
@@ -313,7 +313,7 @@
       "id": "3a0bb2bb3a6e6675a521",
       "name": "linux-image-oem-20.04",
       "version": "6.8.0",
-      "release": "151.151",
+      "release": "163.163",
       "architecture": "amd64",
       "summary": "OEM Linux kernel image (dummy transitional package)",
       "description": "OEM Linux kernel image (dummy transitional package)",
@@ -1066,6 +1066,34 @@
       }
     },
     {
+      "id": "3a1c0a64d2a88d6714d9",
+      "name": "linux-modules-nvidia-620-server-open-nvidia-hwe-24.04",
+      "version": "7.0.0",
+      "release": "1028.29~24.04.1+1",
+      "architecture": "amd64",
+      "summary": "Extra drivers for nvidia-620-server-open for the nvidia-hwe-24.04 flavour",
+      "description": "Extra drivers for nvidia-620-server-open for the nvidia-hwe-24.04 flavour",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-nvidia-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 19456,
+      "dependencies": {
+        "requires": [
+          "linux-modules-nvidia-620-server-open-7.0.0-1028-nvidia (= 7.0.0-1028.29~24.04.1+1)",
+          "nvidia-kernel-common-620-server (>= 620.70.10)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "nvidia-dkms-620-server-open (= 620.70.10-0ubuntu0.24.04.1)",
+          "nvidia-prebuilt-kernel"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "3a1d1e9ed074d32da8af",
       "name": "skopeo",
       "version": "1.13.3+ds1",
@@ -1634,10 +1662,10 @@
       "id": "3a2cf210f6ebdba75bd7",
       "name": "linux-modules-nvidia-615-server-open-gcp-lts-24.04",
       "version": "6.8.0",
-      "release": "1074.82",
+      "release": "1081.88+1",
       "architecture": "amd64",
-      "summary": "Extra drivers for nvidia-615-server-open for the gcp-lts-24.04 flavour",
-      "description": "Extra drivers for nvidia-615-server-open for the gcp-lts-24.04 flavour",
+      "summary": "Extra drivers for nvidia-615-server-open for the gcp flavour (dummy transitional package)",
+      "description": "Extra drivers for nvidia-615-server-open for the gcp flavour (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
       "sourcePackage": "linux-restricted-modules-gcp",
       "category": "restricted/kernel",
@@ -1645,15 +1673,11 @@
       "installedSize": 25600,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-server-open-6.8.0-1074-gcp (= 6.8.0-1074.82)",
-          "nvidia-kernel-common-615-server (>= 615.71.09)"
+          "linux-modules-nvidia-620-server-open-gcp-lts-24.04"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [
-          "nvidia-dkms-615-server-open (= 615.71.09-0ubuntu0.24.04.2)",
-          "nvidia-prebuilt-kernel"
-        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -2418,7 +2442,7 @@
       "id": "3a404b41296bccab54ab",
       "name": "linux-gcp-6.8",
       "version": "6.8.0",
-      "release": "1074.82",
+      "release": "1081.88",
       "architecture": "amd64",
       "summary": "Complete Google Cloud Platform (GCP) Linux kernel and headers",
       "description": "Complete Google Cloud Platform (GCP) Linux kernel and headers",
@@ -2429,11 +2453,11 @@
       "installedSize": 14336,
       "dependencies": {
         "requires": [
-          "linux-headers-gcp-6.8 (= 6.8.0-1074.82)",
-          "linux-image-gcp-6.8 (= 6.8.0-1074.82)"
+          "linux-headers-gcp-6.8 (= 6.8.0-1081.88)",
+          "linux-image-gcp-6.8 (= 6.8.0-1081.88)"
         ],
         "recommends": [
-          "linux-tools-6.8.0-1074-gcp",
+          "linux-tools-6.8.0-1081-gcp",
           "ubuntu-kernel-accessories"
         ],
         "suggests": [],
@@ -2591,7 +2615,7 @@
       "id": "3a43f7b0730b20997d29",
       "name": "postgresql-16-pgaudit",
       "version": "16.0",
-      "release": "1",
+      "release": "1ubuntu0.1",
       "architecture": "amd64",
       "summary": "PostgreSQL Audit Extension",
       "description": "PostgreSQL Audit Extension",
@@ -2600,12 +2624,12 @@
       "sourcePackage": "pgaudit-16",
       "category": "universe/database",
       "repository": "official",
-      "installedSize": 113664,
+      "installedSize": 107520,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.4)",
           "postgresql-16",
-          "postgresql-16-jit-llvm (>= 15)"
+          "postgresql-16-jit-llvm (>= 17)"
         ],
         "recommends": [],
         "suggests": [],
@@ -4136,7 +4160,7 @@
       "id": "3a69a44860ec7f38f6a4",
       "name": "linux-virtual-7.0",
       "version": "7.0.0",
-      "release": "44.44~24.04.1",
+      "release": "56.56~24.04.1",
       "architecture": "amd64",
       "summary": "Minimal Generic Linux kernel and headers",
       "description": "Minimal Generic Linux kernel and headers",
@@ -4144,14 +4168,14 @@
       "sourcePackage": "linux-meta-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 9216,
+      "installedSize": 10240,
       "dependencies": {
         "requires": [
-          "linux-headers-virtual-7.0 (= 7.0.0-44.44~24.04.1)",
-          "linux-image-virtual-7.0 (= 7.0.0-44.44~24.04.1)"
+          "linux-headers-virtual-7.0 (= 7.0.0-56.56~24.04.1)",
+          "linux-image-virtual-7.0 (= 7.0.0-56.56~24.04.1)"
         ],
         "recommends": [
-          "linux-tools-7.0.0-44-generic",
+          "linux-tools-7.0.0-56-generic",
           "ubuntu-kernel-accessories"
         ],
         "suggests": [],
@@ -4325,7 +4349,7 @@
       "name": "manila-api",
       "epoch": "1",
       "version": "18.0.1",
-      "release": "0ubuntu2.3",
+      "release": "0ubuntu2.4",
       "architecture": "all",
       "summary": "OpenStack shared file system as a service - API server",
       "description": "OpenStack shared file system as a service - API server",
@@ -4338,7 +4362,7 @@
       "dependencies": {
         "requires": [
           "adduser",
-          "manila-common (= 1:18.0.1-0ubuntu2.3)"
+          "manila-common (= 1:18.0.1-0ubuntu2.4)"
         ],
         "recommends": [],
         "suggests": [],
@@ -4421,6 +4445,32 @@
       "dependencies": {
         "requires": [
           "perl:any"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "3a72a9c5b055f1a50397",
+      "name": "linux-modules-nvidia-595-open-6.8.0-1071-oracle",
+      "version": "6.8.0",
+      "release": "1071.75",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1071",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1071",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-oracle",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26391552,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1071-oracle | linux-image-unsigned-6.8.0-1071-oracle",
+          "nvidia-kernel-common-595 (<= 595.112.07-1)",
+          "nvidia-kernel-common-595 (>= 595.112.07)"
         ],
         "recommends": [],
         "suggests": [],
@@ -4822,7 +4872,7 @@
       "name": "nova-ajax-console-proxy",
       "epoch": "3",
       "version": "29.2.0",
-      "release": "0ubuntu1.8",
+      "release": "0ubuntu1.9",
       "architecture": "all",
       "summary": "OpenStack Compute - AJAX console proxy - transitional package",
       "description": "OpenStack Compute - AJAX console proxy - transitional package",
@@ -4834,7 +4884,7 @@
       "installedSize": 17408,
       "dependencies": {
         "requires": [
-          "python3-nova (= 3:29.2.0-0ubuntu1.8)"
+          "python3-nova (= 3:29.2.0-0ubuntu1.9)"
         ],
         "recommends": [],
         "suggests": [],
@@ -4894,7 +4944,7 @@
       "id": "3a7b38a97114c78e049f",
       "name": "linux-image-virtual-hwe-24.04",
       "version": "7.0.0",
-      "release": "44.44~24.04.1",
+      "release": "56.56~24.04.1",
       "architecture": "amd64",
       "summary": "Virtual Linux kernel image",
       "description": "Virtual Linux kernel image",
@@ -4902,15 +4952,15 @@
       "sourcePackage": "linux-meta-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 9216,
+      "installedSize": 10240,
       "dependencies": {
         "requires": [
-          "linux-image-7.0.0-44-generic"
+          "linux-image-7.0.0-56-generic"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "virtualbox-guest-modules (= 7.0.0-44)",
+          "virtualbox-guest-modules (= 7.0.0-56)",
           "wireguard-modules (= 1.0.0)"
         ],
         "conflicts": [],
@@ -5937,7 +5987,7 @@
       "id": "3a91b29821bf8172aa21",
       "name": "linux-headers-nvidia-7.0",
       "version": "7.0.0",
-      "release": "1025.26~24.04.1",
+      "release": "1028.29~24.04.1",
       "architecture": "amd64",
       "summary": "NVIDIA Linux kernel headers",
       "description": "NVIDIA Linux kernel headers",
@@ -5948,7 +5998,7 @@
       "installedSize": 10240,
       "dependencies": {
         "requires": [
-          "linux-headers-7.0.0-1025-nvidia"
+          "linux-headers-7.0.0-1028-nvidia"
         ],
         "recommends": [],
         "suggests": [],
@@ -6134,7 +6184,7 @@
       "id": "3a9519fe5c0456819b6e",
       "name": "libobjc4-arm64-cross",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1cross1",
+      "release": "4ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "Runtime library for GNU Objective-C applications",
       "description": "Runtime library for GNU Objective-C applications",
@@ -6146,7 +6196,7 @@
       "installedSize": 154624,
       "dependencies": {
         "requires": [
-          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.1)",
+          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.2)",
           "libc6-arm64-cross (>= 2.39)",
           "libgcc-s1-arm64-cross (>= 3.0)"
         ],
@@ -7180,7 +7230,7 @@
       "id": "3aacebd7a72692465ac5",
       "name": "linux-modules-zfs-unsigned-generic-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "44.44~24.04.1",
+      "release": "56.56~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for zfs for the generic flavour",
       "description": "Extra drivers for zfs for the generic flavour",
@@ -7188,11 +7238,11 @@
       "sourcePackage": "linux-main-modules-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 8192,
+      "installedSize": 9216,
       "dependencies": {
         "requires": [
           "kmod",
-          "linux-main-modules-zfs-unsigned-7.0.0-44-generic"
+          "linux-main-modules-zfs-unsigned-7.0.0-56-generic"
         ],
         "recommends": [],
         "suggests": [],
@@ -7386,7 +7436,7 @@
       "id": "3aaefc0d1651182d616d",
       "name": "lib64gphobos-11-dev-powerpc-cross",
       "version": "11.5.0",
-      "release": "1ubuntu1~24.04.1cross1",
+      "release": "1ubuntu1~24.04.2cross1",
       "architecture": "all",
       "summary": "Phobos D standard library (64bit development files)",
       "description": "Phobos D standard library (64bit development files)",
@@ -7398,9 +7448,9 @@
       "installedSize": 17179648,
       "dependencies": {
         "requires": [
-          "gcc-11-cross-base (>= 11.5.0-1ubuntu1~24.04.1)",
-          "lib64gcc-11-dev-powerpc-cross (= 11.5.0-1ubuntu1~24.04.1cross1)",
-          "lib64gphobos2-powerpc-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)"
+          "gcc-11-cross-base (>= 11.5.0-1ubuntu1~24.04.2)",
+          "lib64gcc-11-dev-powerpc-cross (= 11.5.0-1ubuntu1~24.04.2cross1)",
+          "lib64gphobos2-powerpc-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -7439,7 +7489,7 @@
       "id": "3ab02b981e3512f36f05",
       "name": "libstdc++-13-pic-amd64-cross",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1cross1",
+      "release": "6ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "GNU Standard C++ Library v3 (shared library subset kit) (amd64)",
       "description": "GNU Standard C++ Library v3 (shared library subset kit) (amd64)",
@@ -7451,9 +7501,9 @@
       "installedSize": 11311104,
       "dependencies": {
         "requires": [
-          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.1)",
-          "libstdc++-13-dev-amd64-cross (= 13.3.0-6ubuntu2~24.04.1cross1)",
-          "libstdc++6-amd64-cross (>= 13.3.0-6ubuntu2~24.04.1cross1)"
+          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.2)",
+          "libstdc++-13-dev-amd64-cross (= 13.3.0-6ubuntu2~24.04.2cross1)",
+          "libstdc++6-amd64-cross (>= 13.3.0-6ubuntu2~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -8059,7 +8109,7 @@
       "id": "3ac6853a453fff324dfe",
       "name": "gdc-14-multilib",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1",
+      "release": "4ubuntu2~24.04.2",
       "architecture": "amd64",
       "summary": "GNU D compiler (version 2, multilib support)",
       "description": "GNU D compiler (version 2, multilib support)",
@@ -8072,10 +8122,10 @@
       "dependencies": {
         "requires": [
           "gcc-14-base (>= 14)",
-          "gcc-14-multilib (= 14.2.0-4ubuntu2~24.04.1)",
-          "gdc-14 (= 14.2.0-4ubuntu2~24.04.1)",
-          "lib32gphobos-14-dev (= 14.2.0-4ubuntu2~24.04.1)",
-          "libx32gphobos-14-dev (= 14.2.0-4ubuntu2~24.04.1)"
+          "gcc-14-multilib (= 14.2.0-4ubuntu2~24.04.2)",
+          "gdc-14 (= 14.2.0-4ubuntu2~24.04.2)",
+          "lib32gphobos-14-dev (= 14.2.0-4ubuntu2~24.04.2)",
+          "libx32gphobos-14-dev (= 14.2.0-4ubuntu2~24.04.2)"
         ],
         "recommends": [],
         "suggests": [],
@@ -9248,7 +9298,7 @@
     {
       "id": "3ae58212f969e6a731fb",
       "name": "dotnet-host-10.0",
-      "version": "10.0.15",
+      "version": "10.0.16",
       "release": "0ubuntu1~24.04.1",
       "architecture": "amd64",
       "summary": ".NET host command line",
@@ -9258,7 +9308,7 @@
       "sourcePackage": "dotnet10",
       "category": "devel",
       "repository": "official",
-      "installedSize": 514048,
+      "installedSize": 530432,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.38)",
@@ -9989,7 +10039,7 @@
       "id": "3af7be6718898e9bfb01",
       "name": "libstdc++6-11-dbg-powerpc-cross",
       "version": "11.5.0",
-      "release": "1ubuntu1~24.04.1cross1",
+      "release": "1ubuntu1~24.04.2cross1",
       "architecture": "all",
       "summary": "GNU Standard C++ Library v3 (debug build) (powerpc)",
       "description": "GNU Standard C++ Library v3 (debug build) (powerpc)",
@@ -10001,13 +10051,13 @@
       "installedSize": 57005056,
       "dependencies": {
         "requires": [
-          "gcc-11-cross-base (>= 11.5.0-1ubuntu1~24.04.1)",
+          "gcc-11-cross-base (>= 11.5.0-1ubuntu1~24.04.2)",
           "libc6-powerpc-cross (>= 2.39)",
           "libgcc-s1-powerpc-cross",
-          "libstdc++6-powerpc-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)"
+          "libstdc++6-powerpc-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)"
         ],
         "recommends": [
-          "libstdc++-11-dev-powerpc-cross (= 11.5.0-1ubuntu1~24.04.1cross1)"
+          "libstdc++-11-dev-powerpc-cross (= 11.5.0-1ubuntu1~24.04.2cross1)"
         ],
         "suggests": [],
         "provides": [
@@ -10245,7 +10295,7 @@
       "id": "3afec7a2b5991cead6ea",
       "name": "linux-modules-nvidia-550-azure",
       "version": "7.0.0",
-      "release": "1020.21~24.04.2",
+      "release": "1027.28~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-550 for the azure flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-550 for the azure flavour (dummy transitional package)",

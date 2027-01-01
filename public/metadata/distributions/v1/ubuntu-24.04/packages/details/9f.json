@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "9f",
   "items": [
@@ -8,7 +8,7 @@
       "id": "9f00acc219cf5c829590",
       "name": "linux-modules-nvidia-575-generic-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "44.44~24.04.1",
+      "release": "56.56~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575 for the generic flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575 for the generic flavour (dummy transitional package)",
@@ -16,7 +16,7 @@
       "sourcePackage": "linux-restricted-modules-hwe-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 18432,
+      "installedSize": 19456,
       "dependencies": {
         "requires": [
           "linux-modules-nvidia-580-generic-hwe-24.04-edge"
@@ -1132,7 +1132,7 @@
       "id": "9f25bce7b3be39cc6fdb",
       "name": "libx32gfortran-12-dev",
       "version": "12.4.0",
-      "release": "2ubuntu1~24.04.1",
+      "release": "2ubuntu1~24.04.2",
       "architecture": "amd64",
       "summary": "Runtime library for GNU Fortran applications (x32 development files)",
       "description": "Runtime library for GNU Fortran applications (x32 development files)",
@@ -1144,9 +1144,9 @@
       "installedSize": 4563968,
       "dependencies": {
         "requires": [
-          "gcc-12-base (= 12.4.0-2ubuntu1~24.04.1)",
-          "libx32gcc-12-dev (= 12.4.0-2ubuntu1~24.04.1)",
-          "libx32gfortran5 (>= 12.4.0-2ubuntu1~24.04.1)"
+          "gcc-12-base (= 12.4.0-2ubuntu1~24.04.2)",
+          "libx32gcc-12-dev (= 12.4.0-2ubuntu1~24.04.2)",
+          "libx32gfortran5 (>= 12.4.0-2ubuntu1~24.04.2)"
         ],
         "recommends": [],
         "suggests": [],
@@ -1159,7 +1159,7 @@
       "id": "9f2660cecc8fb1a81eb1",
       "name": "linux-modules-extra-azure-6.8",
       "version": "6.8.0",
-      "release": "1074.83",
+      "release": "1078.87",
       "architecture": "amd64",
       "summary": "Linux kernel extra modules for Azure systems.",
       "description": "Linux kernel extra modules for Azure systems.",
@@ -1170,7 +1170,7 @@
       "installedSize": 12288,
       "dependencies": {
         "requires": [
-          "linux-modules-extra-6.8.0-1074-azure"
+          "linux-modules-extra-6.8.0-1078-azure"
         ],
         "recommends": [],
         "suggests": [],
@@ -1178,6 +1178,58 @@
           "kernel-testing--linux-azure--modules-extra--azure"
         ],
         "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "9f26761ba56da2864907",
+      "name": "linux-image-6.8.0-1073-nvidia-lowlatency",
+      "version": "6.8.0",
+      "release": "1073.78.1",
+      "architecture": "amd64",
+      "summary": "Signed kernel image nvidia-lowlatency",
+      "description": "Signed kernel image nvidia-lowlatency",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-signed-nvidia-lowlatency",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 15062016,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-6.8.0-1073-nvidia-lowlatency"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub | lilo",
+          "initramfs-tools | linux-initramfs-tool"
+        ],
+        "suggests": [
+          "fdutils",
+          "linux-doc | linux-nvidia-lowlatency-source-6.8.0",
+          "linux-headers-6.8.0-1073-nvidia-lowlatency",
+          "linux-modules-extra-6.8.0-1073-nvidia-lowlatency",
+          "linux-nvidia-lowlatency-tools"
+        ],
+        "provides": [
+          "fuse-module",
+          "ivtv-modules",
+          "kvm-api-4",
+          "linux-image",
+          "mstflint-dkms",
+          "mstflint-modules",
+          "redhat-cluster-modules",
+          "spl-dkms",
+          "spl-modules",
+          "v4l2loopback-dkms",
+          "v4l2loopback-modules",
+          "virtualbox-guest-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-unsigned-6.8.0-1073-nvidia-lowlatency"
+        ],
         "replaces": []
       }
     },
@@ -1386,6 +1438,32 @@
       }
     },
     {
+      "id": "9f2c45597143e8db294c",
+      "name": "linux-modules-nvidia-620-server-open-6.8.0-1068-oracle",
+      "version": "6.8.0",
+      "release": "1068.72+1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1068",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1068",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-oracle",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27510784,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1068-oracle | linux-image-unsigned-6.8.0-1068-oracle",
+          "nvidia-kernel-common-620-server (<= 620.70.06-1)",
+          "nvidia-kernel-common-620-server (>= 620.70.06)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "9f2c72c5a59f496c2778",
       "name": "libghc-base-compat-batteries-doc",
       "version": "0.12.3",
@@ -1449,7 +1527,7 @@
       "name": "vim",
       "epoch": "2",
       "version": "9.1.0016",
-      "release": "1ubuntu7.20",
+      "release": "1ubuntu7.22",
       "architecture": "amd64",
       "summary": "Vi IMproved - enhanced vi editor",
       "description": "Vi IMproved - enhanced vi editor",
@@ -1467,8 +1545,8 @@
           "libselinux1 (>= 3.1~)",
           "libsodium23 (>= 1.0.14)",
           "libtinfo6 (>= 6)",
-          "vim-common (= 2:9.1.0016-1ubuntu7.20)",
-          "vim-runtime (= 2:9.1.0016-1ubuntu7.20)"
+          "vim-common (= 2:9.1.0016-1ubuntu7.22)",
+          "vim-runtime (= 2:9.1.0016-1ubuntu7.22)"
         ],
         "recommends": [],
         "suggests": [
@@ -2047,7 +2125,7 @@
       "id": "9f3b34818c557f239b14",
       "name": "linux-azure-6.8",
       "version": "6.8.0",
-      "release": "1074.83",
+      "release": "1078.87",
       "architecture": "amd64",
       "summary": "Complete Linux kernel for Azure systems (vmlinuz).",
       "description": "Complete Linux kernel for Azure systems (vmlinuz).",
@@ -2058,13 +2136,13 @@
       "installedSize": 12288,
       "dependencies": {
         "requires": [
-          "linux-cloud-tools-azure-6.8 (= 6.8.0-1074.83)",
-          "linux-headers-azure-6.8 (= 6.8.0-1074.83)",
-          "linux-image-azure-6.8 (= 6.8.0-1074.83)",
-          "linux-tools-azure-6.8 (= 6.8.0-1074.83)"
+          "linux-cloud-tools-azure-6.8 (= 6.8.0-1078.87)",
+          "linux-headers-azure-6.8 (= 6.8.0-1078.87)",
+          "linux-image-azure-6.8 (= 6.8.0-1078.87)",
+          "linux-tools-azure-6.8 (= 6.8.0-1078.87)"
         ],
         "recommends": [
-          "linux-tools-6.8.0-1074-azure",
+          "linux-tools-6.8.0-1078-azure",
           "ubuntu-kernel-accessories"
         ],
         "suggests": [],
@@ -2800,7 +2878,7 @@
     {
       "id": "9f4d7cb96e3106590fff",
       "name": "adsys-windows",
-      "version": "0.16.3~24.04.2ubuntu0.24.04.1",
+      "version": "0.16.3~24.04.2ubuntu0.24.04.2",
       "architecture": "amd64",
       "summary": "AD SYStem integration",
       "description": "AD SYStem integration",
@@ -2809,7 +2887,7 @@
       "sourcePackage": "adsys",
       "category": "universe/admin",
       "repository": "official",
-      "installedSize": 22389760,
+      "installedSize": 22390784,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -4240,26 +4318,22 @@
       "id": "9f797de212b1befe343f",
       "name": "linux-modules-nvidia-615-open-vmware-6.8",
       "version": "6.8.0",
-      "release": "1011.11",
+      "release": "1015.15+1",
       "architecture": "amd64",
-      "summary": "Extra drivers for nvidia-615-open for the vmware-6.8 flavour",
-      "description": "Extra drivers for nvidia-615-open for the vmware-6.8 flavour",
+      "summary": "Extra drivers for nvidia-615-open for the vmware flavour (dummy transitional package)",
+      "description": "Extra drivers for nvidia-615-open for the vmware flavour (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
       "sourcePackage": "linux-restricted-modules-vmware",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 26624,
+      "installedSize": 27648,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-open-6.8.0-1011-vmware (= 6.8.0-1011.11)",
-          "nvidia-kernel-common-615 (>= 615.71.09)"
+          "linux-modules-nvidia-620-open-vmware-6.8"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [
-          "nvidia-dkms-615-open (= 615.71.09-0ubuntu0.24.04.2)",
-          "nvidia-prebuilt-kernel"
-        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -4793,7 +4867,7 @@
       "id": "9f8ad6dddd0ae217d82d",
       "name": "libobjc-12-dev-powerpc-cross",
       "version": "12.4.0",
-      "release": "2ubuntu1~24.04.1cross1",
+      "release": "2ubuntu1~24.04.2cross1",
       "architecture": "all",
       "summary": "Runtime library for GNU Objective-C applications (development files)",
       "description": "Runtime library for GNU Objective-C applications (development files)",
@@ -4805,9 +4879,9 @@
       "installedSize": 617472,
       "dependencies": {
         "requires": [
-          "gcc-12-cross-base (>= 12.4.0-2ubuntu1~24.04.1)",
-          "libgcc-12-dev-powerpc-cross (= 12.4.0-2ubuntu1~24.04.1cross1)",
-          "libobjc4-powerpc-cross (>= 12.4.0-2ubuntu1~24.04.1cross1)"
+          "gcc-12-cross-base (>= 12.4.0-2ubuntu1~24.04.2)",
+          "libgcc-12-dev-powerpc-cross (= 12.4.0-2ubuntu1~24.04.2cross1)",
+          "libobjc4-powerpc-cross (>= 12.4.0-2ubuntu1~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -5152,7 +5226,7 @@
       "id": "9f92a4630ad2afdbb3fa",
       "name": "python3-setuptools-whl",
       "version": "68.1.2",
-      "release": "2ubuntu1.2",
+      "release": "2ubuntu1.3",
       "architecture": "all",
       "summary": "Python Distutils Enhancements (wheel package)",
       "description": "Python Distutils Enhancements (wheel package)",
@@ -5161,7 +5235,7 @@
       "sourcePackage": "setuptools",
       "category": "universe/python",
       "repository": "official",
-      "installedSize": 896000,
+      "installedSize": 897024,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -5538,7 +5612,7 @@
     {
       "id": "9f9c7d08b54f1bb83942",
       "name": "nvidia-kernel-source-595-open",
-      "version": "595.99.02",
+      "version": "595.112.13",
       "release": "0ubuntu0.24.04.1",
       "architecture": "amd64",
       "summary": "NVIDIA kernel source package",
@@ -5548,7 +5622,7 @@
       "sourcePackage": "nvidia-graphics-drivers-595",
       "category": "restricted/libs",
       "repository": "official",
-      "installedSize": 29669376,
+      "installedSize": 29710336,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -5568,7 +5642,7 @@
       "id": "9f9dc226f619cdd063c5",
       "name": "cpp-14-doc",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1",
+      "release": "4ubuntu2~24.04.2",
       "architecture": "all",
       "summary": "Documentation for the GNU C preprocessor (cpp)",
       "description": "Documentation for the GNU C preprocessor (cpp)",
@@ -5590,10 +5664,60 @@
       }
     },
     {
+      "id": "9f9e54680462840e3f8f",
+      "name": "linux-modules-nvidia-620-open-6.8.0-1068-nvidia-lowlatency",
+      "version": "6.8.0",
+      "release": "1068.71.1+1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1068",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1068",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-nvidia-lowlatency",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27564032,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1068-nvidia-lowlatency | linux-image-unsigned-6.8.0-1068-nvidia-lowlatency",
+          "nvidia-kernel-common-620 (<= 620.73.04-1)",
+          "nvidia-kernel-common-620 (>= 620.73.04)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "9fa0897fb7f7551d4a6f",
+      "name": "linux-objects-nvidia-595-open-6.8.0-163-lowlatency",
+      "version": "6.8.0",
+      "release": "163.163.1+1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-163 (objects)",
+      "description": "Linux kernel nvidia modules for version 6.8.0-163 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-lowlatency",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 26391552,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "9fa24bda88838591ba93",
       "name": "libgcc-11-dev-amd64-cross",
       "version": "11.5.0",
-      "release": "1ubuntu1~24.04.1cross1",
+      "release": "1ubuntu1~24.04.2cross1",
       "architecture": "all",
       "summary": "GCC support library (development files)",
       "description": "GCC support library (development files)",
@@ -5605,16 +5729,16 @@
       "installedSize": 14202880,
       "dependencies": {
         "requires": [
-          "gcc-11-cross-base (>= 11.5.0-1ubuntu1~24.04.1)",
-          "libasan6-amd64-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)",
-          "libatomic1-amd64-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)",
-          "libgcc-s1-amd64-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)",
-          "libgomp1-amd64-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)",
-          "libitm1-amd64-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)",
-          "liblsan0-amd64-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)",
-          "libquadmath0-amd64-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)",
-          "libtsan0-amd64-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)",
-          "libubsan1-amd64-cross (>= 11.5.0-1ubuntu1~24.04.1cross1)"
+          "gcc-11-cross-base (>= 11.5.0-1ubuntu1~24.04.2)",
+          "libasan6-amd64-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)",
+          "libatomic1-amd64-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)",
+          "libgcc-s1-amd64-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)",
+          "libgomp1-amd64-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)",
+          "libitm1-amd64-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)",
+          "liblsan0-amd64-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)",
+          "libquadmath0-amd64-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)",
+          "libtsan0-amd64-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)",
+          "libubsan1-amd64-cross (>= 11.5.0-1ubuntu1~24.04.2cross1)"
         ],
         "recommends": [
           "libc6-dev-amd64-cross (>= 2.13-0ubuntu6)"
@@ -5631,7 +5755,7 @@
       "id": "9fa2558396a49f9bccfc",
       "name": "linux-modules-nvidia-595-server-6.8.0-1011-vmware",
       "version": "6.8.0",
-      "release": "1011.11",
+      "release": "1011.11+1",
       "architecture": "amd64",
       "summary": "Linux kernel nvidia modules for version 6.8.0-1011",
       "description": "Linux kernel nvidia modules for version 6.8.0-1011",
@@ -5644,9 +5768,9 @@
         "requires": [
           "debconf (>= 0.5) | debconf-2.0",
           "linux-image-6.8.0-1011-vmware | linux-image-unsigned-6.8.0-1011-vmware",
-          "linux-objects-nvidia-595-server-6.8.0-1011-vmware (= 6.8.0-1011.11)",
-          "linux-signatures-nvidia-6.8.0-1011-vmware (= 6.8.0-1011.11)",
-          "nvidia-kernel-common-595-server (>= 595.91.07)"
+          "linux-objects-nvidia-595-server-6.8.0-1011-vmware (= 6.8.0-1011.11+1)",
+          "linux-signatures-nvidia-6.8.0-1011-vmware (= 6.8.0-1011.11+1)",
+          "nvidia-kernel-common-595-server (>= 595.112.07)"
         ],
         "recommends": [],
         "suggests": [],
@@ -5684,7 +5808,7 @@
       "id": "9fa558e5eec88b67de13",
       "name": "linux-modules-nvidia-570-server-aws-lts-24.04",
       "version": "6.8.0",
-      "release": "1070.76",
+      "release": "1076.82+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570-server for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570-server for the aws flavour (dummy transitional package)",
@@ -6502,7 +6626,7 @@
       "id": "9fb3fa16c56f893ac1fd",
       "name": "libgo-12-dev-armel-cross",
       "version": "12.4.0",
-      "release": "2ubuntu1~24.04.1cross1",
+      "release": "2ubuntu1~24.04.2cross1",
       "architecture": "all",
       "summary": "Runtime library for GNU Go applications (development files)",
       "description": "Runtime library for GNU Go applications (development files)",
@@ -6514,9 +6638,9 @@
       "installedSize": 83756032,
       "dependencies": {
         "requires": [
-          "gcc-12-cross-base (>= 12.4.0-2ubuntu1~24.04.1)",
-          "libgcc-12-dev-armel-cross (= 12.4.0-2ubuntu1~24.04.1cross1)",
-          "libgo21-armel-cross (>= 12.4.0-2ubuntu1~24.04.1cross1)"
+          "gcc-12-cross-base (>= 12.4.0-2ubuntu1~24.04.2)",
+          "libgcc-12-dev-armel-cross (= 12.4.0-2ubuntu1~24.04.2cross1)",
+          "libgo21-armel-cross (>= 12.4.0-2ubuntu1~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -6927,7 +7051,7 @@
       "id": "9fc1ddefcc95359f5fa6",
       "name": "libasan8-ppc64el-cross",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1cross1",
+      "release": "4ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "AddressSanitizer -- a fast memory error detector",
       "description": "AddressSanitizer -- a fast memory error detector",
@@ -6939,7 +7063,7 @@
       "installedSize": 11560960,
       "dependencies": {
         "requires": [
-          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.1)",
+          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.2)",
           "libc6-ppc64el-cross (>= 2.39)",
           "libgcc-s1-ppc64el-cross (>= 3.3)"
         ],
@@ -7264,7 +7388,7 @@
       "id": "9fccfb988db4f051dbba",
       "name": "gm2-14-aarch64-linux-gnu",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1cross1",
+      "release": "4ubuntu2~24.04.2cross1",
       "architecture": "amd64",
       "summary": "GNU Modula-2 compiler for the aarch64-linux-gnu architecture",
       "description": "GNU Modula-2 compiler for the aarch64-linux-gnu architecture",
@@ -7276,7 +7400,7 @@
       "installedSize": 38321152,
       "dependencies": {
         "requires": [
-          "g++-14-aarch64-linux-gnu (>= 14.2.0-4ubuntu2~24.04.1cross1)",
+          "g++-14-aarch64-linux-gnu (>= 14.2.0-4ubuntu2~24.04.2cross1)",
           "gcc-14-aarch64-linux-gnu-base (>= 14)",
           "libc6 (>= 2.38)",
           "libgcc-s1 (>= 3.0)",
@@ -7441,7 +7565,7 @@
       "id": "9fcf3be297f0284d0f3b",
       "name": "linux-objects-nvidia-595-7.0.0-1020-azure",
       "version": "7.0.0",
-      "release": "1020.21~24.04.2",
+      "release": "1020.21~24.04.2+1",
       "architecture": "amd64",
       "summary": "Linux kernel nvidia modules for version 7.0.0-1020 (objects)",
       "description": "Linux kernel nvidia modules for version 7.0.0-1020 (objects)",
@@ -7449,7 +7573,7 @@
       "sourcePackage": "linux-restricted-modules-azure-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 187315200,
+      "installedSize": 187323392,
       "dependencies": {
         "requires": [
           "binutils"
@@ -8500,7 +8624,7 @@
       "id": "9fe876c6937c0de1dd2a",
       "name": "linux-modules-nvidia-570-azure-fde-6.8",
       "version": "6.8.0",
-      "release": "1072.79",
+      "release": "1076.83+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-570 for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-570 for the azure-fde flavour (dummy transitional package)",
@@ -8879,7 +9003,7 @@
       "id": "9ff1f094955ca863b54e",
       "name": "postgresql-16-partman",
       "version": "5.0.1",
-      "release": "1",
+      "release": "1ubuntu0.1",
       "architecture": "amd64",
       "summary": "PostgreSQL Partition Manager",
       "description": "PostgreSQL Partition Manager",
@@ -8923,6 +9047,34 @@
           "libc6 (>= 2.38)",
           "libgcc-s1 (>= 3.3.1)",
           "libstdc++6 (>= 13.1)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "9ff2a194147ff1ee5f2f",
+      "name": "linux-modules-nvidia-580-server-7.0.0-56-generic",
+      "version": "7.0.0",
+      "release": "56.56~24.04.1+1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-56",
+      "description": "Linux kernel nvidia modules for version 7.0.0-56",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-hwe-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 28672,
+      "dependencies": {
+        "requires": [
+          "debconf (>= 0.5) | debconf-2.0",
+          "linux-image-7.0.0-56-generic | linux-image-unsigned-7.0.0-56-generic",
+          "linux-objects-nvidia-580-server-7.0.0-56-generic (= 7.0.0-56.56~24.04.1+1)",
+          "linux-signatures-nvidia-7.0.0-56-generic (= 7.0.0-56.56~24.04.1+1)",
+          "nvidia-kernel-common-580-server (>= 580.196.11)"
         ],
         "recommends": [],
         "suggests": [],
@@ -9022,7 +9174,7 @@
       "name": "cryptsetup-ssh",
       "epoch": "2",
       "version": "2.7.0",
-      "release": "1ubuntu4.2",
+      "release": "1ubuntu4.4",
       "architecture": "amd64",
       "summary": "disk encryption support - experimental SSH token handler",
       "description": "disk encryption support - experimental SSH token handler",
@@ -9031,7 +9183,7 @@
       "sourcePackage": "cryptsetup",
       "category": "universe/admin",
       "repository": "official",
-      "installedSize": 95232,
+      "installedSize": 96256,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.38)",
@@ -9040,7 +9192,7 @@
           "libssh-4 (>= 0.8.0)"
         ],
         "recommends": [
-          "cryptsetup-bin (>= 2:2.7.0-1ubuntu4.2)"
+          "cryptsetup-bin (>= 2:2.7.0-1ubuntu4.4)"
         ],
         "suggests": [],
         "provides": [],
@@ -9296,7 +9448,7 @@
       "id": "9ffd08ae68156204471f",
       "name": "linux-objects-nvidia-595-6.8.0-1068-oracle",
       "version": "6.8.0",
-      "release": "1068.72",
+      "release": "1068.72+1",
       "architecture": "amd64",
       "summary": "Linux kernel nvidia modules for version 6.8.0-1068 (objects)",
       "description": "Linux kernel nvidia modules for version 6.8.0-1068 (objects)",
@@ -9304,7 +9456,7 @@
       "sourcePackage": "linux-restricted-modules-oracle",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 185181184,
+      "installedSize": 185190400,
       "dependencies": {
         "requires": [
           "binutils"

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "alpine",
   "collections": [
     {
@@ -309,6 +309,10 @@
         },
         {
           "name": "so:libpulse.so.0",
+          "role": "default"
+        },
+        {
+          "name": "so:libseccomp.so.2",
           "role": "default"
         },
         {
@@ -2205,14 +2209,6 @@
           "role": "default"
         },
         {
-          "name": "gvfs-afp",
-          "role": "default"
-        },
-        {
-          "name": "gvfs-archive",
-          "role": "default"
-        },
-        {
           "name": "gvfs-avahi",
           "role": "default"
         },
@@ -2270,6 +2266,10 @@
         },
         {
           "name": "snapshot",
+          "role": "default"
+        },
+        {
+          "name": "sushi",
           "role": "default"
         },
         {
@@ -2352,10 +2352,6 @@
         },
         {
           "name": "libgnome-desktop-4",
-          "role": "default"
-        },
-        {
-          "name": "libgnome-rr-4",
           "role": "default"
         }
       ],
@@ -2829,7 +2825,7 @@
           "role": "default"
         },
         {
-          "name": "so:libfmt.so.11",
+          "name": "so:libfmt.so.12",
           "role": "default"
         },
         {
@@ -3981,12 +3977,16 @@
         "en": "llama-server"
       },
       "descriptions": {
-        "en": "llama.cpp server"
+        "en": "llama-server tool from llama.cpp"
       },
       "visible": true,
       "default": false,
       "installTarget": "llama-server",
       "members": [
+        {
+          "name": "llama.cpp-libs",
+          "role": "default"
+        },
         {
           "name": "so:libc.musl-x86_64.so.1",
           "role": "default"
@@ -4350,11 +4350,11 @@
       "installTarget": "mosh-server",
       "members": [
         {
-          "name": "so:libabsl_log_internal_check_op.so.2508.0.0",
+          "name": "so:libabsl_log_internal_check_op.so.2608.0.0",
           "role": "default"
         },
         {
-          "name": "so:libabsl_log_internal_message.so.2508.0.0",
+          "name": "so:libabsl_log_internal_message.so.2608.0.0",
           "role": "default"
         },
         {
@@ -5098,10 +5098,6 @@
           "role": "default"
         },
         {
-          "name": "so:libGeoIP.so.1",
-          "role": "default"
-        },
-        {
           "name": "so:libc.musl-x86_64.so.1",
           "role": "default"
         },
@@ -5110,7 +5106,19 @@
           "role": "default"
         },
         {
+          "name": "so:libcurl.so.4",
+          "role": "default"
+        },
+        {
           "name": "so:libczmq.so.4",
+          "role": "default"
+        },
+        {
+          "name": "so:libmagic.so.1",
+          "role": "default"
+        },
+        {
+          "name": "so:libmaxminddb.so.0",
           "role": "default"
         },
         {
@@ -5185,6 +5193,64 @@
         },
         {
           "name": "so:libp11-kit.so.0",
+          "role": "default"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "metapackage:pandoc-cli-pdf-basic",
+      "sourceId": "pandoc-cli-pdf-basic",
+      "type": "metapackage",
+      "names": {
+        "en": "pandoc-cli-pdf-basic"
+      },
+      "descriptions": {
+        "en": "Pandoc pdf support, basic - meta package"
+      },
+      "visible": true,
+      "default": false,
+      "installTarget": "pandoc-cli-pdf-basic",
+      "members": [
+        {
+          "name": "pandoc-cli",
+          "role": "default"
+        },
+        {
+          "name": "texlive",
+          "role": "default"
+        },
+        {
+          "name": "texmf-dist-fontsrecommended",
+          "role": "default"
+        },
+        {
+          "name": "texmf-dist-latexrecommended",
+          "role": "default"
+        }
+      ],
+      "children": []
+    },
+    {
+      "id": "metapackage:pandoc-cli-pdf-extra",
+      "sourceId": "pandoc-cli-pdf-extra",
+      "type": "metapackage",
+      "names": {
+        "en": "pandoc-cli-pdf-extra"
+      },
+      "descriptions": {
+        "en": "Pandoc pdf support, extra - meta package"
+      },
+      "visible": true,
+      "default": false,
+      "installTarget": "pandoc-cli-pdf-extra",
+      "members": [
+        {
+          "name": "pandoc-pdf-minimal",
+          "role": "default"
+        },
+        {
+          "name": "texlive-most",
           "role": "default"
         }
       ],
@@ -5376,10 +5442,6 @@
           "role": "default"
         },
         {
-          "name": "so:libKF6Completion.so.6",
-          "role": "default"
-        },
-        {
           "name": "so:libKF6ConfigCore.so.6",
           "role": "default"
         },
@@ -5504,7 +5566,7 @@
           "role": "default"
         },
         {
-          "name": "so:libPlasma.so.7",
+          "name": "so:libPlasma.so.8",
           "role": "default"
         },
         {
@@ -5516,7 +5578,7 @@
           "role": "default"
         },
         {
-          "name": "so:libPlasmaQuick.so.7",
+          "name": "so:libPlasmaQuick.so.8",
           "role": "default"
         },
         {
@@ -5568,19 +5630,7 @@
           "role": "default"
         },
         {
-          "name": "so:libX11-xcb.so.1",
-          "role": "default"
-        },
-        {
           "name": "so:libX11.so.6",
-          "role": "default"
-        },
-        {
-          "name": "so:libXcursor.so.1",
-          "role": "default"
-        },
-        {
-          "name": "so:libXi.so.6",
           "role": "default"
         },
         {
@@ -5628,7 +5678,11 @@
           "role": "default"
         },
         {
-          "name": "so:libprocesscore.so.10",
+          "name": "so:libpolkit-qt6-core-1.so.1",
+          "role": "default"
+        },
+        {
+          "name": "so:libprocesscore.so.11",
           "role": "default"
         },
         {
@@ -5653,10 +5707,6 @@
         },
         {
           "name": "so:libxcb-keysyms.so.1",
-          "role": "default"
-        },
-        {
-          "name": "so:libxcb-xkb.so.1",
           "role": "default"
         },
         {
@@ -5851,6 +5901,10 @@
         {
           "name": "xdg-user-dirs",
           "role": "default"
+        },
+        {
+          "name": "xwayland",
+          "role": "default"
         }
       ],
       "children": []
@@ -5949,10 +6003,6 @@
         },
         {
           "name": "elogind",
-          "role": "default"
-        },
-        {
-          "name": "hfd-service",
           "role": "default"
         },
         {
@@ -6295,6 +6345,91 @@
       "children": []
     },
     {
+      "id": "metapackage:qgis-server",
+      "sourceId": "qgis-server",
+      "type": "metapackage",
+      "names": {
+        "en": "qgis-server"
+      },
+      "descriptions": {
+        "en": "FCGI-based OGC web map server"
+      },
+      "visible": true,
+      "default": false,
+      "installTarget": "qgis-server",
+      "members": [
+        {
+          "name": "font-cantarell",
+          "role": "default"
+        },
+        {
+          "name": "font-opensans",
+          "role": "default"
+        },
+        {
+          "name": "postgresql-client",
+          "role": "default"
+        },
+        {
+          "name": "python3~3.14",
+          "role": "default"
+        },
+        {
+          "name": "qt6-qtbase-sqlite",
+          "role": "default"
+        },
+        {
+          "name": "so:libQt6Core.so.6",
+          "role": "default"
+        },
+        {
+          "name": "so:libQt6Core5Compat.so.6",
+          "role": "default"
+        },
+        {
+          "name": "so:libQt6Gui.so.6",
+          "role": "default"
+        },
+        {
+          "name": "so:libQt6Network.so.6",
+          "role": "default"
+        },
+        {
+          "name": "so:libQt6Widgets.so.6",
+          "role": "default"
+        },
+        {
+          "name": "so:libQt6Xml.so.6",
+          "role": "default"
+        },
+        {
+          "name": "so:libc.musl-x86_64.so.1",
+          "role": "default"
+        },
+        {
+          "name": "so:libfcgi.so.0",
+          "role": "default"
+        },
+        {
+          "name": "so:libgcc_s.so.1",
+          "role": "default"
+        },
+        {
+          "name": "so:libpython3.14.so.1.0",
+          "role": "default"
+        },
+        {
+          "name": "so:libqgis_core.so.3.44.15",
+          "role": "default"
+        },
+        {
+          "name": "so:libstdc++.so.6",
+          "role": "default"
+        }
+      ],
+      "children": []
+    },
+    {
       "id": "metapackage:rabbitmq-server",
       "sourceId": "rabbitmq-server",
       "type": "metapackage",
@@ -6313,7 +6448,7 @@
           "role": "default"
         },
         {
-          "name": "erlang27",
+          "name": "erlang28",
           "role": "default"
         }
       ],
@@ -6505,6 +6640,10 @@
         },
         {
           "name": "so:libgenrand-private-samba.so",
+          "role": "default"
+        },
+        {
+          "name": "so:libgensec-private-samba.so",
           "role": "default"
         },
         {
@@ -6725,7 +6864,7 @@
           "role": "default"
         },
         {
-          "name": "so:libFLAC.so.12",
+          "name": "so:libFLAC.so.14",
           "role": "default"
         },
         {
@@ -7018,27 +7157,27 @@
           "role": "default"
         },
         {
-          "name": "so:libabsl_strings.so.2508.0.0",
+          "name": "so:libabsl_strings.so.2608.0.0",
           "role": "default"
         },
         {
-          "name": "so:libabsl_throw_delegate.so.2508.0.0",
+          "name": "so:libabsl_throw_delegate.so.2608.0.0",
           "role": "default"
         },
         {
-          "name": "so:libada.so.3",
+          "name": "so:libada.so.4",
           "role": "default"
         },
         {
-          "name": "so:libavcodec.so.62",
+          "name": "so:libavcodec.so.63",
           "role": "default"
         },
         {
-          "name": "so:libavfilter.so.11",
+          "name": "so:libavfilter.so.12",
           "role": "default"
         },
         {
-          "name": "so:libavformat.so.62",
+          "name": "so:libavformat.so.63",
           "role": "default"
         },
         {
@@ -7046,11 +7185,15 @@
           "role": "default"
         },
         {
-          "name": "so:libavutil.so.60",
+          "name": "so:libavutil.so.61",
           "role": "default"
         },
         {
           "name": "so:libc.musl-x86_64.so.1",
+          "role": "default"
+        },
+        {
+          "name": "so:libcairo.so.2",
           "role": "default"
         },
         {
@@ -7063,6 +7206,10 @@
         },
         {
           "name": "so:libdispatch.so",
+          "role": "default"
+        },
+        {
+          "name": "so:libfontconfig.so.1",
           "role": "default"
         },
         {
@@ -7094,11 +7241,11 @@
           "role": "default"
         },
         {
-          "name": "so:libjxl.so.0.11",
+          "name": "so:libjxl.so.0.12",
           "role": "default"
         },
         {
-          "name": "so:libjxl_threads.so.0.11",
+          "name": "so:libjxl_threads.so.0.12",
           "role": "default"
         },
         {
@@ -7122,11 +7269,19 @@
           "role": "default"
         },
         {
-          "name": "so:libpipewire-0.3.so.0",
+          "name": "so:libpango-1.0.so.0",
           "role": "default"
         },
         {
-          "name": "so:libprotobuf-lite.so.31",
+          "name": "so:libpangocairo-1.0.so.0",
+          "role": "default"
+        },
+        {
+          "name": "so:libpangoft2-1.0.so.0",
+          "role": "default"
+        },
+        {
+          "name": "so:libpipewire-0.3.so.0",
           "role": "default"
         },
         {
@@ -7146,27 +7301,27 @@
           "role": "default"
         },
         {
-          "name": "so:libswresample.so.6",
+          "name": "so:libswresample.so.7",
           "role": "default"
         },
         {
-          "name": "so:libswscale.so.9",
+          "name": "so:libswscale.so.10",
           "role": "default"
         },
         {
-          "name": "so:libvpx.so.11",
+          "name": "so:libtlottie.so",
           "role": "default"
         },
         {
-          "name": "so:libxcb-keysyms.so.1",
+          "name": "so:libudev.so.1",
           "role": "default"
         },
         {
-          "name": "so:libxcb-record.so.0",
+          "name": "so:libvpx.so.12",
           "role": "default"
         },
         {
-          "name": "so:libxcb-screensaver.so.0",
+          "name": "so:libwallet_engine.so",
           "role": "default"
         },
         {
@@ -7293,7 +7448,7 @@
           "role": "default"
         },
         {
-          "name": "so:libweston-14.so.0",
+          "name": "so:libweston-16.so.0",
           "role": "default"
         }
       ],
@@ -7404,15 +7559,15 @@
           "role": "default"
         },
         {
-          "name": "so:libavcodec.so.62",
+          "name": "so:libavcodec.so.63",
           "role": "default"
         },
         {
-          "name": "so:libavformat.so.62",
+          "name": "so:libavformat.so.63",
           "role": "default"
         },
         {
-          "name": "so:libavutil.so.60",
+          "name": "so:libavutil.so.61",
           "role": "default"
         },
         {
@@ -7424,7 +7579,7 @@
           "role": "default"
         },
         {
-          "name": "so:libggml.so.0",
+          "name": "so:libggml.so.1",
           "role": "default"
         },
         {
@@ -7432,7 +7587,7 @@
           "role": "default"
         },
         {
-          "name": "so:libswresample.so.6",
+          "name": "so:libswresample.so.7",
           "role": "default"
         },
         {

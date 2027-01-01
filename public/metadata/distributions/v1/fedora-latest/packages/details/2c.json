@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "fedora",
   "shard": "2c",
   "items": [
@@ -213,35 +213,107 @@
       }
     },
     {
+      "id": "2c6ac07f505c5f492beb",
+      "name": "lxqt-session",
+      "epoch": "0",
+      "version": "2.5.0",
+      "release": "1.fc45",
+      "architecture": "amd64",
+      "summary": "Main session for LXQt desktop suite",
+      "description": "Main session for LXQt desktop suite.",
+      "homepage": "https://lxqt-project.org/",
+      "license": "LGPL-2.1-only",
+      "sourcePackage": "lxqt-session-2.5.0-1.fc45.src.rpm",
+      "repository": "updates",
+      "installedSize": 1003204,
+      "downloadSize": 288774,
+      "dependencies": {
+        "requires": [
+          "libKF6WindowSystem.so.6()(64bit)",
+          "libLayerShellQtInterface.so.6()(64bit)",
+          "libQt6Core.so.6()(64bit)",
+          "libQt6Core.so.6(Qt_6)(64bit)",
+          "libQt6Core.so.6(Qt_6.11)(64bit)",
+          "libQt6DBus.so.6()(64bit)",
+          "libQt6DBus.so.6(Qt_6)(64bit)",
+          "libQt6Gui.so.6()(64bit)",
+          "libQt6Gui.so.6(Qt_6)(64bit)",
+          "libQt6Widgets.so.6()(64bit)",
+          "libQt6Widgets.so.6(Qt_6)(64bit)",
+          "libQt6Xdg.so.4()(64bit)",
+          "libX11.so.6()(64bit)",
+          "libc.so.6(GLIBC_2.34)(64bit)",
+          "liblxqt.so.2()(64bit)",
+          "libproc2.so.1()(64bit)",
+          "libproc2.so.1(LIBPROC_2)(64bit)",
+          "libstdc++.so.6()(64bit)",
+          "libstdc++.so.6(CXXABI_1.3)(64bit)",
+          "libstdc++.so.6(CXXABI_1.3.9)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4)(64bit)",
+          "libudev.so.1()(64bit)",
+          "libudev.so.1(LIBUDEV_183)(64bit)",
+          "lxqt-wayland-session",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [
+          "lxqt-x11-session",
+          "pcmanfm-qt"
+        ],
+        "suggests": [],
+        "provides": [
+          "application()",
+          "application(lxqt-config-session.desktop)",
+          "application(lxqt-hibernate.desktop)",
+          "application(lxqt-leave.desktop)",
+          "application(lxqt-lockscreen.desktop)",
+          "application(lxqt-logout.desktop)",
+          "application(lxqt-reboot.desktop)",
+          "application(lxqt-shutdown.desktop)",
+          "application(lxqt-suspend.desktop)",
+          "config(lxqt-session) = 2.5.0-1.fc45",
+          "lxqt-session = 2.5.0-1.fc45",
+          "lxqt-session(x86-64) = 2.5.0-1.fc45",
+          "lxqt-session-l10n = 2.5.0-1.fc45"
+        ],
+        "conflicts": [
+          "lxqt-session < 2.1.1-5"
+        ],
+        "replaces": [
+          "lxqt-session < 2.1.1-5",
+          "lxqt-session-l10n < 2.5.0-1.fc45"
+        ]
+      }
+    },
+    {
       "id": "2c6c07d1db9194d46030",
       "name": "kernel",
       "epoch": "0",
-      "version": "7.3.6",
+      "version": "7.3.11",
       "release": "300.fc45",
       "architecture": "amd64",
       "summary": "The Linux kernel",
       "description": "The kernel meta package",
       "homepage": "https://www.kernel.org/",
       "license": "((GPL-2.0-only WITH Linux-syscall-note) OR CDDL-1.0) AND ((GPL-2.0-only WITH Linux-syscall-note) OR Linux-OpenIB) AND 0BSD AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND BSD-3-Clause-Clear AND CC0-1.0 AND GFDL-1.1-no-invariants-or-later AND GPL-1.0-or-later AND (GPL-1.0-or-later WITH Linux-syscall-note) AND GPL-2.0-only AND (GPL-2.0-only OR CDDL-1.0) AND (GPL-2.0-only OR GFDL-1.2-no-invariants-only) AND (GPL-2.0-only OR GFDL-1.2-no-invariants-or-later) AND (GPL-2.0-only WITH Linux-syscall-note) AND GPL-2.0-or-later AND (GPL-2.0-or-later OR CC-BY-4.0) AND (GPL-2.0-or-later WITH GCC-exception-2.0) AND (GPL-2.0-or-later WITH Linux-syscall-note) AND ISC AND LGPL-2.0-or-later AND (LGPL-2.0-or-later WITH Linux-syscall-note) AND LGPL-2.1-only AND (LGPL-2.1-only WITH Linux-syscall-note) AND LGPL-2.1-or-later AND (LGPL-2.1-or-later WITH Linux-syscall-note) AND (Linux-OpenIB OR GPL-2.0-only) AND (Linux-OpenIB OR GPL-2.0-only OR BSD-2-Clause) AND Linux-man-pages-copyleft AND MIT AND (MPL-1.1 OR GPL-2.0-only) AND (X11 OR GPL-2.0-only) AND (X11 OR GPL-2.0-or-later) AND Zlib AND (copyleft-next-0.3.1 OR GPL-2.0-or-later)",
-      "sourcePackage": "kernel-7.3.6-300.fc45.src.rpm",
+      "sourcePackage": "kernel-7.3.11-300.fc45.src.rpm",
       "repository": "updates",
       "installedSize": 0,
-      "downloadSize": 253997,
+      "downloadSize": 254885,
       "dependencies": {
         "requires": [
-          "(kernel-modules-extra-uname-r = 7.3.6-300.fc45.x86_64 if kernel-modules-extra-matched)",
-          "kernel-core-uname-r = 7.3.6-300.fc45.x86_64",
-          "kernel-modules-core-uname-r = 7.3.6-300.fc45.x86_64",
-          "kernel-modules-uname-r = 7.3.6-300.fc45.x86_64"
+          "(kernel-modules-extra-uname-r = 7.3.11-300.fc45.x86_64 if kernel-modules-extra-matched)",
+          "kernel-core-uname-r = 7.3.11-300.fc45.x86_64",
+          "kernel-modules-core-uname-r = 7.3.11-300.fc45.x86_64",
+          "kernel-modules-uname-r = 7.3.11-300.fc45.x86_64"
         ],
         "recommends": [],
         "suggests": [
-          "kernel-core = 7.3.6-300.fc45"
+          "kernel-core = 7.3.11-300.fc45"
         ],
         "provides": [
           "installonlypkg(kernel)",
-          "kernel = 7.3.6-300.fc45",
-          "kernel(x86-64) = 7.3.6-300.fc45"
+          "kernel = 7.3.11-300.fc45",
+          "kernel(x86-64) = 7.3.11-300.fc45"
         ],
         "conflicts": [],
         "replaces": []
@@ -291,6 +363,67 @@
         ],
         "conflicts": [],
         "replaces": []
+      }
+    },
+    {
+      "id": "2c8309fbc4008f0c576c",
+      "name": "qterminal",
+      "epoch": "0",
+      "version": "2.5.0",
+      "release": "1.fc45",
+      "architecture": "amd64",
+      "summary": "Advanced Qt6-based terminal emulator",
+      "description": "Advanced Qt6-based terminal emulator with many useful bells and whistles.",
+      "homepage": "https://github.com/qterminal/qterminal",
+      "license": "GPL-2.0-only",
+      "sourcePackage": "qterminal-2.5.0-1.fc45.src.rpm",
+      "repository": "updates",
+      "installedSize": 1606968,
+      "downloadSize": 394257,
+      "dependencies": {
+        "requires": [
+          "libLayerShellQtInterface.so.6()(64bit)",
+          "libQt6Core.so.6()(64bit)",
+          "libQt6Core.so.6(Qt_6)(64bit)",
+          "libQt6Core.so.6(Qt_6.11)(64bit)",
+          "libQt6DBus.so.6()(64bit)",
+          "libQt6DBus.so.6(Qt_6)(64bit)",
+          "libQt6Gui.so.6()(64bit)",
+          "libQt6Gui.so.6(Qt_6)(64bit)",
+          "libQt6Widgets.so.6()(64bit)",
+          "libQt6Widgets.so.6(Qt_6)(64bit)",
+          "libX11.so.6()(64bit)",
+          "libc.so.6(GLIBC_2.34)(64bit)",
+          "libcanberra.so.0()(64bit)",
+          "libqtermwidget6.so.2()(64bit)",
+          "libstdc++.so.6()(64bit)",
+          "libstdc++.so.6(CXXABI_1.3)(64bit)",
+          "libstdc++.so.6(CXXABI_1.3.9)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4)(64bit)",
+          "libstdc++.so.6(GLIBCXX_3.4.14)(64bit)",
+          "qtermwidget >= 2.5.0",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "application()",
+          "application(qterminal-drop.desktop)",
+          "application(qterminal.desktop)",
+          "metainfo()",
+          "metainfo(qterminal.metainfo.xml)",
+          "qterminal = 2.5.0-1.fc45",
+          "qterminal(x86-64) = 2.5.0-1.fc45",
+          "qterminal-common = 2.5.0-1.fc45",
+          "qterminal-l10n = 2.5.0-1.fc45",
+          "qterminal-qt5 = 2.5.0-1.fc45"
+        ],
+        "conflicts": [],
+        "replaces": [
+          "qterminal-common < 2.5.0-1.fc45",
+          "qterminal-l10n < 2.5.0-1.fc45",
+          "qterminal-qt5 < 2.5.0-1.fc45"
+        ]
       }
     },
     {
@@ -431,17 +564,17 @@
       "id": "2c9a017b3270b41d8a40",
       "name": "filelight",
       "epoch": "1",
-      "version": "26.08.3",
+      "version": "26.12.0",
       "release": "1.fc45",
       "architecture": "amd64",
       "summary": "Graphical disk usage statistics",
       "description": "Filelight allows you to quickly understand exactly where your diskspace\nis being used by graphically representing your file system.",
       "homepage": "https://utils.kde.org/projects/filelight",
       "license": "GPL-2.0-only OR GPL-3.0-only",
-      "sourcePackage": "filelight-26.08.3-1.fc45.src.rpm",
+      "sourcePackage": "filelight-26.12.0-1.fc45.src.rpm",
       "repository": "updates",
-      "installedSize": 1687728,
-      "downloadSize": 869823,
+      "installedSize": 1717107,
+      "downloadSize": 884395,
       "dependencies": {
         "requires": [
           "kf6-kcoreaddons",
@@ -461,7 +594,7 @@
           "libKF6WidgetsAddons.so.6()(64bit)",
           "libQt6Core.so.6()(64bit)",
           "libQt6Core.so.6(Qt_6)(64bit)",
-          "libQt6Core.so.6(Qt_6.11)(64bit)",
+          "libQt6Core.so.6(Qt_6.12)(64bit)",
           "libQt6Gui.so.6()(64bit)",
           "libQt6Gui.so.6(Qt_6)(64bit)",
           "libQt6Qml.so.6()(64bit)",
@@ -487,8 +620,8 @@
         "provides": [
           "application()",
           "application(org.kde.filelight.desktop)",
-          "filelight = 1:26.08.3-1.fc45",
-          "filelight(x86-64) = 1:26.08.3-1.fc45",
+          "filelight = 1:26.12.0-1.fc45",
+          "filelight(x86-64) = 1:26.12.0-1.fc45",
           "metainfo()",
           "metainfo(org.kde.filelight.appdata.xml)",
           "mimehandler(inode/directory)"
@@ -628,6 +761,52 @@
           "ccache(x86-64) = 4.13.6-3.fc45",
           "config(ccache) = 4.13.6-3.fc45",
           "group(ccache) = ZyBjY2FjaGUgLQAA"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "2ccc630e18a3e7817c13",
+      "name": "system-config-printer",
+      "epoch": "0",
+      "version": "1.5.18",
+      "release": "21.fc45",
+      "architecture": "amd64",
+      "summary": "A printer administration tool",
+      "description": "system-config-printer is a graphical user interface that allows\nthe user to configure a CUPS print server.",
+      "homepage": "https://github.com/OpenPrinting/system-config-printer",
+      "license": "GPL-2.0-or-later",
+      "sourcePackage": "system-config-printer-1.5.18-21.fc45.src.rpm",
+      "repository": "updates",
+      "installedSize": 1896497,
+      "downloadSize": 364250,
+      "dependencies": {
+        "requires": [
+          "/bin/sh",
+          "/usr/bin/python3",
+          "/usr/bin/sh",
+          "dbus-x11",
+          "desktop-file-utils >= 0.2.92",
+          "gtk3(x86-64)",
+          "libcanberra-gtk3",
+          "libnotify(x86-64)",
+          "python3-cairo(x86-64)",
+          "python3-dbus(x86-64)",
+          "python3-firewall",
+          "python3-gobject(x86-64)",
+          "system-config-printer-libs = 1.5.18-21.fc45",
+          "systemd"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "application()",
+          "application(system-config-printer.desktop)",
+          "metainfo()",
+          "metainfo(system-config-printer.appdata.xml)",
+          "system-config-printer = 1.5.18-21.fc45",
+          "system-config-printer(x86-64) = 1.5.18-21.fc45"
         ],
         "conflicts": [],
         "replaces": []

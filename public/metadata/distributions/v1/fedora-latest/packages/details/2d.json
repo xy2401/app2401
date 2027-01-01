@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "fedora",
   "shard": "2d",
   "items": [
@@ -175,17 +175,17 @@
       "id": "2d40c30fc61dd9e02137",
       "name": "nvme-cli",
       "epoch": "0",
-      "version": "2.16",
-      "release": "6.fc45",
+      "version": "2.17",
+      "release": "1.fc45",
       "architecture": "amd64",
       "summary": "NVMe management command line interface",
       "description": "nvme-cli provides NVM-Express user space tooling for Linux.",
       "homepage": "https://github.com/linux-nvme/nvme-cli",
       "license": "GPL-2.0-only",
-      "sourcePackage": "nvme-cli-2.16-6.fc45.src.rpm",
+      "sourcePackage": "nvme-cli-2.17-1.fc45.src.rpm",
       "repository": "updates",
-      "installedSize": 7303352,
-      "downloadSize": 1213742,
+      "installedSize": 7303267,
+      "downloadSize": 1213145,
       "dependencies": {
         "requires": [
           "/bin/sh",
@@ -226,9 +226,9 @@
         "recommends": [],
         "suggests": [],
         "provides": [
-          "config(nvme-cli) = 2.16-6.fc45",
-          "nvme-cli = 2.16-6.fc45",
-          "nvme-cli(x86-64) = 2.16-6.fc45"
+          "config(nvme-cli) = 2.17-1.fc45",
+          "nvme-cli = 2.17-1.fc45",
+          "nvme-cli(x86-64) = 2.17-1.fc45"
         ],
         "conflicts": [],
         "replaces": []
@@ -292,48 +292,36 @@
       }
     },
     {
-      "id": "2d920a005403f41dc613",
-      "name": "uresourced",
+      "id": "2d9b45c5f9ca85689ec9",
+      "name": "policycoreutils-python-utils",
       "epoch": "0",
-      "version": "0.5.4",
-      "release": "6.fc45",
-      "architecture": "amd64",
-      "summary": "Dynamically allocate resources to the active user",
-      "description": "This daemon dynamically assigns a resource allocation to the active\ngraphical user. If the user has an active graphical session managed\nusing systemd (e.g. GNOME), then the memory allocation will be used\nto protect the sessions core processes (session.slice).",
-      "homepage": "https://gitlab.freedesktop.org/benzea/uresourced",
-      "license": "LGPL-2.1-or-later",
-      "sourcePackage": "uresourced-0.5.4-6.fc45.src.rpm",
-      "repository": "fedora",
-      "installedSize": 120583,
-      "downloadSize": 70197,
+      "version": "3.12.1",
+      "release": "1.fc45",
+      "architecture": "noarch",
+      "summary": "SELinux policy core python utilities",
+      "description": "The policycoreutils-python-utils package contains the management tools use to manage\nan SELinux environment.",
+      "homepage": "https://github.com/SELinuxProject/selinux",
+      "license": "GPL-2.0-or-later",
+      "sourcePackage": "policycoreutils-3.12.1-1.fc45.src.rpm",
+      "repository": "updates",
+      "installedSize": 97782,
+      "downloadSize": 54017,
       "dependencies": {
         "requires": [
-          "/bin/sh",
-          "libc.so.6(GLIBC_2.34)(64bit)",
-          "libgcc_s.so.1()(64bit)",
-          "libgcc_s.so.1(GCC_3.0)(64bit)",
-          "libgcc_s.so.1(GCC_3.3.1)(64bit)",
-          "libgio-2.0.so.0()(64bit)",
-          "libglib-2.0.so.0()(64bit)",
-          "libgobject-2.0.so.0()(64bit)",
-          "libpipewire-0.3.so.0()(64bit)",
-          "libsystemd.so.0()(64bit)",
-          "libsystemd.so.0(LIBSYSTEMD_209)(64bit)",
-          "libsystemd.so.0(LIBSYSTEMD_221)(64bit)",
-          "libsystemd.so.0(LIBSYSTEMD_226)(64bit)",
-          "libsystemd.so.0(LIBSYSTEMD_239)(64bit)",
-          "libsystemd.so.0(LIBSYSTEMD_243)(64bit)",
-          "rtld(GNU_HASH)"
+          "/usr/bin/python3",
+          "filesystem(unmerged-sbin-symlinks)",
+          "python3-policycoreutils = 3.12.1-1.fc45"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "config(uresourced) = 0.5.4-6.fc45",
-          "uresourced = 0.5.4-6.fc45",
-          "uresourced(x86-64) = 0.5.4-6.fc45"
+          "/usr/sbin/semanage",
+          "policycoreutils-python-utils = 3.12.1-1.fc45"
         ],
         "conflicts": [],
-        "replaces": []
+        "replaces": [
+          "policycoreutils-python <= 2.4-4"
+        ]
       }
     },
     {
@@ -597,39 +585,6 @@
         "conflicts": [],
         "replaces": [
           "thunar-vcs-plugin <= 0.2.0-24"
-        ]
-      }
-    },
-    {
-      "id": "2df98499225589aa0643",
-      "name": "policycoreutils-python-utils",
-      "epoch": "0",
-      "version": "3.11",
-      "release": "2.fc45",
-      "architecture": "noarch",
-      "summary": "SELinux policy core python utilities",
-      "description": "The policycoreutils-python-utils package contains the management tools use to manage\nan SELinux environment.",
-      "homepage": "https://github.com/SELinuxProject/selinux",
-      "license": "GPL-2.0-or-later",
-      "sourcePackage": "policycoreutils-3.11-2.fc45.src.rpm",
-      "repository": "fedora",
-      "installedSize": 96792,
-      "downloadSize": 53290,
-      "dependencies": {
-        "requires": [
-          "/usr/bin/python3",
-          "filesystem(unmerged-sbin-symlinks)",
-          "python3-policycoreutils = 3.11-2.fc45"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "/usr/sbin/semanage",
-          "policycoreutils-python-utils = 3.11-2.fc45"
-        ],
-        "conflicts": [],
-        "replaces": [
-          "policycoreutils-python <= 2.4-4"
         ]
       }
     }

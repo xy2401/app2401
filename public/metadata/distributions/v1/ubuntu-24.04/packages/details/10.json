@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "10",
   "items": [
@@ -120,7 +120,7 @@
       "id": "1003831abb1b45a0b42f",
       "name": "linux-modules-nvidia-535-open-aws-6.8",
       "version": "6.8.0",
-      "release": "1070.76",
+      "release": "1076.82+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-open for the aws flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-open for the aws flavour (dummy transitional package)",
@@ -947,7 +947,7 @@
       "name": "login",
       "epoch": "1",
       "version": "4.13+dfsg1",
-      "release": "4ubuntu3.2",
+      "release": "4ubuntu3.4",
       "architecture": "amd64",
       "summary": "system login tools",
       "description": "system login tools",
@@ -1955,7 +1955,7 @@
       "id": "102b37c0054eb9213207",
       "name": "linux-objects-nvidia-580-server-open-6.17.0-1004-vmware",
       "version": "6.17.0",
-      "release": "1004.4+3",
+      "release": "1004.4+5",
       "architecture": "amd64",
       "summary": "Linux kernel nvidia modules for version 6.17.0-1004 (objects)",
       "description": "Linux kernel nvidia modules for version 6.17.0-1004 (objects)",
@@ -1963,7 +1963,7 @@
       "sourcePackage": "linux-restricted-modules-vmware-6.17",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 26317824,
+      "installedSize": 26355712,
       "dependencies": {
         "requires": [
           "binutils"
@@ -2140,7 +2140,7 @@
       "id": "102fb346a1d79c47917c",
       "name": "gm2-12",
       "version": "12.4.0",
-      "release": "2ubuntu1~24.04.1",
+      "release": "2ubuntu1~24.04.2",
       "architecture": "amd64",
       "summary": "GNU Modula-2 compiler",
       "description": "GNU Modula-2 compiler",
@@ -2149,14 +2149,14 @@
       "sourcePackage": "gcc-12",
       "category": "universe/devel",
       "repository": "official",
-      "installedSize": 38351872,
+      "installedSize": 38352896,
       "dependencies": {
         "requires": [
           "g++-12 (>= 12)",
           "gcc-12-base (>= 12)",
           "libc6 (>= 2.38)",
           "libgcc-s1 (>= 3.0)",
-          "libgm2-12-dev (= 12.4.0-2ubuntu1~24.04.1)",
+          "libgm2-12-dev (= 12.4.0-2ubuntu1~24.04.2)",
           "libgmp10 (>= 2:6.3.0+dfsg)",
           "libisl23 (>= 0.15)",
           "libmpc3 (>= 1.1.0)",
@@ -2891,7 +2891,7 @@
     {
       "id": "1040ac74af522c2da9ab",
       "name": "libnvidia-extra-595-server",
-      "version": "595.91.07",
+      "version": "595.112.13",
       "release": "0ubuntu0.24.04.1",
       "architecture": "amd64",
       "summary": "Extra libraries for the NVIDIA Server Driver",
@@ -2905,7 +2905,7 @@
       "dependencies": {
         "requires": [
           "libc6 (>= 2.34)",
-          "nvidia-kernel-common-595-server-595.91.07"
+          "nvidia-kernel-common-595-server-595.112.13"
         ],
         "recommends": [],
         "suggests": [],
@@ -2919,6 +2919,30 @@
           "libnvidia-common-595-server (<< 440.64-0ubuntu3~)",
           "libnvidia-extra"
         ]
+      }
+    },
+    {
+      "id": "1041425f0c5c02099d53",
+      "name": "linux-objects-nvidia-580-7.0.0-1021-aws",
+      "version": "7.0.0",
+      "release": "1021.22~24.04.1+1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1021 (objects)",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1021 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-aws-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 198455296,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
       }
     },
     {
@@ -3555,6 +3579,34 @@
         "replaces": [
           "liblavjpeg-2.1-0"
         ]
+      }
+    },
+    {
+      "id": "104b4614de09902251e5",
+      "name": "linux-modules-nvidia-580-server-7.0.0-1021-gcp",
+      "version": "7.0.0",
+      "release": "1021.23~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1021",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1021",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-gcp-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 34816,
+      "dependencies": {
+        "requires": [
+          "debconf (>= 0.5) | debconf-2.0",
+          "linux-image-7.0.0-1021-gcp | linux-image-unsigned-7.0.0-1021-gcp",
+          "linux-objects-nvidia-580-server-7.0.0-1021-gcp (= 7.0.0-1021.23~24.04.1)",
+          "linux-signatures-nvidia-7.0.0-1021-gcp (= 7.0.0-1021.23~24.04.1)",
+          "nvidia-kernel-common-580-server (>= 580.196.07)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
       }
     },
     {
@@ -5209,7 +5261,7 @@
       "id": "107071b93d9243ef2b07",
       "name": "sssd-ad",
       "version": "2.9.4",
-      "release": "1.1ubuntu6.9",
+      "release": "1.1ubuntu6.12",
       "architecture": "amd64",
       "summary": "System Security Services Daemon -- Active Directory back end",
       "description": "System Security Services Daemon -- Active Directory back end",
@@ -5218,7 +5270,7 @@
       "sourcePackage": "sssd",
       "category": "utils",
       "repository": "official",
-      "installedSize": 408576,
+      "installedSize": 414720,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.34)",
@@ -5230,13 +5282,13 @@
           "libpopt0 (>= 1.14)",
           "libsasl2-2 (>= 2.1.28+dfsg1)",
           "libsmbclient0 (>= 2:4.0.3+dfsg1)",
-          "libsss-idmap0 (= 2.9.4-1.1ubuntu6.9)",
+          "libsss-idmap0 (= 2.9.4-1.1ubuntu6.12)",
           "libtalloc2 (>= 2.0.4~git20101213)",
           "libtevent0t64 (>= 0.15.0)",
-          "samba-libs (>> 2:4.19.5+dfsg-4ubuntu9.8~)",
-          "sssd-ad-common (= 2.9.4-1.1ubuntu6.9)",
-          "sssd-common (= 2.9.4-1.1ubuntu6.9)",
-          "sssd-krb5-common (= 2.9.4-1.1ubuntu6.9)"
+          "samba-libs (>> 2:4.19.5+dfsg-4ubuntu9.10~)",
+          "sssd-ad-common (= 2.9.4-1.1ubuntu6.12)",
+          "sssd-common (= 2.9.4-1.1ubuntu6.12)",
+          "sssd-krb5-common (= 2.9.4-1.1ubuntu6.12)"
         ],
         "recommends": [],
         "suggests": [
@@ -5597,7 +5649,7 @@
       "id": "10763b367d732058709d",
       "name": "gnat-13",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1",
+      "release": "6ubuntu2~24.04.2",
       "architecture": "amd64",
       "summary": "GNU Ada compiler",
       "description": "GNU Ada compiler",
@@ -5610,8 +5662,8 @@
       "dependencies": {
         "requires": [
           "gcc-13 (>= 13)",
-          "gcc-13-base (= 13.3.0-6ubuntu2~24.04.1)",
-          "gnat-13-x86-64-linux-gnu (= 13.3.0-6ubuntu2~24.04.1)"
+          "gcc-13-base (= 13.3.0-6ubuntu2~24.04.2)",
+          "gnat-13-x86-64-linux-gnu (= 13.3.0-6ubuntu2~24.04.2)"
         ],
         "recommends": [],
         "suggests": [
@@ -5847,7 +5899,7 @@
       "id": "107b549ff9a9b56164f7",
       "name": "swift",
       "version": "2.33.0",
-      "release": "0ubuntu1.1",
+      "release": "0ubuntu1.2",
       "architecture": "all",
       "summary": "distributed virtual object store - common files",
       "description": "distributed virtual object store - common files",
@@ -5858,7 +5910,7 @@
       "installedSize": 139264,
       "dependencies": {
         "requires": [
-          "python3-swift (= 2.33.0-0ubuntu1.1)",
+          "python3-swift (= 2.33.0-0ubuntu1.2)",
           "python3:any"
         ],
         "recommends": [],
@@ -6034,7 +6086,7 @@
       "id": "107df7cf839a8b3d810a",
       "name": "libgphobos2-i386-cross",
       "version": "11.5.0",
-      "release": "1ubuntu1~24.04.1cross1",
+      "release": "1ubuntu1~24.04.2cross1",
       "architecture": "all",
       "summary": "Phobos D standard library (runtime library)",
       "description": "Phobos D standard library (runtime library)",
@@ -6046,7 +6098,7 @@
       "installedSize": 10548224,
       "dependencies": {
         "requires": [
-          "gcc-11-cross-base (>= 11.5.0-1ubuntu1~24.04.1)",
+          "gcc-11-cross-base (>= 11.5.0-1ubuntu1~24.04.2)",
           "libc6-i386-cross (>= 2.39)",
           "libgcc-s1-i386-cross"
         ],
@@ -6196,7 +6248,7 @@
       "id": "1080c99fe7a8c4ab23de",
       "name": "libstdc++-13-dev-powerpc-cross",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1cross1",
+      "release": "6ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "GNU Standard C++ Library v3 (development files) (powerpc)",
       "description": "GNU Standard C++ Library v3 (development files) (powerpc)",
@@ -6208,10 +6260,10 @@
       "installedSize": 20921344,
       "dependencies": {
         "requires": [
-          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.1)",
+          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.2)",
           "libc6-dev-powerpc-cross (>= 2.13-0ubuntu6)",
-          "libgcc-13-dev-powerpc-cross (= 13.3.0-6ubuntu2~24.04.1cross1)",
-          "libstdc++6-powerpc-cross (>= 13.3.0-6ubuntu2~24.04.1cross1)"
+          "libgcc-13-dev-powerpc-cross (= 13.3.0-6ubuntu2~24.04.2cross1)",
+          "libstdc++6-powerpc-cross (>= 13.3.0-6ubuntu2~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -6404,7 +6456,7 @@
       "id": "108527494628abc1f5ba",
       "name": "libx32gphobos4",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1",
+      "release": "6ubuntu2~24.04.2",
       "architecture": "amd64",
       "summary": "Phobos D standard library (runtime library)",
       "description": "Phobos D standard library (runtime library)",
@@ -6416,7 +6468,7 @@
       "installedSize": 11082752,
       "dependencies": {
         "requires": [
-          "gcc-13-base (= 13.3.0-6ubuntu2~24.04.1)",
+          "gcc-13-base (= 13.3.0-6ubuntu2~24.04.2)",
           "libc6-x32 (>= 2.34)",
           "libx32gcc-s1"
         ],
@@ -6977,7 +7029,7 @@
       "id": "1092bd558b8057a7d0c2",
       "name": "gcc-12-source",
       "version": "12.4.0",
-      "release": "2ubuntu1~24.04.1",
+      "release": "2ubuntu1~24.04.2",
       "architecture": "all",
       "summary": "Source of the GNU Compiler Collection",
       "description": "Source of the GNU Compiler Collection",
@@ -6986,7 +7038,7 @@
       "sourcePackage": "gcc-12",
       "category": "universe/devel",
       "repository": "official",
-      "installedSize": 89910272,
+      "installedSize": 89913344,
       "dependencies": {
         "requires": [
           "autoconf2.69",
@@ -7403,7 +7455,7 @@
       "id": "109df14e0f7ac9429a17",
       "name": "gobjc++-13-i686-linux-gnu",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1cross1",
+      "release": "6ubuntu2~24.04.2cross1",
       "architecture": "amd64",
       "summary": "GNU Objective-C++ compiler for the i686-linux-gnu architecture",
       "description": "GNU Objective-C++ compiler for the i686-linux-gnu architecture",
@@ -7415,9 +7467,9 @@
       "installedSize": 36973568,
       "dependencies": {
         "requires": [
-          "g++-13-i686-linux-gnu (= 13.3.0-6ubuntu2~24.04.1cross1)",
-          "gcc-13-i686-linux-gnu-base (= 13.3.0-6ubuntu2~24.04.1cross1)",
-          "gobjc-13-i686-linux-gnu (= 13.3.0-6ubuntu2~24.04.1cross1)",
+          "g++-13-i686-linux-gnu (= 13.3.0-6ubuntu2~24.04.2cross1)",
+          "gcc-13-i686-linux-gnu-base (= 13.3.0-6ubuntu2~24.04.2cross1)",
+          "gobjc-13-i686-linux-gnu (= 13.3.0-6ubuntu2~24.04.2cross1)",
           "libc6 (>= 2.38)",
           "libgmp10 (>= 2:6.3.0+dfsg)",
           "libisl23 (>= 0.15)",
@@ -7514,6 +7566,31 @@
           "libc6 (>= 2.7)",
           "libsdl-mixer1.2",
           "libsdl1.2debian (>= 1.2.11)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "10a1bbe1abdbe4c0cc21",
+      "name": "linux-modules-extra-6.8.0-1071-oracle",
+      "version": "6.8.0",
+      "release": "1071.75",
+      "architecture": "amd64",
+      "summary": "Oracle Linux kernel extra modules for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Oracle Linux kernel extra modules for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-oracle",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 113446912,
+      "dependencies": {
+        "requires": [
+          "linux-modules-6.8.0-1071-oracle",
+          "wireless-regdb"
         ],
         "recommends": [],
         "suggests": [],
@@ -8328,7 +8405,7 @@
       "id": "10b2b2342220af6720f4",
       "name": "linux-modules-nvidia-590-oem-24.04",
       "version": "7.0.0",
-      "release": "44.44~24.04.1",
+      "release": "56.56~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-oem-24.04 (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-oem-24.04 (dummy transitional package)",
@@ -8336,7 +8413,7 @@
       "sourcePackage": "linux-restricted-modules-hwe-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 18432,
+      "installedSize": 19456,
       "dependencies": {
         "requires": [
           "linux-modules-nvidia-590-generic-hwe-24.04"
@@ -8946,7 +9023,7 @@
     {
       "id": "10c52f1a7aeb0f8a7cc7",
       "name": "dpkg",
-      "version": "1.22.6ubuntu6.6",
+      "version": "1.22.6ubuntu6.7",
       "architecture": "amd64",
       "summary": "Debian package management system",
       "description": "Debian package management system",
@@ -9149,6 +9226,30 @@
       "installedSize": 1910784,
       "dependencies": {
         "requires": [],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "10cb11c76cca39b2f098",
+      "name": "linux-oracle-7.0-headers-7.0.0-1021",
+      "version": "7.0.0",
+      "release": "1021.25~24.04.1",
+      "architecture": "all",
+      "summary": "Header files related to Oracle Linux kernel version 7.0.0",
+      "description": "Header files related to Oracle Linux kernel version 7.0.0",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-oracle-7.0",
+      "category": "devel",
+      "repository": "official",
+      "installedSize": 97513472,
+      "dependencies": {
+        "requires": [
+          "coreutils"
+        ],
         "recommends": [],
         "suggests": [],
         "provides": [],
@@ -10609,7 +10710,7 @@
       "id": "10ef997d7b4b11dfb8fa",
       "name": "linux-modules-nvidia-580-open-azure-7.0",
       "version": "7.0.0",
-      "release": "1020.21~24.04.2",
+      "release": "1027.28~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580-open for the azure-7.0 flavour",
       "description": "Extra drivers for nvidia-580-open for the azure-7.0 flavour",
@@ -10620,13 +10721,13 @@
       "installedSize": 18432,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-open-7.0.0-1020-azure (= 7.0.0-1020.21~24.04.2)",
-          "nvidia-kernel-common-580 (>= 580.178.04)"
+          "linux-modules-nvidia-580-open-7.0.0-1027-azure (= 7.0.0-1027.28~24.04.1+1)",
+          "nvidia-kernel-common-580 (>= 580.196.11)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "nvidia-dkms-580-open (= 580.178.04-0ubuntu0.24.04.1)",
+          "nvidia-dkms-580-open (= 580.196.11-0ubuntu0.24.04.1)",
           "nvidia-prebuilt-kernel"
         ],
         "conflicts": [],
@@ -10900,7 +11001,7 @@
       "id": "10f40a1fd1643a890411",
       "name": "postgresql-16-pgmemcache",
       "version": "2.3.0",
-      "release": "13build2",
+      "release": "13ubuntu0.1",
       "architecture": "amd64",
       "summary": "PostgreSQL interface to memcached",
       "description": "PostgreSQL interface to memcached",
@@ -11110,7 +11211,7 @@
       "id": "10f727415e6ddd8f1c87",
       "name": "linux-modules-nvidia-590-azure-fde-7.0",
       "version": "7.0.0",
-      "release": "1020.20~24.04.1",
+      "release": "1026.26~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590 for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590 for the azure-fde flavour (dummy transitional package)",

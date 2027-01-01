@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "fedora",
   "shard": "5c",
   "items": [
@@ -8,17 +8,17 @@
       "id": "5c31538191d52800aa79",
       "name": "knights",
       "epoch": "0",
-      "version": "26.08.3",
+      "version": "26.12.0",
       "release": "1.fc45",
       "architecture": "amd64",
       "summary": "A chess board for KDE",
       "description": "Knights is a chess board for KDE that supports playing against\ncomputer engines that support the XBoard protocol like GNUChess and also\nmultiplayer games over the internet on FICS. It features automatic rule\nchecking, themes, and nice animations",
       "homepage": "https://invent.kde.org/games/knights",
       "license": "GPL-2.0-only OR GPL-3.0-only",
-      "sourcePackage": "knights-26.08.3-1.fc45.src.rpm",
+      "sourcePackage": "knights-26.12.0-1.fc45.src.rpm",
       "repository": "updates",
-      "installedSize": 4113782,
-      "downloadSize": 2750469,
+      "installedSize": 4109554,
+      "downloadSize": 2751259,
       "dependencies": {
         "requires": [
           "gnuchess",
@@ -38,7 +38,7 @@
           "libKF6XmlGui.so.6()(64bit)",
           "libQt6Core.so.6()(64bit)",
           "libQt6Core.so.6(Qt_6)(64bit)",
-          "libQt6Core.so.6(Qt_6.11)(64bit)",
+          "libQt6Core.so.6(Qt_6.12)(64bit)",
           "libQt6DBus.so.6()(64bit)",
           "libQt6DBus.so.6(Qt_6)(64bit)",
           "libQt6Gui.so.6()(64bit)",
@@ -61,10 +61,46 @@
         "provides": [
           "application()",
           "application(org.kde.knights.desktop)",
-          "knights = 26.08.3-1.fc45",
-          "knights(x86-64) = 26.08.3-1.fc45",
+          "knights = 26.12.0-1.fc45",
+          "knights(x86-64) = 26.12.0-1.fc45",
           "metainfo()",
           "metainfo(org.kde.knights.appdata.xml)"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "5c48da8da35ed01a3c8c",
+      "name": "cups-pdf",
+      "epoch": "0",
+      "version": "3.0.3",
+      "release": "1.fc45",
+      "architecture": "amd64",
+      "summary": "Extension for creating pdf-Files with CUPS",
+      "description": "\"cups-pdf\" is a backend script for use with CUPS - the \"Common UNIX Printing\nSystem\" (see more for CUPS under https://www.cups.org/).\n\"cups-pdf\" uses the ghostscript pdfwrite device to produce PDF Files.\n\nThis version has been modified to store the PDF files on the Desktop of the\nuser. This behavior can be changed by editing the configuration file.",
+      "homepage": "https://www.cups-pdf.de/",
+      "license": "GPL-2.0-or-later",
+      "sourcePackage": "cups-pdf-3.0.3-1.fc45.src.rpm",
+      "repository": "updates",
+      "installedSize": 233227,
+      "downloadSize": 42828,
+      "dependencies": {
+        "requires": [
+          "/bin/sh",
+          "/usr/bin/pgrep",
+          "cups",
+          "ghostscript",
+          "libc.so.6(GLIBC_2.38)(64bit)",
+          "libcups.so.2()(64bit)",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "config(cups-pdf) = 3.0.3-1.fc45",
+          "cups-pdf = 3.0.3-1.fc45",
+          "cups-pdf(x86-64) = 3.0.3-1.fc45"
         ],
         "conflicts": [],
         "replaces": []
@@ -204,6 +240,47 @@
           "gawk = 5.4.1-1.fc45",
           "gawk(abi) = 4.1",
           "gawk(x86-64) = 5.4.1-1.fc45"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "5ca8ad10bd02886f9ce2",
+      "name": "NetworkManager-ovs",
+      "epoch": "1",
+      "version": "1.58.1",
+      "release": "4.fc45",
+      "architecture": "amd64",
+      "summary": "Open vSwitch device plugin for NetworkManager",
+      "description": "This package contains NetworkManager support for Open vSwitch bridges.",
+      "homepage": "https://networkmanager.dev/",
+      "license": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "sourcePackage": "NetworkManager-1.58.1-4.fc45.src.rpm",
+      "repository": "updates",
+      "installedSize": 110305,
+      "downloadSize": 55590,
+      "dependencies": {
+        "requires": [
+          "NetworkManager(x86-64) = 1:1.58.1-4.fc45",
+          "libc.so.6(GLIBC_2.14)(64bit)",
+          "libgcc_s.so.1()(64bit)",
+          "libgcc_s.so.1(GCC_3.0)(64bit)",
+          "libgcc_s.so.1(GCC_3.3.1)(64bit)",
+          "libgio-2.0.so.0()(64bit)",
+          "libglib-2.0.so.0()(64bit)",
+          "libgobject-2.0.so.0()(64bit)",
+          "libjansson.so.4()(64bit)",
+          "libjansson.so.4(libjansson.so.4)(64bit)",
+          "openvswitch",
+          "rtld(GNU_HASH)"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "NetworkManager-ovs = 1:1.58.1-4.fc45",
+          "NetworkManager-ovs(x86-64) = 1:1.58.1-4.fc45",
+          "libnm-device-plugin-ovs.so()(64bit)"
         ],
         "conflicts": [],
         "replaces": []
@@ -446,52 +523,6 @@
           "mimehandler(application/x-xoj)",
           "xournal = 0.4.8.2016-21.fc45",
           "xournal(x86-64) = 0.4.8.2016-21.fc45"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "5ce35ad7b408f7d20328",
-      "name": "rkhunter",
-      "epoch": "0",
-      "version": "1.4.6",
-      "release": "33.fc45",
-      "architecture": "noarch",
-      "summary": "A host-based tool to scan for rootkits, backdoors and local exploits",
-      "description": "Rootkit Hunter (RKH) is an easy-to-use tool which checks\ncomputers running UNIX (clones) for the presence of rootkits\nand other unwanted tools.",
-      "homepage": "http://rkhunter.sourceforge.net/",
-      "license": "GPL-2.0-or-later",
-      "sourcePackage": "rkhunter-1.4.6-33.fc45.src.rpm",
-      "repository": "fedora",
-      "installedSize": 868913,
-      "downloadSize": 188151,
-      "dependencies": {
-        "requires": [
-          "/usr/bin/perl",
-          "/usr/bin/sh",
-          "binutils",
-          "coreutils",
-          "crontabs",
-          "e2fsprogs",
-          "findutils",
-          "grep",
-          "iproute",
-          "kmod",
-          "logrotate",
-          "lsof",
-          "perl(IO::Socket)",
-          "perl(strict)",
-          "perl-interpreter",
-          "procps",
-          "s-nail",
-          "wget"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "config(rkhunter) = 1.4.6-33.fc45",
-          "rkhunter = 1.4.6-33.fc45"
         ],
         "conflicts": [],
         "replaces": []

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "82",
   "items": [
@@ -34,7 +34,7 @@
       "id": "8200ebfe8fe1c0aac74c",
       "name": "linux-image-uc-generic",
       "version": "6.8.0",
-      "release": "151.151",
+      "release": "163.163",
       "architecture": "amd64",
       "summary": "Generic Linux kernel image for Ubuntu Core",
       "description": "Generic Linux kernel image for Ubuntu Core",
@@ -47,8 +47,8 @@
         "requires": [
           "firmware-sof-signed",
           "linux-firmware",
-          "linux-image-uc-6.8.0-151-generic",
-          "linux-modules-extra-6.8.0-151-generic",
+          "linux-image-uc-6.8.0-163-generic",
+          "linux-modules-extra-6.8.0-163-generic",
           "wireless-regdb"
         ],
         "recommends": [],
@@ -158,10 +158,10 @@
       "id": "8203c78a6b3bc0de7c7b",
       "name": "linux-modules-nvidia-615-server-open-azure-lts-24.04",
       "version": "6.8.0",
-      "release": "1074.83",
+      "release": "1078.87+1",
       "architecture": "amd64",
-      "summary": "Extra drivers for nvidia-615-server-open for the azure-lts-24.04 flavour",
-      "description": "Extra drivers for nvidia-615-server-open for the azure-lts-24.04 flavour",
+      "summary": "Extra drivers for nvidia-615-server-open for the azure flavour (dummy transitional package)",
+      "description": "Extra drivers for nvidia-615-server-open for the azure flavour (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
       "sourcePackage": "linux-restricted-modules-azure",
       "category": "restricted/kernel",
@@ -169,15 +169,11 @@
       "installedSize": 21504,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-server-open-6.8.0-1074-azure (= 6.8.0-1074.83)",
-          "nvidia-kernel-common-615-server (>= 615.71.09)"
+          "linux-modules-nvidia-620-server-open-azure-lts-24.04"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [
-          "nvidia-dkms-615-server-open (= 615.71.09-0ubuntu0.24.04.2)",
-          "nvidia-prebuilt-kernel"
-        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -375,6 +371,55 @@
         "suggests": [],
         "provides": [],
         "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "8208009f30503fe61129",
+      "name": "linux-image-unsigned-6.8.0-1077-azure",
+      "version": "6.8.0",
+      "release": "1077.86",
+      "architecture": "amd64",
+      "summary": "Linux kernel image for version 6.8.0 on 64 bit x86 SMP",
+      "description": "Linux kernel image for version 6.8.0 on 64 bit x86 SMP",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-azure",
+      "category": "kernel",
+      "repository": "official",
+      "installedSize": 16176128,
+      "dependencies": {
+        "requires": [
+          "kmod",
+          "linux-base (>= 4.5ubuntu1~16.04.1)",
+          "linux-modules-6.8.0-1077-azure"
+        ],
+        "recommends": [
+          "grub-pc | grub-efi-amd64 | grub-efi-ia32 | grub"
+        ],
+        "suggests": [
+          "fdutils",
+          "initramfs-tools | linux-initramfs-tool",
+          "linux-azure-doc-6.8.0 | linux-azure-source-6.8.0",
+          "linux-azure-tools",
+          "linux-headers-6.8.0-1077-azure"
+        ],
+        "provides": [
+          "fuse-module",
+          "ivtv-modules",
+          "kvm-api-4",
+          "linux-image",
+          "redhat-cluster-modules",
+          "spl-dkms",
+          "spl-modules",
+          "v4l2loopback-dkms",
+          "v4l2loopback-modules",
+          "virtualbox-guest-modules",
+          "zfs-dkms",
+          "zfs-modules"
+        ],
+        "conflicts": [
+          "linux-image-6.8.0-1077-azure"
+        ],
         "replaces": []
       }
     },
@@ -1190,6 +1235,32 @@
         "suggests": [
           "devhelp"
         ],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "822229dda3fde17a64e7",
+      "name": "linux-modules-nvidia-620-server-open-6.8.0-1068-nvidia",
+      "version": "6.8.0",
+      "release": "1068.71+1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 6.8.0-1068",
+      "description": "Linux kernel nvidia modules for version 6.8.0-1068",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-signatures-nvidia",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27549696,
+      "dependencies": {
+        "requires": [
+          "linux-image-6.8.0-1068-nvidia | linux-image-unsigned-6.8.0-1068-nvidia",
+          "nvidia-kernel-common-620-server (<= 620.70.06-1)",
+          "nvidia-kernel-common-620-server (>= 620.70.06)"
+        ],
+        "recommends": [],
+        "suggests": [],
         "provides": [],
         "conflicts": [],
         "replaces": []
@@ -2207,7 +2278,7 @@
       "id": "8236d04d6a9ae344e925",
       "name": "linux-modules-nvidia-535-server-open-lowlatency-6.8",
       "version": "6.8.0",
-      "release": "149.149.1",
+      "release": "163.163.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-server-open for the lowlatency flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-server-open for the lowlatency flavour (dummy transitional package)",
@@ -2973,7 +3044,7 @@
       "id": "8247361bcebb2d290323",
       "name": "postgresql-16-pgmp",
       "version": "1.0.5",
-      "release": "2",
+      "release": "2ubuntu0.1",
       "architecture": "amd64",
       "summary": "arbitrary precision integers and rationals for PostgreSQL 16",
       "description": "arbitrary precision integers and rationals for PostgreSQL 16",
@@ -2982,13 +3053,13 @@
       "sourcePackage": "postgresql-pgmp",
       "category": "universe/database",
       "repository": "official",
-      "installedSize": 390144,
+      "installedSize": 375808,
       "dependencies": {
         "requires": [
           "libc6 (>= 2.38)",
           "libgmp10 (>= 2:6.3.0+dfsg)",
           "postgresql-16",
-          "postgresql-16-jit-llvm (>= 15)"
+          "postgresql-16-jit-llvm (>= 17)"
         ],
         "recommends": [],
         "suggests": [],
@@ -3001,7 +3072,7 @@
       "id": "8247b43be94fcd08dbfb",
       "name": "linux-tools-nvidia",
       "version": "6.8.0",
-      "release": "1068.71",
+      "release": "1073.78",
       "architecture": "amd64",
       "summary": "Nvidia Linux kernel tools",
       "description": "Nvidia Linux kernel tools",
@@ -3012,7 +3083,7 @@
       "installedSize": 17408,
       "dependencies": {
         "requires": [
-          "linux-tools-6.8.0-1068-nvidia"
+          "linux-tools-6.8.0-1073-nvidia"
         ],
         "recommends": [],
         "suggests": [],
@@ -3156,7 +3227,7 @@
       "id": "8249c420c7eb75ca21e6",
       "name": "linux-modules-nvidia-590-open-gcp-lts-24.04",
       "version": "6.8.0",
-      "release": "1074.82",
+      "release": "1081.88+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590-open for the gcp flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590-open for the gcp flavour (dummy transitional package)",
@@ -3593,7 +3664,7 @@
       "name": "python3-cinder",
       "epoch": "2",
       "version": "24.2.0",
-      "release": "0ubuntu2.1",
+      "release": "0ubuntu2.2",
       "architecture": "all",
       "summary": "Cinder Python 3 libraries",
       "description": "Cinder Python 3 libraries",
@@ -3602,10 +3673,10 @@
       "sourcePackage": "cinder",
       "category": "python",
       "repository": "official",
-      "installedSize": 27373568,
+      "installedSize": 27379712,
       "dependencies": {
         "requires": [
-          "cinder-common (= 2:24.2.0-0ubuntu2.1)",
+          "cinder-common (= 2:24.2.0-0ubuntu2.2)",
           "python3-barbicanclient (>= 5.0.1)",
           "python3-castellan (>= 3.7.0)",
           "python3-cryptography (>= 3.1)",
@@ -3870,7 +3941,7 @@
     {
       "id": "82591a6ff8800d03167a",
       "name": "libnvidia-fbc1-580",
-      "version": "580.178.04",
+      "version": "580.196.11",
       "release": "0ubuntu0.24.04.1",
       "architecture": "amd64",
       "summary": "NVIDIA OpenGL-based Framebuffer Capture runtime library",
@@ -3886,7 +3957,7 @@
           "libc6 (>= 2.34)",
           "libx11-6",
           "libxext6",
-          "nvidia-kernel-common-580-580.178.04"
+          "nvidia-kernel-common-580-580.196.11"
         ],
         "recommends": [],
         "suggests": [],
@@ -4465,10 +4536,10 @@
       "id": "8262af832525eecfaeef",
       "name": "linux-modules-nvidia-615-server-open-gke",
       "version": "6.8.0",
-      "release": "1069.78",
+      "release": "1075.85+1",
       "architecture": "amd64",
-      "summary": "Extra drivers for nvidia-615-server-open for the gke flavour",
-      "description": "Extra drivers for nvidia-615-server-open for the gke flavour",
+      "summary": "Extra drivers for nvidia-615-server-open for the gke flavour (dummy transitional package)",
+      "description": "Extra drivers for nvidia-615-server-open for the gke flavour (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
       "sourcePackage": "linux-restricted-modules-gke",
       "category": "restricted/kernel",
@@ -4476,15 +4547,11 @@
       "installedSize": 26624,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-server-open-6.8.0-1069-gke (= 6.8.0-1069.78)",
-          "nvidia-kernel-common-615-server (>= 615.71.09)"
+          "linux-modules-nvidia-620-server-open-gke"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [
-          "nvidia-dkms-615-server-open (= 615.71.09-0ubuntu0.24.04.2)",
-          "nvidia-prebuilt-kernel"
-        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -4862,7 +4929,7 @@
       "id": "8270401a65dd3420603a",
       "name": "libgcc-14-dev-powerpc-cross",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1cross1",
+      "release": "4ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "GCC support library (development files)",
       "description": "GCC support library (development files)",
@@ -4874,12 +4941,12 @@
       "installedSize": 5950464,
       "dependencies": {
         "requires": [
-          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.1)",
-          "libasan8-powerpc-cross (>= 14.2.0-4ubuntu2~24.04.1cross1)",
-          "libatomic1-powerpc-cross (>= 14.2.0-4ubuntu2~24.04.1cross1)",
-          "libgcc-s1-powerpc-cross (>= 14.2.0-4ubuntu2~24.04.1cross1)",
-          "libgomp1-powerpc-cross (>= 14.2.0-4ubuntu2~24.04.1cross1)",
-          "libubsan1-powerpc-cross (>= 14.2.0-4ubuntu2~24.04.1cross1)"
+          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.2)",
+          "libasan8-powerpc-cross (>= 14.2.0-4ubuntu2~24.04.2cross1)",
+          "libatomic1-powerpc-cross (>= 14.2.0-4ubuntu2~24.04.2cross1)",
+          "libgcc-s1-powerpc-cross (>= 14.2.0-4ubuntu2~24.04.2cross1)",
+          "libgomp1-powerpc-cross (>= 14.2.0-4ubuntu2~24.04.2cross1)",
+          "libubsan1-powerpc-cross (>= 14.2.0-4ubuntu2~24.04.2cross1)"
         ],
         "recommends": [
           "libc6-dev-powerpc-cross (>= 2.13-0ubuntu6)"
@@ -4927,10 +4994,10 @@
       "id": "8270f122995a03b606c7",
       "name": "linux-modules-nvidia-615-server-open-azure-fde-lts-24.04",
       "version": "6.8.0",
-      "release": "1072.79",
+      "release": "1076.83+1",
       "architecture": "amd64",
-      "summary": "Extra drivers for nvidia-615-server-open for the azure-fde-lts-24.04 flavour",
-      "description": "Extra drivers for nvidia-615-server-open for the azure-fde-lts-24.04 flavour",
+      "summary": "Extra drivers for nvidia-615-server-open for the azure-fde flavour (dummy transitional package)",
+      "description": "Extra drivers for nvidia-615-server-open for the azure-fde flavour (dummy transitional package)",
       "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
       "sourcePackage": "linux-restricted-modules-azure-fde",
       "category": "restricted/kernel",
@@ -4938,15 +5005,11 @@
       "installedSize": 19456,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-615-server-open-6.8.0-1072-azure-fde (= 6.8.0-1072.79)",
-          "nvidia-kernel-common-615-server (>= 615.71.09)"
+          "linux-modules-nvidia-620-server-open-azure-fde-lts-24.04"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [
-          "nvidia-dkms-615-server-open (= 615.71.09-0ubuntu0.24.04.2)",
-          "nvidia-prebuilt-kernel"
-        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
@@ -6255,7 +6318,7 @@
       "id": "828ea7b0d4ac134a778f",
       "name": "g++-14-aarch64-linux-gnu",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1cross1",
+      "release": "4ubuntu2~24.04.2cross1",
       "architecture": "amd64",
       "summary": "GNU C++ compiler for aarch64-linux-gnu architecture",
       "description": "GNU C++ compiler for aarch64-linux-gnu architecture",
@@ -6267,8 +6330,8 @@
       "installedSize": 41531392,
       "dependencies": {
         "requires": [
-          "gcc-14-aarch64-linux-gnu (= 14.2.0-4ubuntu2~24.04.1cross1)",
-          "gcc-14-aarch64-linux-gnu-base (= 14.2.0-4ubuntu2~24.04.1cross1)",
+          "gcc-14-aarch64-linux-gnu (= 14.2.0-4ubuntu2~24.04.2cross1)",
+          "gcc-14-aarch64-linux-gnu-base (= 14.2.0-4ubuntu2~24.04.2cross1)",
           "libc6 (>= 2.38)",
           "libgmp10 (>= 2:6.3.0+dfsg)",
           "libisl23 (>= 0.15)",
@@ -6692,7 +6755,7 @@
       "name": "cinder-api",
       "epoch": "2",
       "version": "24.2.0",
-      "release": "0ubuntu2.1",
+      "release": "0ubuntu2.2",
       "architecture": "all",
       "summary": "Cinder storage service - API server",
       "description": "Cinder storage service - API server",
@@ -6701,12 +6764,12 @@
       "sourcePackage": "cinder",
       "category": "net",
       "repository": "official",
-      "installedSize": 23552,
+      "installedSize": 24576,
       "dependencies": {
         "requires": [
           "apache2 | httpd",
           "libapache2-mod-wsgi-py3",
-          "python3-cinder (= 2:24.2.0-0ubuntu2.1)"
+          "python3-cinder (= 2:24.2.0-0ubuntu2.2)"
         ],
         "recommends": [],
         "suggests": [],
@@ -6903,7 +6966,7 @@
       "id": "82a15c0b8b06f826044d",
       "name": "linux-modules-usbio-unsigned-generic-hwe-24.04-edge",
       "version": "7.0.0",
-      "release": "44.44~24.04.1",
+      "release": "56.56~24.04.1",
       "architecture": "amd64",
       "summary": "Extra drivers for usbio for the generic flavour",
       "description": "Extra drivers for usbio for the generic flavour",
@@ -6911,11 +6974,11 @@
       "sourcePackage": "linux-main-modules-hwe-7.0",
       "category": "kernel",
       "repository": "official",
-      "installedSize": 8192,
+      "installedSize": 9216,
       "dependencies": {
         "requires": [
           "kmod",
-          "linux-main-modules-usbio-unsigned-7.0.0-44-generic"
+          "linux-main-modules-usbio-unsigned-7.0.0-56-generic"
         ],
         "recommends": [],
         "suggests": [],
@@ -7228,6 +7291,30 @@
       }
     },
     {
+      "id": "82a8826e73e9f2f014c7",
+      "name": "linux-nvidia-tegra-headers-6.8.0-1042",
+      "version": "6.8.0",
+      "release": "1042.43",
+      "architecture": "all",
+      "summary": "Header files related to Linux kernel version 6.8.0",
+      "description": "Header files related to Linux kernel version 6.8.0",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-nvidia-tegra",
+      "category": "universe/devel",
+      "repository": "official",
+      "installedSize": 87207936,
+      "dependencies": {
+        "requires": [
+          "coreutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "82a9d426032a39c6744d",
       "name": "libghc-logict-doc",
       "version": "0.8.0.0",
@@ -7429,6 +7516,30 @@
       "category": "restricted/kernel",
       "repository": "official",
       "installedSize": 17653760,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "82ad7872cbe69499eb02",
+      "name": "linux-objects-nvidia-620-open-7.0.0-1023-azure-fde",
+      "version": "7.0.0",
+      "release": "1023.23~24.04.1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1023 (objects)",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1023 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-azure-fde-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 27633664,
       "dependencies": {
         "requires": [
           "binutils"
@@ -7784,7 +7895,7 @@
       "id": "82ba49d99daab877236e",
       "name": "linux-headers-oracle-6.8",
       "version": "6.8.0",
-      "release": "1068.72",
+      "release": "1074.78",
       "architecture": "amd64",
       "summary": "Linux kernel headers for Oracle systems.",
       "description": "Linux kernel headers for Oracle systems.",
@@ -7795,7 +7906,7 @@
       "installedSize": 14336,
       "dependencies": {
         "requires": [
-          "linux-headers-6.8.0-1068-oracle"
+          "linux-headers-6.8.0-1074-oracle"
         ],
         "recommends": [],
         "suggests": [],
@@ -8017,7 +8128,7 @@
       "id": "82bfad6a56c62b8d944f",
       "name": "linux-modules-nvidia-580-open-ibm-6.8",
       "version": "6.8.0",
-      "release": "1070.71",
+      "release": "1076.77+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580-open for the ibm-6.8 flavour",
       "description": "Extra drivers for nvidia-580-open for the ibm-6.8 flavour",
@@ -8028,13 +8139,13 @@
       "installedSize": 20480,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-open-6.8.0-1070-ibm (= 6.8.0-1070.71)",
-          "nvidia-kernel-common-580 (>= 580.178.04)"
+          "linux-modules-nvidia-580-open-6.8.0-1076-ibm (= 6.8.0-1076.77+1)",
+          "nvidia-kernel-common-580 (>= 580.196.11)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "nvidia-dkms-580-open (= 580.178.04-0ubuntu0.24.04.1)",
+          "nvidia-dkms-580-open (= 580.196.11-0ubuntu0.24.04.1)",
           "nvidia-prebuilt-kernel"
         ],
         "conflicts": [],
@@ -8797,7 +8908,7 @@
       "id": "82d266e0c6b112cacbca",
       "name": "linux-modules-nvidia-595-server-open-6.8.0-1074-azure",
       "version": "6.8.0",
-      "release": "1074.83",
+      "release": "1074.83+1",
       "architecture": "amd64",
       "summary": "Linux kernel nvidia modules for version 6.8.0-1074",
       "description": "Linux kernel nvidia modules for version 6.8.0-1074",
@@ -8805,12 +8916,12 @@
       "sourcePackage": "linux-restricted-signatures-azure",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 26361856,
+      "installedSize": 26394624,
       "dependencies": {
         "requires": [
           "linux-image-6.8.0-1074-azure | linux-image-unsigned-6.8.0-1074-azure",
-          "nvidia-kernel-common-595-server (<= 595.91.07-1)",
-          "nvidia-kernel-common-595-server (>= 595.91.07)"
+          "nvidia-kernel-common-595-server (<= 595.112.07-1)",
+          "nvidia-kernel-common-595-server (>= 595.112.07)"
         ],
         "recommends": [],
         "suggests": [],
@@ -9401,7 +9512,7 @@
       "id": "82ddaddc4495f0f42077",
       "name": "gcc-13-plugin-dev-riscv64-linux-gnu",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1cross1",
+      "release": "6ubuntu2~24.04.2cross1",
       "architecture": "amd64",
       "summary": "Files for GNU GCC plugin development.",
       "description": "Files for GNU GCC plugin development.",
@@ -9413,8 +9524,8 @@
       "installedSize": 9393152,
       "dependencies": {
         "requires": [
-          "gcc-13-riscv64-linux-gnu (= 13.3.0-6ubuntu2~24.04.1cross1)",
-          "gcc-13-riscv64-linux-gnu-base (= 13.3.0-6ubuntu2~24.04.1cross1)",
+          "gcc-13-riscv64-linux-gnu (= 13.3.0-6ubuntu2~24.04.2cross1)",
+          "gcc-13-riscv64-linux-gnu-base (= 13.3.0-6ubuntu2~24.04.2cross1)",
           "libc6 (>= 2.38)",
           "libgmp-dev (>= 2:5.0.1~)",
           "libmpc-dev (>= 1.0)"
@@ -9882,6 +9993,30 @@
       }
     },
     {
+      "id": "82ea3e98bc26e1add7c5",
+      "name": "linux-objects-nvidia-620-server-open-7.0.0-1021-aws",
+      "version": "7.0.0",
+      "release": "1021.22~24.04.1+1",
+      "architecture": "amd64",
+      "summary": "Linux kernel nvidia modules for version 7.0.0-1021 (objects)",
+      "description": "Linux kernel nvidia modules for version 7.0.0-1021 (objects)",
+      "maintainer": "Canonical Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "linux-restricted-modules-aws-7.0",
+      "category": "restricted/kernel",
+      "repository": "official",
+      "installedSize": 30268416,
+      "dependencies": {
+        "requires": [
+          "binutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
       "id": "82eb5f72a2e5c464ae98",
       "name": "libsbt-test-interface-java",
       "version": "1.0+repack",
@@ -9908,7 +10043,7 @@
       "id": "82ede0415f5512462a02",
       "name": "lib32stdc++6-13-dbg-amd64-cross",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1cross1",
+      "release": "6ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "GNU Standard C++ Library v3 (debug build) (amd64)",
       "description": "GNU Standard C++ Library v3 (debug build) (amd64)",
@@ -9920,11 +10055,11 @@
       "installedSize": 57696256,
       "dependencies": {
         "requires": [
-          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.1)",
+          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.2)",
           "lib32gcc-s1-amd64-cross",
-          "lib32stdc++6-amd64-cross (>= 13.3.0-6ubuntu2~24.04.1cross1)",
+          "lib32stdc++6-amd64-cross (>= 13.3.0-6ubuntu2~24.04.2cross1)",
           "libc6-i386-amd64-cross (>= 2.39)",
-          "libstdc++-13-dev-amd64-cross (= 13.3.0-6ubuntu2~24.04.1cross1)"
+          "libstdc++-13-dev-amd64-cross (= 13.3.0-6ubuntu2~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -10270,7 +10405,7 @@
       "id": "82f5f9bf9b27d8985d19",
       "name": "libgo-13-dev-armhf-cross",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1cross1",
+      "release": "6ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "Runtime library for GNU Go applications (development files)",
       "description": "Runtime library for GNU Go applications (development files)",
@@ -10282,9 +10417,9 @@
       "installedSize": 84756480,
       "dependencies": {
         "requires": [
-          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.1)",
-          "libgcc-13-dev-armhf-cross (= 13.3.0-6ubuntu2~24.04.1cross1)",
-          "libgo22-armhf-cross (>= 13.3.0-6ubuntu2~24.04.1cross1)"
+          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.2)",
+          "libgcc-13-dev-armhf-cross (= 13.3.0-6ubuntu2~24.04.2cross1)",
+          "libgo22-armhf-cross (>= 13.3.0-6ubuntu2~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],

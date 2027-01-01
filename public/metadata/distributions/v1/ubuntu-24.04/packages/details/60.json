@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "ubuntu-24.04",
   "shard": "60",
   "items": [
@@ -39,7 +39,7 @@
       "id": "6000d982567c5be1efda",
       "name": "linux-modules-nvidia-590-nvidia-6.8",
       "version": "6.8.0",
-      "release": "1068.71",
+      "release": "1073.78+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590 for the nvidia flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590 for the nvidia flavour (dummy transitional package)",
@@ -302,7 +302,7 @@
       "id": "6007c868729ea18c044d",
       "name": "libobjc-14-dev-riscv64-cross",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1cross1",
+      "release": "4ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "Runtime library for GNU Objective-C applications (development files)",
       "description": "Runtime library for GNU Objective-C applications (development files)",
@@ -314,9 +314,9 @@
       "installedSize": 513024,
       "dependencies": {
         "requires": [
-          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.1)",
-          "libgcc-14-dev-riscv64-cross (= 14.2.0-4ubuntu2~24.04.1cross1)",
-          "libobjc4-riscv64-cross (>= 14.2.0-4ubuntu2~24.04.1cross1)"
+          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.2)",
+          "libgcc-14-dev-riscv64-cross (= 14.2.0-4ubuntu2~24.04.2cross1)",
+          "libobjc4-riscv64-cross (>= 14.2.0-4ubuntu2~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -710,7 +710,7 @@
     {
       "id": "60132a35cc0e28d294ca",
       "name": "clamav-testfiles",
-      "version": "1.5.4+dfsg",
+      "version": "1.5.5+dfsg",
       "release": "0ubuntu0.24.04.1",
       "architecture": "all",
       "summary": "anti-virus utility for Unix - test files",
@@ -831,7 +831,7 @@
       "id": "6015d5bc28bdb6d1700c",
       "name": "linux-modules-nvidia-580-server-open-gcp-7.0",
       "version": "7.0.0",
-      "release": "1018.20~24.04.1",
+      "release": "1022.24~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-580-server-open for the gcp-7.0 flavour",
       "description": "Extra drivers for nvidia-580-server-open for the gcp-7.0 flavour",
@@ -839,16 +839,16 @@
       "sourcePackage": "linux-restricted-modules-gcp-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 24576,
+      "installedSize": 25600,
       "dependencies": {
         "requires": [
-          "linux-modules-nvidia-580-server-open-7.0.0-1018-gcp (= 7.0.0-1018.20~24.04.1)",
-          "nvidia-kernel-common-580-server (>= 580.178.04)"
+          "linux-modules-nvidia-580-server-open-7.0.0-1022-gcp (= 7.0.0-1022.24~24.04.1+1)",
+          "nvidia-kernel-common-580-server (>= 580.196.11)"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "nvidia-dkms-580-server-open (= 580.178.04-0ubuntu0.24.04.1)",
+          "nvidia-dkms-580-server-open (= 580.196.11-0ubuntu0.24.04.1)",
           "nvidia-prebuilt-kernel"
         ],
         "conflicts": [],
@@ -1068,6 +1068,36 @@
         "requires": [
           "libc6 (>= 2.38)",
           "proftpd-abi-1.3.8b"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "60194744765e328574b2",
+      "name": "nvidia-headless-no-dkms-620-server-open",
+      "version": "620.70.10",
+      "release": "0ubuntu0.24.04.1",
+      "architecture": "amd64",
+      "summary": "NVIDIA headless metapackage - no DKMS (open kernel module)",
+      "description": "NVIDIA headless metapackage - no DKMS (open kernel module)",
+      "homepage": "http://www.nvidia.com",
+      "maintainer": "Ubuntu Kernel Team <kernel-team@lists.ubuntu.com>",
+      "sourcePackage": "nvidia-graphics-drivers-620-server",
+      "category": "restricted/libs",
+      "repository": "official",
+      "installedSize": 37888,
+      "dependencies": {
+        "requires": [
+          "libnvidia-cfg1-620-server (= 620.70.10-0ubuntu0.24.04.1)",
+          "libnvidia-compute-620-server (= 620.70.10-0ubuntu0.24.04.1)",
+          "nvidia-compute-utils-620-server (= 620.70.10-0ubuntu0.24.04.1)",
+          "nvidia-kernel-common-620-server (<= 620.70.10-1)",
+          "nvidia-kernel-common-620-server (>= 620.70.10)",
+          "nvidia-kernel-source-620-server-open (= 620.70.10-0ubuntu0.24.04.1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -1572,6 +1602,31 @@
       }
     },
     {
+      "id": "602322b3b969e82aff83",
+      "name": "nvidia-firmware-580-580.196.11",
+      "version": "580.196.11",
+      "release": "0ubuntu0.24.04.1",
+      "architecture": "amd64",
+      "summary": "Firmware files used by the kernel module",
+      "description": "Firmware files used by the kernel module",
+      "homepage": "http://www.nvidia.com",
+      "maintainer": "Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>",
+      "sourcePackage": "nvidia-graphics-drivers-580",
+      "category": "restricted/libs",
+      "repository": "official",
+      "installedSize": 105545728,
+      "dependencies": {
+        "requires": [],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": [
+          "nvidia-firmware-580-server-580.196.11"
+        ]
+      }
+    },
+    {
       "id": "6023b8726f8f1992527f",
       "name": "librust-rustix-openpty-dev",
       "version": "0.1.1",
@@ -1727,7 +1782,7 @@
       "id": "6029b944cb56f64236f2",
       "name": "libgo21-powerpc-cross",
       "version": "12.4.0",
-      "release": "2ubuntu1~24.04.1cross1",
+      "release": "2ubuntu1~24.04.2cross1",
       "architecture": "all",
       "summary": "Runtime library for GNU Go applications",
       "description": "Runtime library for GNU Go applications",
@@ -1739,7 +1794,7 @@
       "installedSize": 49964032,
       "dependencies": {
         "requires": [
-          "gcc-12-cross-base (>= 12.4.0-2ubuntu1~24.04.1)",
+          "gcc-12-cross-base (>= 12.4.0-2ubuntu1~24.04.2)",
           "libc6-powerpc-cross (>= 2.39)",
           "libgcc-s1-powerpc-cross"
         ],
@@ -2069,7 +2124,7 @@
       "id": "6032459dc18db10c26da",
       "name": "linux-objects-nvidia-580-open-6.8.0-1068-nvidia",
       "version": "6.8.0",
-      "release": "1068.71",
+      "release": "1068.71+1",
       "architecture": "amd64",
       "summary": "Linux kernel nvidia modules for version 6.8.0-1068 (objects)",
       "description": "Linux kernel nvidia modules for version 6.8.0-1068 (objects)",
@@ -2077,7 +2132,7 @@
       "sourcePackage": "linux-restricted-modules-nvidia",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 26292224,
+      "installedSize": 26322944,
       "dependencies": {
         "requires": [
           "binutils"
@@ -2136,7 +2191,7 @@
       "id": "6035e75724c6f5db6203",
       "name": "librrd-dev",
       "version": "1.7.2",
-      "release": "4.1ubuntu3",
+      "release": "4.1ubuntu3.2",
       "architecture": "amd64",
       "summary": "time-series data storage and display system (development)",
       "description": "time-series data storage and display system (development)",
@@ -2148,7 +2203,7 @@
       "installedSize": 807936,
       "dependencies": {
         "requires": [
-          "librrd8t64 (= 1.7.2-4.1ubuntu3)"
+          "librrd8t64 (= 1.7.2-4.1ubuntu3.2)"
         ],
         "recommends": [],
         "suggests": [],
@@ -2826,7 +2881,7 @@
       "id": "60462b466713d45b550d",
       "name": "gcc-12-s390x-linux-gnu",
       "version": "12.4.0",
-      "release": "2ubuntu1~24.04.1cross1",
+      "release": "2ubuntu1~24.04.2cross1",
       "architecture": "amd64",
       "summary": "GNU C compiler (cross compiler for s390x architecture)",
       "description": "GNU C compiler (cross compiler for s390x architecture)",
@@ -2839,11 +2894,11 @@
       "dependencies": {
         "requires": [
           "binutils-s390x-linux-gnu (>= 2.42)",
-          "cpp-12-s390x-linux-gnu (= 12.4.0-2ubuntu1~24.04.1cross1)",
-          "gcc-12-s390x-linux-gnu-base (= 12.4.0-2ubuntu1~24.04.1cross1)",
+          "cpp-12-s390x-linux-gnu (= 12.4.0-2ubuntu1~24.04.2cross1)",
+          "gcc-12-s390x-linux-gnu-base (= 12.4.0-2ubuntu1~24.04.2cross1)",
           "libc6 (>= 2.38)",
           "libcc1-0 (>= 12)",
-          "libgcc-12-dev-s390x-cross (>= 12.4.0-2ubuntu1~24.04.1cross1)",
+          "libgcc-12-dev-s390x-cross (>= 12.4.0-2ubuntu1~24.04.2cross1)",
           "libgcc-s1 (>= 3.0)",
           "libgmp10 (>= 2:6.3.0+dfsg)",
           "libisl23 (>= 0.15)",
@@ -3514,7 +3569,7 @@
       "id": "6058c9015a34a8ab786a",
       "name": "linux-modules-nvidia-575-server-azure-fde-7.0",
       "version": "7.0.0",
-      "release": "1020.20~24.04.1",
+      "release": "1026.26~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-575-server for the azure-fde flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-575-server for the azure-fde flavour (dummy transitional package)",
@@ -3889,7 +3944,7 @@
       "id": "60654ce21a7a87cc7a10",
       "name": "libnginx-mod-http-xslt-filter",
       "version": "1.24.0",
-      "release": "2ubuntu7.21",
+      "release": "2ubuntu7.23",
       "architecture": "amd64",
       "summary": "XSLT Transformation module for Nginx",
       "description": "XSLT Transformation module for Nginx",
@@ -4036,7 +4091,7 @@
       "id": "6069b07af672330c3c88",
       "name": "libstdc++-13-pic-i386-cross",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1cross1",
+      "release": "6ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "GNU Standard C++ Library v3 (shared library subset kit) (i386)",
       "description": "GNU Standard C++ Library v3 (shared library subset kit) (i386)",
@@ -4048,9 +4103,9 @@
       "installedSize": 5641216,
       "dependencies": {
         "requires": [
-          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.1)",
-          "libstdc++-13-dev-i386-cross (= 13.3.0-6ubuntu2~24.04.1cross1)",
-          "libstdc++6-i386-cross (>= 13.3.0-6ubuntu2~24.04.1cross1)"
+          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.2)",
+          "libstdc++-13-dev-i386-cross (= 13.3.0-6ubuntu2~24.04.2cross1)",
+          "libstdc++6-i386-cross (>= 13.3.0-6ubuntu2~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -4158,7 +4213,7 @@
       "id": "606b07ef386fca694476",
       "name": "libtagc0",
       "version": "1.13.1",
-      "release": "1build1",
+      "release": "1ubuntu0.1",
       "architecture": "amd64",
       "summary": "audio meta-data library - C bindings",
       "description": "audio meta-data library - C bindings",
@@ -5044,7 +5099,7 @@
       "id": "607afb23da810e669822",
       "name": "libstdc++-13-pic-riscv64-cross",
       "version": "13.3.0",
-      "release": "6ubuntu2~24.04.1cross1",
+      "release": "6ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "GNU Standard C++ Library v3 (shared library subset kit) (riscv64)",
       "description": "GNU Standard C++ Library v3 (shared library subset kit) (riscv64)",
@@ -5056,9 +5111,9 @@
       "installedSize": 19966976,
       "dependencies": {
         "requires": [
-          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.1)",
-          "libstdc++-13-dev-riscv64-cross (= 13.3.0-6ubuntu2~24.04.1cross1)",
-          "libstdc++6-riscv64-cross (>= 13.3.0-6ubuntu2~24.04.1cross1)"
+          "gcc-13-cross-base (>= 13.3.0-6ubuntu2~24.04.2)",
+          "libstdc++-13-dev-riscv64-cross (= 13.3.0-6ubuntu2~24.04.2cross1)",
+          "libstdc++6-riscv64-cross (>= 13.3.0-6ubuntu2~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -6462,7 +6517,7 @@
     {
       "id": "609c97345e408163b8a3",
       "name": "nvidia-kernel-source-580-server-open",
-      "version": "580.178.04",
+      "version": "580.196.11",
       "release": "0ubuntu0.24.04.1",
       "architecture": "amd64",
       "summary": "NVIDIA kernel source package",
@@ -6472,7 +6527,7 @@
       "sourcePackage": "nvidia-graphics-drivers-580-server",
       "category": "restricted/libs",
       "repository": "official",
-      "installedSize": 30017536,
+      "installedSize": 30058496,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -6558,7 +6613,7 @@
     {
       "id": "609d4ee080b8cc546c1c",
       "name": "nvidia-headless-no-dkms-580-open",
-      "version": "580.178.04",
+      "version": "580.196.11",
       "release": "0ubuntu0.24.04.1",
       "architecture": "amd64",
       "summary": "NVIDIA headless metapackage - no DKMS (open kernel module)",
@@ -6571,12 +6626,12 @@
       "installedSize": 37888,
       "dependencies": {
         "requires": [
-          "libnvidia-cfg1-580 (= 580.178.04-0ubuntu0.24.04.1)",
-          "libnvidia-compute-580 (= 580.178.04-0ubuntu0.24.04.1)",
-          "nvidia-compute-utils-580 (= 580.178.04-0ubuntu0.24.04.1)",
-          "nvidia-kernel-common-580 (<= 580.178.04-1)",
-          "nvidia-kernel-common-580 (>= 580.178.04)",
-          "nvidia-kernel-source-580-open (= 580.178.04-0ubuntu0.24.04.1)"
+          "libnvidia-cfg1-580 (= 580.196.11-0ubuntu0.24.04.1)",
+          "libnvidia-compute-580 (= 580.196.11-0ubuntu0.24.04.1)",
+          "nvidia-compute-utils-580 (= 580.196.11-0ubuntu0.24.04.1)",
+          "nvidia-kernel-common-580 (<= 580.196.11-1)",
+          "nvidia-kernel-common-580 (>= 580.196.11)",
+          "nvidia-kernel-source-580-open (= 580.196.11-0ubuntu0.24.04.1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -6906,7 +6961,7 @@
       "id": "60a83cfd76097049b538",
       "name": "linux-modules-nvidia-535-open-gcp-lts-24.04",
       "version": "6.8.0",
-      "release": "1074.82",
+      "release": "1081.88+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-535-open for the gcp flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-535-open for the gcp flavour (dummy transitional package)",
@@ -7665,7 +7720,7 @@
       "id": "60c1915db65967bf635c",
       "name": "libobjc-14-dev-i386-cross",
       "version": "14.2.0",
-      "release": "4ubuntu2~24.04.1cross1",
+      "release": "4ubuntu2~24.04.2cross1",
       "architecture": "all",
       "summary": "Runtime library for GNU Objective-C applications (development files)",
       "description": "Runtime library for GNU Objective-C applications (development files)",
@@ -7677,9 +7732,9 @@
       "installedSize": 566272,
       "dependencies": {
         "requires": [
-          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.1)",
-          "libgcc-14-dev-i386-cross (= 14.2.0-4ubuntu2~24.04.1cross1)",
-          "libobjc4-i386-cross (>= 14.2.0-4ubuntu2~24.04.1cross1)"
+          "gcc-14-cross-base (>= 14.2.0-4ubuntu2~24.04.2)",
+          "libgcc-14-dev-i386-cross (= 14.2.0-4ubuntu2~24.04.2cross1)",
+          "libobjc4-i386-cross (>= 14.2.0-4ubuntu2~24.04.2cross1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -7730,7 +7785,7 @@
       "id": "60c2314f9645501a170b",
       "name": "linux-headers-azure-fde-lts-24.04",
       "version": "6.8.0",
-      "release": "1072.79",
+      "release": "1076.83",
       "architecture": "amd64",
       "summary": "Linux kernel headers for Azure systems.",
       "description": "Linux kernel headers for Azure systems.",
@@ -7741,7 +7796,7 @@
       "installedSize": 10240,
       "dependencies": {
         "requires": [
-          "linux-headers-6.8.0-1072-azure-fde"
+          "linux-headers-6.8.0-1076-azure-fde"
         ],
         "recommends": [],
         "suggests": [],
@@ -7916,7 +7971,7 @@
       "id": "60c6e09db136ea23d75a",
       "name": "linux-modules-nvidia-590-gcp",
       "version": "7.0.0",
-      "release": "1018.20~24.04.1",
+      "release": "1022.24~24.04.1+1",
       "architecture": "amd64",
       "summary": "Extra drivers for nvidia-590 for the gcp flavour (dummy transitional package)",
       "description": "Extra drivers for nvidia-590 for the gcp flavour (dummy transitional package)",
@@ -7924,7 +7979,7 @@
       "sourcePackage": "linux-restricted-modules-gcp-7.0",
       "category": "restricted/kernel",
       "repository": "official",
-      "installedSize": 24576,
+      "installedSize": 25600,
       "dependencies": {
         "requires": [
           "linux-modules-nvidia-595-gcp"
@@ -9430,7 +9485,7 @@
       "id": "60ed621da05d1d0ca3a2",
       "name": "libtag1v5",
       "version": "1.13.1",
-      "release": "1build1",
+      "release": "1ubuntu0.1",
       "architecture": "amd64",
       "summary": "audio meta-data library",
       "description": "audio meta-data library",
@@ -9442,7 +9497,7 @@
       "installedSize": 47104,
       "dependencies": {
         "requires": [
-          "libtag1v5-vanilla (= 1.13.1-1build1)"
+          "libtag1v5-vanilla (= 1.13.1-1ubuntu0.1)"
         ],
         "recommends": [],
         "suggests": [],
@@ -9492,7 +9547,7 @@
       "id": "60ee24462848e1925b3d",
       "name": "linux-modules-nvidia-580-server-6.8.0-1074-azure",
       "version": "6.8.0",
-      "release": "1074.83",
+      "release": "1074.83+1",
       "architecture": "amd64",
       "summary": "Linux kernel nvidia modules for version 6.8.0-1074",
       "description": "Linux kernel nvidia modules for version 6.8.0-1074",
@@ -9505,9 +9560,9 @@
         "requires": [
           "debconf (>= 0.5) | debconf-2.0",
           "linux-image-6.8.0-1074-azure | linux-image-unsigned-6.8.0-1074-azure",
-          "linux-objects-nvidia-580-server-6.8.0-1074-azure (= 6.8.0-1074.83)",
-          "linux-signatures-nvidia-6.8.0-1074-azure (= 6.8.0-1074.83)",
-          "nvidia-kernel-common-580-server (>= 580.178.04)"
+          "linux-objects-nvidia-580-server-6.8.0-1074-azure (= 6.8.0-1074.83+1)",
+          "linux-signatures-nvidia-6.8.0-1074-azure (= 6.8.0-1074.83+1)",
+          "nvidia-kernel-common-580-server (>= 580.196.07)"
         ],
         "recommends": [],
         "suggests": [],

@@ -1,24 +1,24 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-01T22:47:09.000Z",
+  "generatedAt": "2027-01-01T12:55:38.000Z",
   "distributionId": "arch",
   "shard": "0e",
   "items": [
     {
-      "id": "0e01c17b9a32cc21578e",
-      "name": "ruby-minitest-parallel_fork",
-      "version": "2.1.1-1",
+      "id": "0e02420535400ed77741",
+      "name": "cl-ironclad",
+      "version": "0.61.r3.gc2c2909-2",
       "architecture": "any",
-      "summary": "Fork-based parallelization for minitest",
-      "description": "Fork-based parallelization for minitest",
-      "homepage": "https://github.com/jeremyevans/minitest-parallel_fork",
-      "license": "MIT",
+      "summary": "A cryptographic toolkit written in Common Lisp",
+      "description": "A cryptographic toolkit written in Common Lisp",
+      "homepage": "https://github.com/sharplispers/ironclad",
+      "license": "BSD-3-Clause",
       "repository": "extra",
-      "installedSize": 41557,
-      "downloadSize": 14403,
+      "installedSize": 5080319,
+      "downloadSize": 1178697,
       "dependencies": {
         "requires": [
-          "ruby  ruby-minitest"
+          "common-lisp  cl-asdf  cl-bordeaux-threads  cl-flexi-streams"
         ],
         "recommends": [],
         "suggests": [],
@@ -28,45 +28,47 @@
       }
     },
     {
-      "id": "0e06c234fda6e44be9f5",
-      "name": "metalog",
-      "version": "20260221-1",
+      "id": "0e08bfd0fa3eebd9125b",
+      "name": "pastix",
+      "version": "6.5.0-1",
       "architecture": "amd64",
-      "summary": "A modern replacement for syslogd and klogd",
-      "description": "A modern replacement for syslogd and klogd",
-      "homepage": "http://metalog.sourceforge.net",
-      "license": "GPL-2.0-only",
+      "summary": "High performance parallel solver for very large sparse linear systems based on direct methods",
+      "description": "High performance parallel solver for very large sparse linear systems based on direct methods",
+      "homepage": "https://gitlab.inria.fr/solverstack/pastix",
+      "license": "LGPL-3.0-only",
       "repository": "extra",
-      "installedSize": 66308,
-      "downloadSize": 29678,
+      "installedSize": 4010757,
+      "downloadSize": 838321,
       "dependencies": {
         "requires": [
-          "glibc  pcre2"
+          "cblas  glibc  hwloc  lapacke  libgcc  libgfortran  libgomp  openmpi  scotch"
         ],
         "recommends": [],
-        "suggests": [],
+        "suggests": [
+          "python-numpy: for Python interface  python-mpi4py: for Python interface  python-scipy: for Python interface"
+        ],
         "provides": [
-          "logger"
+          "libpastix.so=6.5-64  libpastix_kernels.so=libpastix_kernels.so-64  libspm.so=1-64  libspmf.so=1-64"
         ],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "0e0bbe8a2f9addb7de79",
-      "name": "git-repair",
-      "version": "1.20230814-265",
+      "id": "0e090036493c77381722",
+      "name": "libkomparediff2",
+      "version": "26.12.0-1",
       "architecture": "amd64",
-      "summary": "Repairs a damaged git repository",
-      "description": "Repairs a damaged git repository",
-      "homepage": "https://git-repair.branchable.com/",
-      "license": "AGPL-3.0-only",
+      "summary": "Library to compare files and strings",
+      "description": "Library to compare files and strings",
+      "homepage": "https://www.kde.org/",
+      "license": "GPL-2.0-or-later  LGPL-2.0-or-later",
       "repository": "extra",
-      "installedSize": 1634326,
-      "downloadSize": 309166,
+      "installedSize": 439177,
+      "downloadSize": 122478,
       "dependencies": {
         "requires": [
-          "git  ghc-libs  haskell-async  haskell-attoparsec  haskell-data-default  haskell-filepath-bytestring  haskell-hslogger  haskell-ifelse  haskell-network  haskell-network-uri  haskell-optparse-applicative  haskell-quickcheck  haskell-split  haskell-unix-compat  haskell-utf8-string"
+          "glibc  kconfig  kconfigwidgets  kcoreaddons  ki18n  kio  kxmlgui  libstdc++  qt6-base"
         ],
         "recommends": [],
         "suggests": [],
@@ -76,24 +78,47 @@
       }
     },
     {
-      "id": "0e0ce480aa6cc9ca81cc",
-      "name": "cardinal-lv2",
-      "version": "26.02-1",
+      "id": "0e0feb3c7e994f8ba23e",
+      "name": "soapyhackrf",
+      "version": "0.3.6-2",
       "architecture": "amd64",
-      "summary": "Virtual modular synthesizer - LV2 plugin",
-      "description": "Virtual modular synthesizer - LV2 plugin",
-      "homepage": "https://github.com/DISTRHO/Cardinal",
-      "license": "Apache-2.0  BSD-3-Clause  CC0-1.0  CC-BY-3.0  CC-BY-4.0  CC-BY-NC-4.0  CC-BY-NC-ND-4.0  CC-BY-NC-SA-4.0  CC-BY-SA-4.0  CC-BY-SA-3.0-DE  EUPL-1.2  GPL-2.0-or-later  GPL-3.0-or-later  ISC  MIT  OFL-1.1  OFL-1.1-RFN  OFL-1.1-no-RFN  Ubuntu-font-1.0",
+      "summary": "Soapy SDR plugin for the HackRF",
+      "description": "Soapy SDR plugin for the HackRF",
+      "homepage": "https://github.com/pothosware/SoapyHackRF",
+      "license": "MIT",
       "repository": "extra",
-      "installedSize": 219430067,
-      "downloadSize": 73156649,
+      "installedSize": 105572,
+      "downloadSize": 41798,
       "dependencies": {
         "requires": [
-          "cardinal-data  dbus  libdbus-1.so=3-64  file  libmagic.so=1-64  fftw  libfftw3f.so=3-64  glibc  jansson  libarchive  libarchive.so=13-64  libgcc  libglvnd  libGL.so=1-64  liblo  liblo.so=7-64  libsamplerate  libsamplerate.so=0-64  libsndfile  libsndfile.so=1-64  libstdc++  libx11  libxext  libxrandr  speexdsp  libspeexdsp.so=1-64  lv2-host"
+          "glibc  libstdc++  libgcc  soapysdr  hackrf"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e1074c37c77b0f17768",
+      "name": "python-gitlab",
+      "version": "9.1.0-1",
+      "architecture": "any",
+      "summary": "Python wrapper for the GitLab API",
+      "description": "Python wrapper for the GitLab API",
+      "homepage": "https://github.com/python-gitlab/python-gitlab",
+      "license": "LGPL-3.0-or-later",
+      "repository": "extra",
+      "installedSize": 2118438,
+      "downloadSize": 286607,
+      "dependencies": {
+        "requires": [
+          "python  python-requests  python-requests-toolbelt"
         ],
         "recommends": [],
         "suggests": [
-          "carla: for carla module and ildaeil plugin host  mpv: for experimental video support  xdg-desktop-portal-impl: for file browser"
+          "python-argcomplete: for autocompletion  python-pyyaml: for YAML support"
         ],
         "provides": [],
         "conflicts": [],
@@ -101,42 +126,109 @@
       }
     },
     {
-      "id": "0e13968d00ae7c2b471c",
-      "name": "liblrdf",
-      "version": "0.6.1-5",
+      "id": "0e14400d093d58b8f444",
+      "name": "rhvoice-voice-irina",
+      "version": "1.16.5-1",
       "architecture": "amd64",
-      "summary": "A library for the manipulation of RDF file in LADSPA plugins",
-      "description": "A library for the manipulation of RDF file in LADSPA plugins",
-      "homepage": "https://github.com/swh/LRDF",
-      "license": "GPL2",
+      "summary": "Rhvoice irina voice for russian language",
+      "description": "Rhvoice irina voice for russian language",
+      "homepage": "https://github.com/RHVoice/RHVoice",
+      "license": "CC-BY-SA-4.0",
       "repository": "extra",
-      "installedSize": 55586,
-      "downloadSize": 20121,
+      "installedSize": 21389257,
+      "downloadSize": 11337072,
       "dependencies": {
         "requires": [
-          "raptor"
+          "rhvoice-language-russian"
         ],
         "recommends": [],
         "suggests": [],
-        "provides": [
-          "liblrdf.so=2-64"
-        ],
+        "provides": [],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "0e13b9755c1c2b917542",
-      "name": "opensmtpd-filter-senderscore",
-      "version": "0.1.2-2",
+      "id": "0e14fb4274ba49eb1427",
+      "name": "grafana",
+      "version": "13.4.1-1",
       "architecture": "amd64",
-      "summary": "OpenSMTPD filter integration for Sender Score",
-      "description": "OpenSMTPD filter integration for Sender Score",
-      "homepage": "https://github.com/poolpOrg/filter-senderscore",
-      "license": "custom:ISC",
+      "summary": "Gorgeous metric viz, dashboards & editors for Graphite, InfluxDB & OpenTSDB",
+      "description": "Gorgeous metric viz, dashboards & editors for Graphite, InfluxDB & OpenTSDB",
+      "homepage": "https://grafana.com/",
+      "license": "AGPL  Apache",
       "repository": "extra",
-      "installedSize": 2388491,
-      "downloadSize": 912878,
+      "installedSize": 723216972,
+      "downloadSize": 138809302,
+      "dependencies": {
+        "requires": [
+          "glibc  freetype2  fontconfig  gsfonts"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e191f2f028472161c17",
+      "name": "haskell-presburger",
+      "version": "1.3.1-25",
+      "architecture": "amd64",
+      "summary": "A decision procedure for quantifier-free linear arithmetic",
+      "description": "A decision procedure for quantifier-free linear arithmetic",
+      "homepage": "https://github.com/yav/presburger",
+      "license": "BSD-3-Clause",
+      "repository": "extra",
+      "installedSize": 527385,
+      "downloadSize": 107413,
+      "dependencies": {
+        "requires": [
+          "ghc-libs"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e1d14af602d58f56e1d",
+      "name": "marked",
+      "version": "18.4.5-1",
+      "architecture": "any",
+      "summary": "A markdown parser built for speed",
+      "description": "A markdown parser built for speed",
+      "homepage": "https://marked.js.org",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 906917,
+      "downloadSize": 120020,
+      "dependencies": {
+        "requires": [
+          "nodejs"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e1f39a1d4ad87b3800b",
+      "name": "forgejo-runner",
+      "version": "13.3.0-1",
+      "architecture": "amd64",
+      "summary": "Continuous integration for Forgejo",
+      "description": "Continuous integration for Forgejo",
+      "homepage": "https://code.forgejo.org/forgejo/runner",
+      "license": "MIT  Apache-2.0",
+      "repository": "extra",
+      "installedSize": 22943087,
+      "downloadSize": 6972228,
       "dependencies": {
         "requires": [
           "glibc"
@@ -149,582 +241,93 @@
       }
     },
     {
-      "id": "0e257144482160194aa7",
-      "name": "winc",
-      "version": "0.2.145-1",
-      "architecture": "amd64",
-      "summary": "A lighter, faster desktop code editor",
-      "description": "A lighter, faster desktop code editor",
-      "homepage": "https://winc.si",
-      "license": "GPL-3.0-or-later  Apache-2.0  MIT",
-      "repository": "extra",
-      "installedSize": 24496196,
-      "downloadSize": 8400689,
-      "dependencies": {
-        "requires": [
-          "fontconfig  glibc  libgcc  libx11  libxcb  libxcursor  libxi  libxkbcommon  libxkbcommon-x11  libxrandr  ttf-font  wayland"
-        ],
-        "recommends": [],
-        "suggests": [
-          "git: Git integration  openssh: SSH remote support  polkit: run commands with elevated privileges  xdg-desktop-portal: native file dialogs  xdg-utils: open links and directories with external applications"
-        ],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e29ab15af30ad691145",
-      "name": "vte-common",
-      "version": "0.84.2-1",
-      "architecture": "amd64",
-      "summary": "Virtual Terminal Emulator widget (common files)",
-      "description": "Virtual Terminal Emulator widget (common files)",
-      "homepage": "https://gitlab.gnome.org/GNOME/vte",
-      "license": "LGPL-3.0-or-later  GPL-3.0-or-later",
-      "repository": "extra",
-      "installedSize": 198232,
-      "downloadSize": 58636,
-      "dependencies": {
-        "requires": [
-          "glibc"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e2eded8a0c2cb2ee687",
-      "name": "starship",
-      "version": "1.27.0-1",
-      "architecture": "amd64",
-      "summary": "The cross-shell prompt for astronauts",
-      "description": "The cross-shell prompt for astronauts",
-      "homepage": "https://starship.rs/",
-      "license": "ISC",
-      "repository": "extra",
-      "installedSize": 12320976,
-      "downloadSize": 3876968,
-      "dependencies": {
-        "requires": [
-          "glibc  libgcc  libgcc_s.so=1-64"
-        ],
-        "recommends": [],
-        "suggests": [
-          "ttf-font-nerd: Nerd Font Symbols preset"
-        ],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e36790f597ea0fdc91e",
-      "name": "xdg-utils-cxx",
-      "version": "1.0.1-5",
-      "architecture": "amd64",
-      "summary": "Implementation of the FreeDesktop specifications to be used in C++ projects",
-      "description": "Implementation of the FreeDesktop specifications to be used in C++ projects",
-      "homepage": "https://github.com/azubieta/xdg-utils-cxx",
+      "id": "0e2007c077368e508749",
+      "name": "python-inwx-domrobot",
+      "version": "3.2.0-3",
+      "architecture": "any",
+      "summary": "INWX API Python Client",
+      "description": "INWX API Python Client",
+      "homepage": "https://github.com/inwx/python-client",
       "license": "MIT",
       "repository": "extra",
-      "installedSize": 208472,
-      "downloadSize": 67826,
-      "dependencies": {
-        "requires": [
-          "glibc  libgcc  libstdc++"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e45517f17af13cf0fa9",
-      "name": "deepin-polkit-agent",
-      "version": "6.0.25-1",
-      "architecture": "amd64",
-      "summary": "Deepin Polkit Agent",
-      "description": "Deepin Polkit Agent",
-      "homepage": "https://github.com/linuxdeepin/dde-polkit-agent",
-      "license": "GPL-3.0-or-later",
-      "repository": "extra",
-      "installedSize": 418988,
-      "downloadSize": 124793,
-      "dependencies": {
-        "requires": [
-          "deepin-shell  deepin-session-shell  dtk6core  dtk6gui  dtk6widget  polkit-qt6  qt6-base  glibc  libgcc  libstdc++"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e4576179a454e5e6104",
-      "name": "ccfits",
-      "version": "2.7-1",
-      "architecture": "amd64",
-      "summary": "Object Oriented Interface to the CFITSIO Library",
-      "description": "Object Oriented Interface to the CFITSIO Library",
-      "homepage": "https://heasarc.gsfc.nasa.gov/docs/software/fitsio/ccfits/",
-      "license": "custom",
-      "repository": "extra",
-      "installedSize": 1547014,
-      "downloadSize": 358561,
-      "dependencies": {
-        "requires": [
-          "cfitsio"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e497ba676a1a4057c3d",
-      "name": "haskell-arch-web",
-      "version": "0.3.3-25",
-      "architecture": "amd64",
-      "summary": "Arch Linux official and AUR web interface binding",
-      "description": "Arch Linux official and AUR web interface binding",
-      "homepage": "https://github.com/berberman/arch-web",
-      "license": "MIT",
-      "repository": "extra",
-      "installedSize": 9724917,
-      "downloadSize": 726451,
-      "dependencies": {
-        "requires": [
-          "ghc-libs  haskell-aeson  haskell-deriving-aeson  haskell-http-client  haskell-http-client-tls  haskell-http-types  haskell-lens  haskell-servant  haskell-servant-client  haskell-servant-client-core"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e4a02f84a8250b77faf",
-      "name": "opensearch-analysis-ukrainian-plugin",
-      "version": "3.10.1-1",
-      "architecture": "amd64",
-      "summary": "The Ukrainian Analysis plugin integrates the Lucene UkrainianMorfologikAnalyzer into opensearch.",
-      "description": "The Ukrainian Analysis plugin integrates the Lucene UkrainianMorfologikAnalyzer into opensearch.",
-      "homepage": "https://docs.opensearch.org/latest/about/",
-      "license": "Apache-2.0",
-      "repository": "extra",
-      "installedSize": 4260113,
-      "downloadSize": 4213341,
-      "dependencies": {
-        "requires": [
-          "opensearch=3.10.1"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e51f9ada5ab200afd18",
-      "name": "jgmenu",
-      "version": "4.6.0-1",
-      "architecture": "amd64",
-      "summary": "Simple, independent, contemporary-looking X11 menu, designed for scripting, ricing and tweaking",
-      "description": "Simple, independent, contemporary-looking X11 menu, designed for scripting, ricing and tweaking",
-      "homepage": "https://www.github.com/johanmalm/jgmenu",
-      "license": "GPL",
-      "repository": "extra",
-      "installedSize": 367345,
-      "downloadSize": 125227,
-      "dependencies": {
-        "requires": [
-          "libx11  cairo  pango  libxrandr  librsvg  libxml2  glib2  menu-cache  python"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e559def2d2555940111",
-      "name": "nebula",
-      "version": "1.12.0-1",
-      "architecture": "amd64",
-      "summary": "A scalable overlay networking tool with a focus on performance, simplicity and security",
-      "description": "A scalable overlay networking tool with a focus on performance, simplicity and security",
-      "homepage": "https://github.com/slackhq/nebula",
-      "license": "MIT",
-      "repository": "extra",
-      "installedSize": 37899654,
-      "downloadSize": 7194922,
-      "dependencies": {
-        "requires": [
-          "glibc"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e595bd517f77c895ac7",
-      "name": "vim-spell-ms",
-      "version": "20220628-2",
-      "architecture": "any",
-      "summary": "Language files for Vim spell checking (ms)",
-      "description": "Language files for Vim spell checking (ms)",
-      "homepage": "https://ftp.nluug.nl/pub/vim/runtime/spell/",
-      "license": "LGPL-2.1-only",
-      "repository": "extra",
-      "installedSize": 800593,
-      "downloadSize": 200854,
-      "dependencies": {
-        "requires": [
-          "vim"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e622f974a001ec87f22",
-      "name": "ksh",
-      "version": "2020.0.0-3",
-      "architecture": "amd64",
-      "summary": "The Original AT&T Korn Shell",
-      "description": "The Original AT&T Korn Shell",
-      "homepage": "http://kornshell.org/",
-      "license": "EPL",
-      "repository": "extra",
-      "installedSize": 2634288,
-      "downloadSize": 728573,
-      "dependencies": {
-        "requires": [],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "ksh93"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e6f0cb09c1830e5704f",
-      "name": "maim",
-      "version": "5.8.2-1",
-      "architecture": "amd64",
-      "summary": "Utility to take a screenshot using imlib2",
-      "description": "Utility to take a screenshot using imlib2",
-      "homepage": "https://github.com/naelstrof/maim",
-      "license": "GPL3",
-      "repository": "extra",
-      "installedSize": 250828,
-      "downloadSize": 95889,
-      "dependencies": {
-        "requires": [
-          "freetype2  libpng  libjpeg-turbo  libwebp  libx11  libxcomposite  libxext  libxfixes  libxrandr  slop"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e738c2b718aa522f101",
-      "name": "perl-specio",
-      "version": "0.53-1",
-      "architecture": "any",
-      "summary": "Type constraints and coercions for Perl",
-      "description": "Type constraints and coercions for Perl",
-      "homepage": "https://search.cpan.org/dist/Specio",
-      "license": "GPL  PerlArtistic",
-      "repository": "extra",
-      "installedSize": 336453,
-      "downloadSize": 124177,
-      "dependencies": {
-        "requires": [
-          "perl-role-tiny  perl-test-fatal  perl-mro-compat  perl-devel-stacktrace  perl-clone  perl-eval-closure  perl-clone-choose"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e7441daec42c6d721b6",
-      "name": "libmd",
-      "version": "1.3.0-1",
-      "architecture": "amd64",
-      "summary": "Message Digest functions from BSD systems",
-      "description": "Message Digest functions from BSD systems",
-      "homepage": "https://www.hadrons.org/software/libmd/",
-      "license": "BSD-3-Clause AND BSD-2-Clause AND ISC AND Beerware AND CC-PDM-1.0",
-      "repository": "extra",
-      "installedSize": 133221,
-      "downloadSize": 61753,
-      "dependencies": {
-        "requires": [
-          "glibc"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e75ace696a8a53b36ea",
-      "name": "python-extras",
-      "version": "1.0.0-15",
-      "architecture": "any",
-      "summary": "Useful extra bits for Python - things that should be in the standard library",
-      "description": "Useful extra bits for Python - things that should be in the standard library",
-      "homepage": "https://github.com/testing-cabal/extras",
-      "license": "MIT",
-      "repository": "extra",
-      "installedSize": 47516,
-      "downloadSize": 13577,
-      "dependencies": {
-        "requires": [
-          "python"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e75f2c607fd3a5d6504",
-      "name": "dpf-plugins",
-      "version": "1.7-3",
-      "architecture": "amd64",
-      "summary": "Collection of DPF-based plugins",
-      "description": "Collection of DPF-based plugins",
-      "homepage": "https://github.com/DISTRHO/DPF-Plugins",
-      "license": "ISC  GPL-2.0-or-later  GPL-3.0-or-later  LGPL-3.0-only  MIT",
-      "repository": "extra",
-      "installedSize": 0,
-      "downloadSize": 3053,
-      "dependencies": {
-        "requires": [
-          "dpf-plugins-clap=1.7  dpf-plugins-dssi=1.7  dpf-plugins-ladspa=1.7  dpf-plugins-lv2=1.7  dpf-plugins-standalone=1.7  dpf-plugins-vst=1.7  dpf-plugins-vst3=1.7"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e77f9ee0317eca686c5",
-      "name": "python-defusedxml",
-      "version": "0.7.1-8",
-      "architecture": "any",
-      "summary": "XML bomb protection for Python stdlib modules",
-      "description": "XML bomb protection for Python stdlib modules",
-      "homepage": "https://github.com/tiran/defusedxml",
-      "license": "PSF-2.0",
-      "repository": "extra",
-      "installedSize": 151198,
-      "downloadSize": 36543,
-      "dependencies": {
-        "requires": [
-          "python"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e793450381a69965ef1",
-      "name": "forge",
-      "version": "2:1.0.8-3",
-      "architecture": "amd64",
-      "summary": "High Performance Visualizations",
-      "description": "High Performance Visualizations",
-      "homepage": "https://github.com/arrayfire/forge",
-      "license": "BSD",
-      "repository": "extra",
-      "installedSize": 1423449,
-      "downloadSize": 343665,
-      "dependencies": {
-        "requires": [
-          "glfw  freetype2  fontconfig  glbinding"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e7bffb4978f083596b1",
-      "name": "sigrok-firmware-fx2lafw",
-      "version": "0.1.7-2",
-      "architecture": "any",
-      "summary": "Firmware for FX2 logic analyzers",
-      "description": "Firmware for FX2 logic analyzers",
-      "homepage": "http://sigrok.org/wiki/Fx2lafw",
-      "license": "GPL-2.0-or-later  LGPL-2.1-or-later",
-      "repository": "extra",
-      "installedSize": 138328,
-      "downloadSize": 9030,
-      "dependencies": {
-        "requires": [],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e7cadc2d63ea976af7c",
-      "name": "stern",
-      "version": "1.35.0-1",
-      "architecture": "amd64",
-      "summary": "Multi pod and container log tailing for Kubernetes",
-      "description": "Multi pod and container log tailing for Kubernetes",
-      "homepage": "https://github.com/stern/stern",
-      "license": "Apache-2.0",
-      "repository": "extra",
-      "installedSize": 65404603,
-      "downloadSize": 14672479,
-      "dependencies": {
-        "requires": [
-          "glibc"
-        ],
-        "recommends": [],
-        "suggests": [
-          "bash-completion: for bash completion support"
-        ],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0e847340c90a03293ff5",
-      "name": "python-requests-aws4auth",
-      "version": "1.4.0-1",
-      "architecture": "any",
-      "summary": "Amazon Web Services version 4 authentication for the Python Requests module",
-      "description": "Amazon Web Services version 4 authentication for the Python Requests module",
-      "homepage": "https://github.com/sam-washington/requests-aws4auth",
-      "license": "MIT",
-      "repository": "extra",
-      "installedSize": 188338,
-      "downloadSize": 33576,
+      "installedSize": 38341,
+      "downloadSize": 12540,
       "dependencies": {
         "requires": [
           "python  python-requests"
         ],
         "recommends": [],
-        "suggests": [
-          "python-httpx: (null)"
-        ],
+        "suggests": [],
         "provides": [],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "0e8493b2247cf3f29de4",
-      "name": "vala",
-      "version": "0.56.19-2",
+      "id": "0e2357b977804f5f4f0e",
+      "name": "libmythes",
+      "version": "1:1.2.7-1",
       "architecture": "amd64",
-      "summary": "Compiler for the GObject type system",
-      "description": "Compiler for the GObject type system",
-      "homepage": "https://wiki.gnome.org/Projects/Vala",
-      "license": "LGPL-2.1-or-later",
+      "summary": "a simple thesaurus",
+      "description": "a simple thesaurus",
+      "homepage": "https://github.com/hunspell/mythes",
+      "license": "BSD-3-Clause-Modification  MIT",
       "repository": "extra",
-      "installedSize": 15303591,
-      "downloadSize": 2423616,
+      "installedSize": 29205,
+      "downloadSize": 11764,
       "dependencies": {
         "requires": [
-          "bash  gcc  glib2  glibc  graphviz  gtk-doc  pkg-config  ttf-font"
+          "glibc  libstdc++  libgcc  perl"
         ],
         "recommends": [],
         "suggests": [],
         "provides": [
-          "libvala-0.56.so=0-64  libvaladoc-0.56.so=0-64  valadoc"
+          "mythes"
         ],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "0e87a753b8ab53946f01",
-      "name": "inkscape",
-      "version": "1.4.4-8",
+      "id": "0e26bf9d5fe21f027475",
+      "name": "rocm-opencl-runtime",
+      "version": "10.2-1",
       "architecture": "amd64",
-      "summary": "Professional vector graphics editor",
-      "description": "Professional vector graphics editor",
-      "homepage": "https://inkscape.org/",
-      "license": "GPL  LGPL",
+      "summary": "OpenCL implementation for AMD",
+      "description": "OpenCL implementation for AMD",
+      "homepage": "https://github.com/ROCm/clr",
+      "license": "MIT",
       "repository": "extra",
-      "installedSize": 199581228,
-      "downloadSize": 25793950,
+      "installedSize": 2402104,
+      "downloadSize": 667045,
       "dependencies": {
         "requires": [
-          "atkmm  libatkmm-1.6.so=1-64  boost-libs  cairo  libcairo.so=2-64  libcairo-gobject.so=2-64  cairomm  libcairomm-1.0.so=1-64  double-conversion  fontconfig  libfontconfig.so=1-64  freetype2  libfreetype.so=6-64  gc  gdk-pixbuf2  libgdk_pixbuf-2.0.so=0-64  glib2  libglib-2.0.so=0-64  libgmodule-2.0.so=0-64  glibc  glibmm  libglibmm-2.4.so=1-64  gobject-introspection-runtime  graphicsmagick  gsl  gspell  libgspell-1.so=3-64  gtk3  libgdk-3.so=0-64  libgtk-3.so=0-64  gtkmm3  libgdkmm-3.0.so=1-64  libgtkmm-3.0.so=1-64  gtksourceview4  libgtksourceview-4.so=0-64  harfbuzz  libharfbuzz.so=0-64  hicolor-icon-theme  lcms2  liblcms2.so=2-64  lib2geom  lib2geom.so=1.4.0-64  libcdr  libepoxy  libepoxy.so=0-64  libgcc  libgcc_s.so=1-64  libgomp  libgomp.so=1-64  libjpeg-turbo  libjpeg.so=8-64  libpng  libpng16.so=16-64  librevenge  libsigc++  libsigc-2.0.so=0-64  libstdc++  libstdc++.so=6-64  libvisio  libwpg  libx11  libxml2  libxml2.so=16-64  libxslt  libxslt.so=1-64  pango  libpango-1.0.so=0-64  libpangocairo-1.0.so=0-64  libpangoft2-1.0.so=0-64  pangomm  libpangomm-1.4.so=1-64  poppler  libpoppler.so=166-64  poppler-glib  libpoppler-glib.so=8-64  potrace  python  python-appdirs  python-beautifulsoup4  python-cachecontrol  python-cairo  python-certifi  python-chardet  python-cssselect  python-filelock  python-gobject  python-idna  python-lxml  python-msgpack  python-numpy  python-packaging  python-pillow  python-pyserial  python-requests  python-tinycss2  python-urllib3  python-zstandard  readline  libreadline.so=8-64  scour  ttf-font  zlib  libz.so=1-64"
+          "comgr  libgcc  glibc  hsa-rocr  mesa  numactl  opencl-headers  opencl-icd-loader  rocm-core"
         ],
         "recommends": [],
-        "suggests": [
-          "fig2dev: xfig input  gvfs: import clip art  pstoedit: latex formulas  texlive-pstricks: latex formulas"
+        "suggests": [],
+        "provides": [
+          "opencl-driver"
         ],
-        "provides": [],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "0e8e9e3df630854d9aad",
-      "name": "python-marisa",
-      "version": "0.3.1-2",
+      "id": "0e2bb2c158f9568e9661",
+      "name": "haskell-hls-change-type-signature-plugin",
+      "version": "2.6.0.0-10",
       "architecture": "amd64",
-      "summary": "Python language binding for marisa",
-      "description": "Python language binding for marisa",
-      "homepage": "https://github.com/s-yata/marisa-trie",
-      "license": "BSD-2-Clause OR LGPL-2.1-or-later",
+      "summary": "Change a declarations type signature with a Code Action",
+      "description": "Change a declarations type signature with a Code Action",
+      "homepage": "https://github.com/haskell/haskell-language-server.git",
+      "license": "Apache-2.0",
       "repository": "extra",
-      "installedSize": 142633,
-      "downloadSize": 41032,
+      "installedSize": 160815,
+      "downloadSize": 43884,
       "dependencies": {
         "requires": [
-          "python  marisa"
+          "ghc-libs  haskell-ghcide  haskell-hls-plugin-api  haskell-lsp-types  haskell-regex-tdfa  haskell-syb  haskell-unordered-containers"
         ],
         "recommends": [],
         "suggests": [],
@@ -734,66 +337,218 @@
       }
     },
     {
-      "id": "0e9531eee52e6b8bee5c",
-      "name": "prometheus-bird-exporter",
-      "version": "1.7.1-1",
+      "id": "0e4071ced3093b94d139",
+      "name": "cosmic-settings",
+      "version": "1:1.12.0-2",
       "architecture": "amd64",
-      "summary": "Exporter for bird metrics",
-      "description": "Exporter for bird metrics",
-      "homepage": "https://github.com/czerwonk/bird_exporter",
-      "license": "MIT",
+      "summary": "The settings application for the COSMIC desktop environment",
+      "description": "The settings application for the COSMIC desktop environment",
+      "homepage": "https://github.com/pop-os/cosmic-settings",
+      "license": "GPL-3.0-only",
       "repository": "extra",
-      "installedSize": 10149580,
-      "downloadSize": 3425429,
+      "installedSize": 63383150,
+      "downloadSize": 15931551,
+      "dependencies": {
+        "requires": [
+          "accountsservice  adw-gtk-theme  cosmic-icon-theme  cosmic-theme-bundles  cosmic-randr  fontconfig  libgcc  glibc  iso-codes  libinput  libpipewire  libpulse  libxkbcommon  networkmanager  nm-connection-editor  pipewire-pulse  systemd-libs  ttf-opensans  wayland"
+        ],
+        "recommends": [],
+        "suggests": [
+          "power-profiles-daemon: power profiles support"
+        ],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e407bd97788012b5bf7",
+      "name": "kapman",
+      "version": "26.12.0-1",
+      "architecture": "amd64",
+      "summary": "A clone of the well known game Pac-Man",
+      "description": "A clone of the well known game Pac-Man",
+      "homepage": "https://apps.kde.org/kapman/",
+      "license": "GPL-2.0-or-later  LGPL-2.0-or-later",
+      "repository": "extra",
+      "installedSize": 3117014,
+      "downloadSize": 2530285,
+      "dependencies": {
+        "requires": [
+          "glibc  kconfig  kconfigwidgets  kcoreaddons  kcrash  kdbusaddons  ki18n  kiconthemes  kwidgetsaddons  kxmlgui  libkdegames  libstdc++  qt6-base  qt6-svg"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e424dc60d796b674749",
+      "name": "xxhash",
+      "version": "0.8.4-1",
+      "architecture": "amd64",
+      "summary": "Extremely fast non-cryptographic hash algorithm",
+      "description": "Extremely fast non-cryptographic hash algorithm",
+      "homepage": "https://cyan4973.github.io/xxHash/",
+      "license": "GPL2  BSD",
+      "repository": "extra",
+      "installedSize": 443052,
+      "downloadSize": 108215,
       "dependencies": {
         "requires": [
           "glibc"
         ],
         "recommends": [],
         "suggests": [],
+        "provides": [
+          "libxxhash.so=0-64"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e4532300a29d5f7286a",
+      "name": "master_me-vst",
+      "version": "1.3.1-2",
+      "architecture": "amd64",
+      "summary": "Automatic mastering plugin for live streaming, podcasts and internet radio - VST plugin",
+      "description": "Automatic mastering plugin for live streaming, podcasts and internet radio - VST plugin",
+      "homepage": "https://github.com/trummerschlunk/master_me",
+      "license": "GPL-3.0-or-later",
+      "repository": "extra",
+      "installedSize": 2419008,
+      "downloadSize": 1096050,
+      "dependencies": {
+        "requires": [
+          "dbus  glibc  libgcc  libglvnd  libstdc++  libx11  libxext  libxrandr  vst-host"
+        ],
+        "recommends": [],
+        "suggests": [],
         "provides": [],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "0e982b712d8248da9aab",
-      "name": "tokio-console",
-      "version": "0.1.14-2",
+      "id": "0e4dcaf467aec3c51a78",
+      "name": "openjdk11-doc",
+      "version": "11.0.33.1.u1-1",
       "architecture": "amd64",
-      "summary": "A debugger for async rust!",
-      "description": "A debugger for async rust!",
-      "homepage": "https://github.com/tokio-rs/console",
+      "summary": "OpenJDK Java 11 documentation",
+      "description": "OpenJDK Java 11 documentation",
+      "homepage": "https://openjdk.java.net/",
+      "license": "LicenseRef-Java",
+      "repository": "extra",
+      "installedSize": 278092764,
+      "downloadSize": 11943995,
+      "dependencies": {
+        "requires": [
+          "jdk11-openjdk=11.0.33.1.u1-1"
+        ],
+        "recommends": [],
+        "suggests": [
+          "gvfs: open links e.g. hyperlinks"
+        ],
+        "provides": [
+          "openjdk11-doc=11.0.33.1.u1-1"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e4ed75cf56f400d8b3a",
+      "name": "when",
+      "version": "1.1.45-2",
+      "architecture": "any",
+      "summary": "A simple commandline personal calendar program",
+      "description": "A simple commandline personal calendar program",
+      "homepage": "http://www.lightandmatter.com/when/when.html",
+      "license": "GPL",
+      "repository": "extra",
+      "installedSize": 143951,
+      "downloadSize": 50894,
+      "dependencies": {
+        "requires": [
+          "perl"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e556a8a24c9c10f5838",
+      "name": "libreoffice-fresh-rw",
+      "version": "26.8.3-1",
+      "architecture": "any",
+      "summary": "Kinyarwanda language pack for LibreOffice Fresh",
+      "description": "Kinyarwanda language pack for LibreOffice Fresh",
+      "homepage": "https://www.documentfoundation.org",
+      "license": "LGPL-3.0-or-later",
+      "repository": "extra",
+      "installedSize": 1535228,
+      "downloadSize": 265598,
+      "dependencies": {
+        "requires": [
+          "libreoffice-fresh"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "libreoffice-rw  libreoffice-fresh-i18n=26.8.3-1"
+        ],
+        "conflicts": [
+          "libreoffice-rw"
+        ],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e589261b21d469c52f5",
+      "name": "python-sphinx-argparse",
+      "version": "0.6.1-1",
+      "architecture": "any",
+      "summary": "Sphinx extension that automatically documents argparse commands and options",
+      "description": "Sphinx extension that automatically documents argparse commands and options",
+      "homepage": "https://github.com/sphinx-doc/sphinx-argparse/",
       "license": "MIT",
       "repository": "extra",
-      "installedSize": 7685229,
-      "downloadSize": 2278271,
+      "installedSize": 217150,
+      "downloadSize": 47690,
       "dependencies": {
         "requires": [
-          "glibc  libgcc"
+          "python  python-docutils  python-sphinx"
         ],
         "recommends": [],
-        "suggests": [],
+        "suggests": [
+          "python-commonmark: markdown support"
+        ],
         "provides": [],
         "conflicts": [],
         "replaces": []
       }
     },
     {
-      "id": "0e9864cd0ec15a901386",
-      "name": "dblatex",
-      "version": "0.3.12-13",
+      "id": "0e5f3eb8f6b9a0df7d56",
+      "name": "python-sphinx-notfound-page",
+      "version": "1.1.0-2",
       "architecture": "any",
-      "summary": "DocBook (XML and SGML) to DVI, PDF, PostScript converter using latex.",
-      "description": "DocBook (XML and SGML) to DVI, PDF, PostScript converter using latex.",
-      "homepage": "https://dblatex.sourceforge.net/",
-      "license": "GPL-2.0-or-later  LicenseRef-Modified-MIT",
+      "summary": "Create a custom 404 page with absolute URLs hardcoded",
+      "description": "Create a custom 404 page with absolute URLs hardcoded",
+      "homepage": "https://github.com/readthedocs/sphinx-notfound-page",
+      "license": "MIT",
       "repository": "extra",
-      "installedSize": 8099266,
-      "downloadSize": 1567387,
+      "installedSize": 54376,
+      "downloadSize": 16707,
       "dependencies": {
         "requires": [
-          "docbook-xsl  docbook-xml  libxslt  python  texlive-basic  texlive-formatsextra  texlive-latexextra  texlive-pictures  texlive-mathscience"
+          "python  python-docutils  python-sphinx"
         ],
         "recommends": [],
         "suggests": [],
@@ -803,17 +558,347 @@
       }
     },
     {
-      "id": "0e9a3c1040c5cf8c78ec",
-      "name": "man-pages",
-      "version": "6.20-1",
+      "id": "0e623053119b1646fafa",
+      "name": "nwg-readme-browser",
+      "version": "0.1.7-3",
       "architecture": "any",
-      "summary": "Linux man pages",
-      "description": "Linux man pages",
-      "homepage": "https://www.kernel.org/doc/man-pages/",
-      "license": "BSD-2-Clause  BSD-3-Clause  BSD-4.3TAHOE  BSD-4-Clause-UC  GPL-1.0-or-later  GPL-2.0-only  GPL-2.0-or-later  GPL-3.0-or-later  LGPL-3.0-linking-exception  LGPL-3.0-or-later  LicenseRef-Public-Domain  LicenseRef-UltraPermissive  Linux-man-pages-1-para  Linux-man-pages-copyleft  Linux-man-pages-copyleft-2-para  Linux-man-pages-copyleft-var  MIT  Spencer-94",
-      "repository": "core",
-      "installedSize": 5958516,
-      "downloadSize": 5968124,
+      "summary": "nwg-shell WebKitGTK-based README file browser",
+      "description": "nwg-shell WebKitGTK-based README file browser",
+      "homepage": "https://github.com/nwg-piotr/nwg-readme-browser",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 81990,
+      "downloadSize": 23623,
+      "dependencies": {
+        "requires": [
+          "python  python-gobject  gtk3  webkit2gtk-4.1  gtk-layer-shell  python-markdown2  python-docutils"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e6582bf00d0151cf2ba",
+      "name": "obconf-qt",
+      "version": "0.16.6-1",
+      "architecture": "amd64",
+      "summary": "Openbox configuration tool. Qt port of ObConf",
+      "description": "Openbox configuration tool. Qt port of ObConf",
+      "homepage": "https://github.com/lxqt/obconf-qt",
+      "license": "GPL-2.0-or-later",
+      "repository": "extra",
+      "installedSize": 816009,
+      "downloadSize": 153230,
+      "dependencies": {
+        "requires": [
+          "hicolor-icon-theme  openbox  qt6-base"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e735335a8771140d857",
+      "name": "giflib",
+      "version": "6.1.3-2",
+      "architecture": "amd64",
+      "summary": "Library for reading and writing gif images",
+      "description": "Library for reading and writing gif images",
+      "homepage": "https://giflib.sourceforge.net/",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 353525,
+      "downloadSize": 103824,
+      "dependencies": {
+        "requires": [
+          "glibc"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "libgif.so=7-64"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e7799db264e0729ebee",
+      "name": "ft2-clone",
+      "version": "2.33-1",
+      "architecture": "amd64",
+      "summary": "Portable Fasttracker II clone",
+      "description": "Portable Fasttracker II clone",
+      "homepage": "https://16-bits.org/ft2.php",
+      "license": "BSD-3-Clause  MIT  CC-BY-NC-SA-4.0",
+      "repository": "extra",
+      "installedSize": 1408720,
+      "downloadSize": 618759,
+      "dependencies": {
+        "requires": [
+          "glibc  libgcc  libstdc++  alsa-lib  sdl2  hicolor-icon-theme"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e7a7e7061f3fdfa3a56",
+      "name": "kdeplasma-addons",
+      "version": "6.8.4-1",
+      "architecture": "amd64",
+      "summary": "All kind of addons to improve your Plasma experience",
+      "description": "All kind of addons to improve your Plasma experience",
+      "homepage": "https://kde.org/plasma-desktop/",
+      "license": "LGPL-2.0-or-later",
+      "repository": "extra",
+      "installedSize": 20318137,
+      "downloadSize": 3819867,
+      "dependencies": {
+        "requires": [
+          "glibc  icu  kauth  kcmutils  kconfig  kcoreaddons  kdbusaddons  kdeclarative  kglobalaccel  kguiaddons  kholidays  ki18n  kiconthemes  kio  kirigami  kirigami-addons  kitemmodels  kjobwidgets  knewstuff  knotifications  kpackage  krunner  kservice  ksvg  kunitconversion  kwidgetsaddons  kwin  kwindowsystem  kxmlgui  libgcc  libplasma  libstdc++  plasma-workspace  qt6-5compat  qt6-base  qt6-declarative  qt6-quick3d  sonnet  systemd-libs"
+        ],
+        "recommends": [],
+        "suggests": [
+          "networkmanager-qt: POTD wallpaper  qt6-webengine: dictionary and webbrowser applets  quota-tools: disk quota applet"
+        ],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e7aef2ad02ba6a64cc6",
+      "name": "ocaml-fmt",
+      "version": "0.11.0-5",
+      "architecture": "amd64",
+      "summary": "OCaml Format pretty-printer combinators",
+      "description": "OCaml Format pretty-printer combinators",
+      "homepage": "https://erratique.ch/software/fmt",
+      "license": "ISC",
+      "repository": "extra",
+      "installedSize": 1136420,
+      "downloadSize": 511834,
+      "dependencies": {
+        "requires": [
+          "ocaml  ocaml-cmdliner"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e7edbfcff797a1b0682",
+      "name": "ggml-blas",
+      "version": "1.3.0-1",
+      "architecture": "amd64",
+      "summary": "Tensor library for machine learning",
+      "description": "Tensor library for machine learning",
+      "homepage": "https://github.com/ggerganov/ggml",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 44894,
+      "downloadSize": 18072,
+      "dependencies": {
+        "requires": [
+          "glibc  libgcc  libstdc++  ggml  openblas"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e8225f139ef9eab2f06",
+      "name": "reproducible-faketools-hostname",
+      "version": "0.5.5-3",
+      "architecture": "any",
+      "summary": "Fake system tools for reproducible builds (hostname)",
+      "description": "Fake system tools for reproducible builds (hostname)",
+      "homepage": "https://github.com/bmwiedemann/reproducible-faketools",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 1315,
+      "downloadSize": 3321,
+      "dependencies": {
+        "requires": [
+          "inetutils  reproducible-faketools-lib  sh"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e8443b082367915820b",
+      "name": "python-opentelemetry-processor-baggage",
+      "version": "0.67b2-1",
+      "architecture": "any",
+      "summary": "Baggage span processor for OpenTelemetry",
+      "description": "Baggage span processor for OpenTelemetry",
+      "homepage": "https://github.com/open-telemetry/opentelemetry-python-contrib",
+      "license": "Apache-2.0",
+      "repository": "extra",
+      "installedSize": 40003,
+      "downloadSize": 15104,
+      "dependencies": {
+        "requires": [
+          "python  python-opentelemetry-api  python-opentelemetry-sdk  python-wrapt"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e8a915c0a27c844c40c",
+      "name": "easy-pdk",
+      "version": "1.3-4",
+      "architecture": "amd64",
+      "summary": "Easy PDK programmer for PADAUK microcontroller",
+      "description": "Easy PDK programmer for PADAUK microcontroller",
+      "homepage": "https://github.com/free-pdk/easy-pdk-programmer-software",
+      "license": "GPL",
+      "repository": "extra",
+      "installedSize": 105296,
+      "downloadSize": 40440,
+      "dependencies": {
+        "requires": [
+          "glibc"
+        ],
+        "recommends": [],
+        "suggests": [
+          "dfu-util: flash the programmer"
+        ],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e8bbc0418bc5dc10105",
+      "name": "haskell-tf-random",
+      "version": "0.5-1359",
+      "architecture": "amd64",
+      "summary": "High-quality splittable pseudorandom number generator",
+      "description": "High-quality splittable pseudorandom number generator",
+      "homepage": "https://hackage.haskell.org/package/tf-random",
+      "license": "BSD",
+      "repository": "extra",
+      "installedSize": 315269,
+      "downloadSize": 68082,
+      "dependencies": {
+        "requires": [
+          "ghc-libs  haskell-random  haskell-primitive"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e8ce39dde0cb2e8f656",
+      "name": "lua54-fluent",
+      "version": "0.2.0-4",
+      "architecture": "any",
+      "summary": "Lua implementation of Project Fluent",
+      "description": "Lua implementation of Project Fluent",
+      "homepage": "https://github.com/alerque/fluent-lua",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 37726,
+      "downloadSize": 13564,
+      "dependencies": {
+        "requires": [
+          "lua  lua-cldr  lua-luaepnf  lua-penlight"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e8efd6e228f38a91cf4",
+      "name": "python-asn1crypto",
+      "version": "1.5.1-6",
+      "architecture": "any",
+      "summary": "Python ASN.1 library with a focus on performance and a pythonic API",
+      "description": "Python ASN.1 library with a focus on performance and a pythonic API",
+      "homepage": "https://github.com/wbond/asn1crypto",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 1591029,
+      "downloadSize": 224179,
+      "dependencies": {
+        "requires": [
+          "python"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e90765d1344b452b2ef",
+      "name": "gitui",
+      "version": "0.28.1-3",
+      "architecture": "amd64",
+      "summary": "Blazing fast terminal-ui for git written in Rust",
+      "description": "Blazing fast terminal-ui for git written in Rust",
+      "homepage": "https://github.com/extrawurst/gitui",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 8445828,
+      "downloadSize": 3622472,
+      "dependencies": {
+        "requires": [
+          "glibc  libgcc  libgit2  libssh2  openssl  libgit2.so=1.9-64"
+        ],
+        "recommends": [],
+        "suggests": [
+          "xclip: for clipboard support on X11 (or xsel)  xsel: for clipboard support on X11 (or xclip)  wl-clipboard: for clipboard support on Wayland"
+        ],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e938f6d28bf08752799",
+      "name": "ttc-iosevka-ss01",
+      "version": "34.10.0-1",
+      "architecture": "any",
+      "summary": "Typeface family designed for coding, terminal use and technical documents (SS01 variant)",
+      "description": "Typeface family designed for coding, terminal use and technical documents (SS01 variant)",
+      "homepage": "https://typeof.net/Iosevka/",
+      "license": "OFL-1.1-RFN",
+      "repository": "extra",
+      "installedSize": 88641949,
+      "downloadSize": 16118543,
       "dependencies": {
         "requires": [],
         "recommends": [],
@@ -824,17 +909,253 @@
       }
     },
     {
-      "id": "0ea63e4b5c9620d1b18d",
-      "name": "libdvdcss",
-      "version": "1.6.0-1",
+      "id": "0e96871efeb3b8a027bf",
+      "name": "python-whitenoise",
+      "version": "6.12.0-1",
+      "architecture": "any",
+      "summary": "Radically simplified static file serving for WSGI applications",
+      "description": "Radically simplified static file serving for WSGI applications",
+      "homepage": "https://github.com/evansd/whitenoise",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 193560,
+      "downloadSize": 46976,
+      "dependencies": {
+        "requires": [
+          "python"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0e98f3f1da526f2323ab",
+      "name": "libsmf",
+      "version": "1.3-13",
       "architecture": "amd64",
-      "summary": "Portable abstraction library for DVD decryption",
-      "description": "Portable abstraction library for DVD decryption",
-      "homepage": "https://www.videolan.org/developers/libdvdcss.html",
+      "summary": "A C library for handling SMF (\"*.mid\") files.",
+      "description": "A C library for handling SMF (\"*.mid\") files.",
+      "homepage": "https://sourceforge.net/projects/libsmf/",
+      "license": "BSD-2-Clause",
+      "repository": "extra",
+      "installedSize": 112837,
+      "downloadSize": 38356,
+      "dependencies": {
+        "requires": [
+          "glib2  glibc  readline"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "libsmf.so=0-64"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0ea53749f557d65ca8fa",
+      "name": "arbtt",
+      "version": "0.12.0.4-5",
+      "architecture": "amd64",
+      "summary": "Automatic Rule-Based Time Tracker",
+      "description": "Automatic Rule-Based Time Tracker",
+      "homepage": "http://arbtt.nomeata.de/",
       "license": "GPL-2.0-or-later",
       "repository": "extra",
-      "installedSize": 52152,
-      "downloadSize": 26222,
+      "installedSize": 3142960,
+      "downloadSize": 388093,
+      "dependencies": {
+        "requires": [
+          "ghc-libs  haskell-x11  haskell-aeson  haskell-attoparsec-aeson  haskell-attoparsec  haskell-conduit  haskell-pcre2  haskell-resourcet  haskell-strict  haskell-terminal-progress-bar  haskell-tz  haskell-unliftio-core  haskell-utf8-string"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0ea5eff861b1d62cc5ae",
+      "name": "perl-fuse",
+      "version": "0.16.1-18",
+      "architecture": "amd64",
+      "summary": "write filesystems in Perl using FUSE",
+      "description": "write filesystems in Perl using FUSE",
+      "homepage": "https://search.cpan.org/dist/Fuse",
+      "license": "GPL-2.0-only",
+      "repository": "extra",
+      "installedSize": 222292,
+      "downloadSize": 79474,
+      "dependencies": {
+        "requires": [
+          "perl  fuse2"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0ea6cdbc237ae7908fb2",
+      "name": "gpg-tui",
+      "version": "0.11.2-1",
+      "architecture": "amd64",
+      "summary": "A terminal user interface for GnuPG",
+      "description": "A terminal user interface for GnuPG",
+      "homepage": "https://github.com/orhun/gpg-tui",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 3245744,
+      "downloadSize": 1217246,
+      "dependencies": {
+        "requires": [
+          "libxcb  libxkbcommon  gpgme"
+        ],
+        "recommends": [],
+        "suggests": [
+          "xplr: for file selection support  xclip: for clipboard support on X11 (or xsel)  xsel: for clipboard support on X11 (or xclip)  wl-clipboard: for clipboard support on Wayland"
+        ],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0eaa48c5bbfdd796f283",
+      "name": "lua-sec",
+      "version": "2:1.3.2-6",
+      "architecture": "amd64",
+      "summary": "Lua bindings for OpenSSL library to provide TLS/SSL communication for Lua 5.5",
+      "description": "Lua bindings for OpenSSL library to provide TLS/SSL communication for Lua 5.5",
+      "homepage": "https://github.com/brunoos/luasec/wiki",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 203415,
+      "downloadSize": 48673,
+      "dependencies": {
+        "requires": [
+          "openssl  lua-socket"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0eaada5de50f3d22cbdb",
+      "name": "libgo",
+      "version": "16.2.1+r23+gd564253eb6c8-1",
+      "architecture": "amd64",
+      "summary": "Go runtime libraries shipped by GCC",
+      "description": "Go runtime libraries shipped by GCC",
+      "homepage": "https://gcc.gnu.org",
+      "license": "GPL-3.0-or-later WITH GCC-exception-3.1  GFDL-1.3-or-later",
+      "repository": "core",
+      "installedSize": 29681548,
+      "downloadSize": 6121253,
+      "dependencies": {
+        "requires": [
+          "glibc>=2.27  libgcc"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [
+          "libgo.so=25-64"
+        ],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0eab6ab931fbd6d5acc6",
+      "name": "python-meilisearch",
+      "version": "1:0.43.2-1",
+      "architecture": "any",
+      "summary": "Python client for MeiliSearch API",
+      "description": "Python client for MeiliSearch API",
+      "homepage": "https://pypi.org/project/meilisearch/",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 751197,
+      "downloadSize": 77021,
+      "dependencies": {
+        "requires": [
+          "python  python-requests  python-camel-converter  python-pydantic"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0eb36320e76c5872af9e",
+      "name": "wayland-protocols",
+      "version": "1.50-1",
+      "architecture": "any",
+      "summary": "Specifications of extended Wayland protocols",
+      "description": "Specifications of extended Wayland protocols",
+      "homepage": "https://wayland.freedesktop.org/",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 1039461,
+      "downloadSize": 143435,
+      "dependencies": {
+        "requires": [],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0eb471f8a06565bf0539",
+      "name": "python-build",
+      "version": "1.6.1-1",
+      "architecture": "any",
+      "summary": "A simple, correct Python build frontend",
+      "description": "A simple, correct Python build frontend",
+      "homepage": "https://github.com/pypa/build",
+      "license": "MIT",
+      "repository": "extra",
+      "installedSize": 345629,
+      "downloadSize": 73378,
+      "dependencies": {
+        "requires": [
+          "python  python-packaging  python-pyproject-hooks"
+        ],
+        "recommends": [],
+        "suggests": [
+          "python-pip: to use as the Python package installer (default)  python-uv: to use as the Python package installer  python-virtualenv: to use virtualenv for build isolation"
+        ],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0eb69f7d0640b21adefc",
+      "name": "zoekt",
+      "version": "r1921.893a523-1",
+      "architecture": "amd64",
+      "summary": "Fast code search",
+      "description": "Fast code search",
+      "homepage": "https://github.com/sourcegraph/zoekt",
+      "license": "Apache-2.0",
+      "repository": "extra",
+      "installedSize": 250931781,
+      "downloadSize": 40017388,
       "dependencies": {
         "requires": [
           "glibc"
@@ -847,20 +1168,20 @@
       }
     },
     {
-      "id": "0eabfc6a7c50114d78a5",
-      "name": "haskell-aeson-yaml",
-      "version": "1.1.0.1-442",
+      "id": "0eb9e7940cd6e496d914",
+      "name": "python-lap",
+      "version": "1:0.5.14-1",
       "architecture": "amd64",
-      "summary": "Output any Aeson value as YAML (pure Haskell library)",
-      "description": "Output any Aeson value as YAML (pure Haskell library)",
-      "homepage": "https://github.com/clovyr/aeson-yaml",
-      "license": "BSD",
+      "summary": "Linear Assignment Problem solver using Jonker-Volgenant algorithm (LAPJV/LAPMOD)",
+      "description": "Linear Assignment Problem solver using Jonker-Volgenant algorithm (LAPJV/LAPMOD)",
+      "homepage": "https://github.com/gatagat/lap",
+      "license": "BSD-2-Clause",
       "repository": "extra",
-      "installedSize": 80086,
-      "downloadSize": 26360,
+      "installedSize": 1712858,
+      "downloadSize": 1501277,
       "dependencies": {
         "requires": [
-          "ghc-libs  haskell-aeson  haskell-unordered-containers  haskell-vector"
+          "glibc  python  python-numpy"
         ],
         "recommends": [],
         "suggests": [],
@@ -870,43 +1191,20 @@
       }
     },
     {
-      "id": "0eb3715c3dbe533538eb",
-      "name": "budgie-desktop-view",
-      "version": "10.10.2-1",
-      "architecture": "amd64",
-      "summary": "Desktop icons implementation for the Budgie Desktop",
-      "description": "Desktop icons implementation for the Budgie Desktop",
-      "homepage": "https://github.com/BuddiesOfBudgie/budgie-desktop-view",
-      "license": "Apache-2.0",
-      "repository": "extra",
-      "installedSize": 166255,
-      "downloadSize": 60594,
-      "dependencies": {
-        "requires": [
-          "dconf  gdk-pixbuf2  glib2  glibc  gtk3  gtk-layer-shell  libxfce4windowing"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0eb602d85c49b5feead7",
-      "name": "python-id",
-      "version": "1.6.1-1",
+      "id": "0ec360e11ebe11416d96",
+      "name": "perl-extutils-cchecker",
+      "version": "0.12-1",
       "architecture": "any",
-      "summary": "A tool for generating OIDC identities",
-      "description": "A tool for generating OIDC identities",
-      "homepage": "https://github.com/di/id",
-      "license": "Apache-2.0",
+      "summary": "configure-time utilities for using C headers, libraries, or OS features",
+      "description": "configure-time utilities for using C headers, libraries, or OS features",
+      "homepage": "https://metacpan.org/release/ExtUtils-CChecker",
+      "license": "PerlArtistic  GPL",
       "repository": "extra",
-      "installedSize": 87222,
-      "downloadSize": 23052,
+      "installedSize": 24523,
+      "downloadSize": 13397,
       "dependencies": {
         "requires": [
-          "python  python-urllib3"
+          "perl  perl-extutils-cbuilder"
         ],
         "recommends": [],
         "suggests": [],
@@ -916,47 +1214,47 @@
       }
     },
     {
-      "id": "0eb60c1f92c712903f12",
-      "name": "lua51-luassert",
-      "version": "1.9.0-3",
-      "architecture": "any",
-      "summary": "Assertion library for Lua for Lua 5.1",
-      "description": "Assertion library for Lua for Lua 5.1",
-      "homepage": "https://github.com/lunarmodules/luassert",
-      "license": "MIT",
-      "repository": "extra",
-      "installedSize": 108932,
-      "downloadSize": 28399,
-      "dependencies": {
-        "requires": [
-          "lua51  lua51-say"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0eb74e96838b4d02b1f6",
-      "name": "deepin-diskmanager",
-      "version": "6.0.30-1",
+      "id": "0ec5fe395e7c2a384675",
+      "name": "gst-plugin-fallbackswitch",
+      "version": "0.15.4-3",
       "architecture": "amd64",
-      "summary": "Deepin disk partitioning and health management tool",
-      "description": "Deepin disk partitioning and health management tool",
-      "homepage": "https://github.com/linuxdeepin/deepin-diskmanager",
-      "license": "CC-BY-4.0  CC0-1.0  GPL-2.0-or-later  GPL-3.0-only  GPL-3.0-or-later",
+      "summary": "Multimedia graph framework - fallbackswitch plugin",
+      "description": "Multimedia graph framework - fallbackswitch plugin",
+      "homepage": "https://gstreamer.freedesktop.org/",
+      "license": "MPL-2.0",
       "repository": "extra",
-      "installedSize": 134092251,
-      "downloadSize": 70230129,
+      "installedSize": 877894,
+      "downloadSize": 354310,
       "dependencies": {
         "requires": [
-          "cryptsetup  dbus  deepin-qt6integration  device-mapper  dtk6core  dtk6gui  dtk6widget  glibc  hicolor-icon-theme  hwinfo  libgcc  libstdc++  lshw  parted  polkit  polkit-qt6  procps-ng  psmisc  qt6-base  smartmontools  systemd  udisks2  util-linux"
+          "glib2  glibc  gstreamer  libgcc  gst-plugins-base-libs  gst-plugins-good"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0ec75dd15873a71daa93",
+      "name": "dwarffortress",
+      "version": "53.18-1",
+      "architecture": "amd64",
+      "summary": "A single-player fantasy game in which you build a dwarven outpost or play an adventurer in a randomly generated world",
+      "description": "A single-player fantasy game in which you build a dwarven outpost or play an adventurer in a randomly generated world",
+      "homepage": "https://www.bay12games.com/dwarves/",
+      "license": "LicenseRef-dwarffortress",
+      "repository": "extra",
+      "installedSize": 55757204,
+      "downloadSize": 16308612,
+      "dependencies": {
+        "requires": [
+          "libice  gtk3  glu  sdl2  sdl2_image  sdl2_mixer  sdl2_ttf  libsndfile  libsm  openal  glew  glibc  libgcc  libstdc++  glib2"
         ],
         "recommends": [],
         "suggests": [
-          "btrfs-progs: Btrfs filesystem operations  dosfstools: FAT filesystem creation and checking  e2fsprogs: ext2/ext3/ext4 filesystem operations  exfatprogs: exFAT filesystem operations  fatresize: resize FAT filesystems  hdparm: additional disk identification  lvm2: logical volume management  mtools: FAT filesystem information and labels  ntfsprogs: NTFS filesystem operations  xfsdump: copy XFS filesystems  xfsprogs: XFS filesystem operations"
+          "nvidia-utils: If you have nvidia graphics  alsa-lib: for alsa sound  libpulse: for pulse sound"
         ],
         "provides": [],
         "conflicts": [],
@@ -964,63 +1262,17 @@
       }
     },
     {
-      "id": "0eba4d8367bb3bd37b94",
-      "name": "haskell-expiring-cache-map",
-      "version": "0.0.6.1-504",
-      "architecture": "amd64",
-      "summary": "General purpose simple caching.",
-      "description": "General purpose simple caching.",
-      "homepage": "https://github.com/elblake/expiring-cache-map",
-      "license": "BSD",
-      "repository": "extra",
-      "installedSize": 308812,
-      "downloadSize": 65906,
-      "dependencies": {
-        "requires": [
-          "ghc-libs  haskell-hashable  haskell-unordered-containers"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0ec12ebce7e3875cf37e",
-      "name": "mruby",
-      "version": "3.3.0-2",
-      "architecture": "amd64",
-      "summary": "An interpreter for the Ruby programming language with the intention of being lightweight and easily embeddable",
-      "description": "An interpreter for the Ruby programming language with the intention of being lightweight and easily embeddable",
-      "homepage": "https://github.com/mruby/mruby",
-      "license": "MIT",
-      "repository": "extra",
-      "installedSize": 7292685,
-      "downloadSize": 1034320,
-      "dependencies": {
-        "requires": [
-          "readline"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0ec2d33728f0610ca4d9",
-      "name": "python-orderly-set",
-      "version": "5.5.0-1",
+      "id": "0eca7d1348962fa4bf54",
+      "name": "python-pystache",
+      "version": "0.6.8-1",
       "architecture": "any",
-      "summary": "A package containing multiple implementations of Ordered Set",
-      "description": "A package containing multiple implementations of Ordered Set",
-      "homepage": "https://github.com/seperman/orderly-set",
+      "summary": "The mustache template engine written in python",
+      "description": "The mustache template engine written in python",
+      "homepage": "https://github.com/PennyDreadfulMTG/pystache",
       "license": "MIT",
       "repository": "extra",
-      "installedSize": 198065,
-      "downloadSize": 31568,
+      "installedSize": 787252,
+      "downloadSize": 133821,
       "dependencies": {
         "requires": [
           "python"
@@ -1033,166 +1285,20 @@
       }
     },
     {
-      "id": "0ec2e28acd0222465fcf",
-      "name": "browserpass-firefox",
-      "version": "3.13.0-1",
-      "architecture": "any",
-      "summary": "Firefox extension for Browserpass, browser extension for zx2c4's pass (password manager)",
-      "description": "Firefox extension for Browserpass, browser extension for zx2c4's pass (password manager)",
-      "homepage": "https://github.com/browserpass/browserpass-extension",
-      "license": "ISC",
-      "repository": "extra",
-      "installedSize": 1168646,
-      "downloadSize": 1164703,
-      "dependencies": {
-        "requires": [
-          "browserpass"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0ec96020d9d7986de49d",
-      "name": "php-legacy-embed",
-      "version": "8.3.37-1",
+      "id": "0eccbc420142f8b01a21",
+      "name": "os-prober",
+      "version": "1.85-1",
       "architecture": "amd64",
-      "summary": "Embedded PHP SAPI library",
-      "description": "Embedded PHP SAPI library",
-      "homepage": "https://www.php.net/",
-      "license": "PHP-3.01",
-      "repository": "extra",
-      "installedSize": 15744824,
-      "downloadSize": 3062299,
-      "dependencies": {
-        "requires": [
-          "php-legacy  systemd-libs"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "php-embed-interpreter=8.3"
-        ],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0ecd64aafa777776277a",
-      "name": "qemu-user-binfmt",
-      "version": "11.1.3-1",
-      "architecture": "amd64",
-      "summary": "Binary format rules for QEMU user mode emulation",
-      "description": "Binary format rules for QEMU user mode emulation",
-      "homepage": "https://www.qemu.org/",
-      "license": "BSD-2-Clause  BSD-2-Clause-Patent  BSD-3-Clause  CC0-1.0  FSFAP  GPL-1.0-or-later  GPL-2.0-only  GPL-2.0-only WITH Linux-syscall-note  GPL-2.0-only WITH Linux-syscall-note OR BSD-2-Clause  GPL-2.0-only WITH Linux-syscall-note OR BSD-3-Clause  GPL-2.0-or-later  GPL-2.0-or-later OR BSD-3-Clause  GPL-2.0-or-later WITH Linux-syscall-note  ISC  LGPL-2.1-only OR BSD-3-Clause  LGPL-2.0-or-later  LGPL-2.1-or-later  LicenseRef-Public-Domain  MIT",
-      "repository": "extra",
-      "installedSize": 56262,
-      "downloadSize": 16932,
-      "dependencies": {
-        "requires": [
-          "qemu-user=11.1.3-1"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [
-          "qemu-user-binfmt-provider"
-        ],
-        "conflicts": [
-          "qemu-user-binfmt-provider"
-        ],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0ecf21a1a865a72c07c2",
-      "name": "python-weasyprint",
-      "version": "70.0-1",
-      "architecture": "any",
-      "summary": "Utility to render HTML and CSS to PDF",
-      "description": "Utility to render HTML and CSS to PDF",
-      "homepage": "https://weasyprint.org/",
-      "license": "BSD-3-Clause",
-      "repository": "extra",
-      "installedSize": 4248740,
-      "downloadSize": 748291,
-      "dependencies": {
-        "requires": [
-          "pango  python  python-brotli  python-cffi  python-cssselect2  python-fonttools  python-html5lib  python-pillow  python-pydyf  python-pyphen  python-tinycss2  python-tinyhtml5  python-zopfli  ttf-font"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0ecf7d15658ae0bdddcd",
-      "name": "haskell-cborg",
-      "version": "0.2.10.0-177",
-      "architecture": "amd64",
-      "summary": "Concise Binary Object Representation (CBOR)",
-      "description": "Concise Binary Object Representation (CBOR)",
-      "homepage": "https://github.com/well-typed/cborg",
-      "license": "BSD-3-Clause",
-      "repository": "extra",
-      "installedSize": 1884452,
-      "downloadSize": 308641,
-      "dependencies": {
-        "requires": [
-          "ghc-libs  haskell-half  haskell-primitive"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0ed0ac4a1ef0f0a75574",
-      "name": "mympd",
-      "version": "26.1.3-1",
-      "architecture": "amd64",
-      "summary": "A standalone and lightweight web-based MPD client",
-      "description": "A standalone and lightweight web-based MPD client",
-      "homepage": "https://github.com/jcorporation/myMPD",
+      "summary": "Utility to detect other OSes on a set of drives",
+      "description": "Utility to detect other OSes on a set of drives",
+      "homepage": "https://joeyh.name/code/os-prober/",
       "license": "GPL-3.0-or-later",
       "repository": "extra",
-      "installedSize": 1642468,
-      "downloadSize": 952407,
+      "installedSize": 59082,
+      "downloadSize": 17852,
       "dependencies": {
         "requires": [
-          "glibc  libutf8proc  lua54  flac  libFLAC.so=14-64  libid3tag  libid3tag.so=0-64  openssl  libssl.so=4-64  pcre2  libpcre2-8.so=0-64"
-        ],
-        "recommends": [],
-        "suggests": [
-          "libnewt: for mympd-config  sh: for mympd-config"
-        ],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0ee57b6199d18998894c",
-      "name": "libkdegames",
-      "version": "26.08.3-1",
-      "architecture": "amd64",
-      "summary": "Common code and data for many KDE games",
-      "description": "Common code and data for many KDE games",
-      "homepage": "https://www.kde.org/",
-      "license": "GPL-2.0-or-later  LGPL-2.0-or-later",
-      "repository": "extra",
-      "installedSize": 7563740,
-      "downloadSize": 6118905,
-      "dependencies": {
-        "requires": [
-          "glibc  karchive  kcolorscheme  kcompletion  kconfig  kconfigwidgets  kcoreaddons  kdnssd  kguiaddons  ki18n  knewstuff  kwidgetsaddons  kxmlgui  libsndfile  libstdc++  openal  qt6-base  qt6-declarative  qt6-svg"
+          "sh"
         ],
         "recommends": [],
         "suggests": [],
@@ -1202,72 +1308,116 @@
       }
     },
     {
-      "id": "0ee65f61dc84a09a0bb4",
-      "name": "coin",
-      "version": "1:4.0.10-1",
-      "architecture": "amd64",
-      "summary": "3D graphics library compatible with Open Inventor",
-      "description": "3D graphics library compatible with Open Inventor",
-      "homepage": "https://github.com/coin3d/coin",
-      "license": "BSD-3-Clause",
-      "repository": "extra",
-      "installedSize": 15251948,
-      "downloadSize": 5414555,
-      "dependencies": {
-        "requires": [
-          "sh  libgl  libx11  libgcc  libstdc++  glibc  expat"
-        ],
-        "recommends": [],
-        "suggests": [
-          "fontconfig: dynamic linking support  freetype2: dynamic linking support  openal: audio/dynamic linking support  zlib: dynamic linking support"
-        ],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0eeb15b981a69232bff4",
-      "name": "railway",
-      "version": "2.10.1-2",
-      "architecture": "amd64",
-      "summary": "Look up travel information for many different railways",
-      "description": "Look up travel information for many different railways",
-      "homepage": "https://apps.gnome.org/DieBahn/",
-      "license": "GPL-3.0-or-later",
-      "repository": "extra",
-      "installedSize": 9418372,
-      "downloadSize": 2212946,
-      "dependencies": {
-        "requires": [
-          "dconf  glib2  glibc  gtk4  hicolor-icon-theme  libadwaita  libgcc  openssl  pango"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0eee30a983cfa46a774f",
-      "name": "cosmic-session",
-      "version": "1:1.12.0-1",
-      "architecture": "amd64",
-      "summary": "Session manager for the COSMIC desktop environment",
-      "description": "Session manager for the COSMIC desktop environment",
-      "homepage": "https://github.com/pop-os/cosmic-session",
+      "id": "0ed3608afda22aa34906",
+      "name": "tangram",
+      "version": "3.6-1",
+      "architecture": "any",
+      "summary": "Browser for your pinned tabs",
+      "description": "Browser for your pinned tabs",
+      "homepage": "https://apps.gnome.org/Tangram/",
       "license": "GPL-3.0-only",
       "repository": "extra",
-      "installedSize": 5082566,
-      "downloadSize": 1574197,
+      "installedSize": 288130,
+      "downloadSize": 62031,
       "dependencies": {
         "requires": [
-          "bash  cosmic-applets  cosmic-app-library  cosmic-bg  cosmic-comp  cosmic-files  cosmic-greeter  cosmic-icon-theme  cosmic-idle  cosmic-launcher  cosmic-notifications  cosmic-osd  cosmic-panel  cosmic-randr  cosmic-screenshot  cosmic-settings-daemon  cosmic-settings  cosmic-workspaces  libgcc  glibc  noto-fonts  switcheroo-control  ttf-opensans  vulkan-driver  xdg-desktop-portal-cosmic  xorg-xwayland"
+          "dconf  gdk-pixbuf2  gjs  glib2  gstreamer  gtk4  hicolor-icon-theme  libadwaita  libsoup3  webkitgtk-6.0"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0edd022d84574ef78f5d",
+      "name": "libnss_nis",
+      "version": "3.4-1",
+      "architecture": "amd64",
+      "summary": "NSS NIS plugin for glibc",
+      "description": "NSS NIS plugin for glibc",
+      "homepage": "https://github.com/thkukuk/libnss_nis",
+      "license": "LGPL-2.1-only",
+      "repository": "extra",
+      "installedSize": 55264,
+      "downloadSize": 22251,
+      "dependencies": {
+        "requires": [
+          "libnsl  libtirpc"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0ee1590fc20cf5e9e9fc",
+      "name": "haskell-arrows",
+      "version": "0.4.4.2-308",
+      "architecture": "amd64",
+      "summary": "Arrow classes and transformers",
+      "description": "Arrow classes and transformers",
+      "homepage": "http://www.haskell.org/arrows/",
+      "license": "BSD",
+      "repository": "extra",
+      "installedSize": 1130975,
+      "downloadSize": 164899,
+      "dependencies": {
+        "requires": [
+          "ghc-libs  haskell-stream"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0ee5df26fd06329f0ead",
+      "name": "openpgp-card-ssh-agent",
+      "version": "0.3.10-1",
+      "architecture": "amd64",
+      "summary": "A simple ssh-agent backed by OpenPGP card authentication keys",
+      "description": "A simple ssh-agent backed by OpenPGP card authentication keys",
+      "homepage": "https://codeberg.org/openpgp-card/ssh-agent/",
+      "license": "Apache-2.0 OR MIT",
+      "repository": "extra",
+      "installedSize": 6359689,
+      "downloadSize": 2227512,
+      "dependencies": {
+        "requires": [
+          "glibc  libgcc  org.freedesktop.secrets  pcsclite  libpcsclite.so=1-64"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0ee62dfb794998da400b",
+      "name": "nemo-image-converter",
+      "version": "6.8.2-1",
+      "architecture": "amd64",
+      "summary": "Nemo extension to rotate/resize image files",
+      "description": "Nemo extension to rotate/resize image files",
+      "homepage": "https://github.com/linuxmint/nemo-extensions",
+      "license": "GPL-2.0-or-later",
+      "repository": "extra",
+      "installedSize": 70762,
+      "downloadSize": 14185,
+      "dependencies": {
+        "requires": [
+          "glib2  glibc  gtk3  imagemagick  nemo"
         ],
         "recommends": [],
         "suggests": [
-          "cosmic-monitor: COSMIC system monitor  cosmic-player: COSMIC media player  cosmic-store: COSMIC store  cosmic-terminal: COSMIC terminal  cosmic-text-editor: COSMIC text editor  cosmic-wallpapers: COSMIC wallpapers  dconf: Apply COSMIC settings to GTK applications  gnome-keyring: Start gnome keyring components if the daemon is active  system-config-printer: Printer settings"
+          "cinnamon-translations: i18n"
         ],
         "provides": [],
         "conflicts": [],
@@ -1275,90 +1425,138 @@
       }
     },
     {
-      "id": "0eefab8878051f11688c",
-      "name": "python-dissect.cstruct",
-      "version": "4.7-2",
+      "id": "0ee81ca27da7ef967546",
+      "name": "python-simplespectral",
+      "version": "1.0.0-14",
       "architecture": "any",
-      "summary": "Dissect module implementing a parser for C-like structures",
-      "description": "Dissect module implementing a parser for C-like structures",
-      "homepage": "https://github.com/fox-it/dissect.cstruct",
-      "license": "Apache-2.0",
-      "repository": "extra",
-      "installedSize": 739075,
-      "downloadSize": 128855,
-      "dependencies": {
-        "requires": [
-          "python"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0ef5b07a089beeb99ef1",
-      "name": "libretro-snes9x",
-      "version": "1:20260919.102324.gfae2fea08f74-1",
-      "architecture": "amd64",
-      "summary": "Super Nintendo Entertainment System core",
-      "description": "Super Nintendo Entertainment System core",
-      "homepage": "https://github.com/libretro/snes9x",
-      "license": "GPL-2.0-or-later  LGPL-2.1-only  LicenseRef-custom",
-      "repository": "extra",
-      "installedSize": 3180775,
-      "downloadSize": 903460,
-      "dependencies": {
-        "requires": [
-          "glibc  libretro-core-info  libstdc++  zlib"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0efbb991e84bbf34d699",
-      "name": "qt6pas",
-      "version": "6.2.10-4",
-      "architecture": "amd64",
-      "summary": "Free Pascal Qt6 binding library updated by lazarus IDE",
-      "description": "Free Pascal Qt6 binding library updated by lazarus IDE",
-      "homepage": "https://gitlab.com/freepascal.org/lazarus/lazarus/-/tree/main/lcl/interfaces/qt6/cbindings",
-      "license": "LGPL3",
-      "repository": "extra",
-      "installedSize": 2673024,
-      "downloadSize": 531036,
-      "dependencies": {
-        "requires": [
-          "qt6-base"
-        ],
-        "recommends": [],
-        "suggests": [],
-        "provides": [],
-        "conflicts": [],
-        "replaces": []
-      }
-    },
-    {
-      "id": "0eff0c33722663381326",
-      "name": "python-rzpipe",
-      "version": "0.6.2-4",
-      "architecture": "any",
-      "summary": "Access rizin via pipe from any programming language",
-      "description": "Access rizin via pipe from any programming language",
-      "homepage": "https://github.com/rizinorg/rz-pipe",
+      "summary": "Heavily simplified scipy.signal.spectral module",
+      "description": "Heavily simplified scipy.signal.spectral module",
+      "homepage": "https://github.com/xmikos/simplespectral",
       "license": "MIT",
       "repository": "extra",
-      "installedSize": 127001,
-      "downloadSize": 30889,
+      "installedSize": 44229,
+      "downloadSize": 14557,
       "dependencies": {
         "requires": [
-          "python  rizin"
+          "python  python-numpy"
         ],
+        "recommends": [],
+        "suggests": [
+          "python-scipy: faster FFT calculations with scipy.fftpack library"
+        ],
+        "provides": [],
+        "conflicts": [],
+        "replaces": [
+          "simplespectral"
+        ]
+      }
+    },
+    {
+      "id": "0ee81e57a52a48e3b470",
+      "name": "kdoctools",
+      "version": "6.33.0-1",
+      "architecture": "amd64",
+      "summary": "Documentation generation from docbook",
+      "description": "Documentation generation from docbook",
+      "homepage": "https://develop.kde.org/products/frameworks/",
+      "license": "LGPL-2.0-only  LGPL-3.0-only",
+      "repository": "extra",
+      "installedSize": 2456042,
+      "downloadSize": 444166,
+      "dependencies": {
+        "requires": [
+          "docbook-xsl  libstdc++  glibc  karchive  libxml2  libxslt  qt6-base"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0eeb4998906551192db3",
+      "name": "gambas3-gb-ncurses",
+      "version": "3.22.2-3",
+      "architecture": "amd64",
+      "summary": "Ncurses component",
+      "description": "Ncurses component",
+      "homepage": "http://gambas.sourceforge.net/",
+      "license": "GPL-2.0-or-later",
+      "repository": "extra",
+      "installedSize": 45464,
+      "downloadSize": 18241,
+      "dependencies": {
+        "requires": [
+          "gambas3-runtime  ncurses"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0ef3e2fc2c7b6253c603",
+      "name": "gambas3-gb-util",
+      "version": "3.22.2-3",
+      "architecture": "amd64",
+      "summary": "Miscellaneous utility functions component",
+      "description": "Miscellaneous utility functions component",
+      "homepage": "http://gambas.sourceforge.net/",
+      "license": "GPL-2.0-or-later",
+      "repository": "extra",
+      "installedSize": 180492,
+      "downloadSize": 53801,
+      "dependencies": {
+        "requires": [
+          "gambas3-runtime"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0ef83d12f44d2b28291c",
+      "name": "gst-plugin-demucs",
+      "version": "0.15.4-3",
+      "architecture": "amd64",
+      "summary": "Multimedia graph framework - demucs plugin",
+      "description": "Multimedia graph framework - demucs plugin",
+      "homepage": "https://gstreamer.freedesktop.org/",
+      "license": "MPL-2.0",
+      "repository": "extra",
+      "installedSize": 1738795,
+      "downloadSize": 719623,
+      "dependencies": {
+        "requires": [
+          "glib2  glibc  gstreamer  libgcc  gst-plugins-base-libs"
+        ],
+        "recommends": [],
+        "suggests": [],
+        "provides": [],
+        "conflicts": [],
+        "replaces": []
+      }
+    },
+    {
+      "id": "0efd81c0a1f2a88807c8",
+      "name": "glibmm-docs",
+      "version": "2.66.10-1",
+      "architecture": "amd64",
+      "summary": "C++ bindings for GLib (documentation)",
+      "description": "C++ bindings for GLib (documentation)",
+      "homepage": "https://www.gtkmm.org/",
+      "license": "LGPL-2.1-or-later",
+      "repository": "extra",
+      "installedSize": 45904756,
+      "downloadSize": 7858241,
+      "dependencies": {
+        "requires": [],
         "recommends": [],
         "suggests": [],
         "provides": [],
